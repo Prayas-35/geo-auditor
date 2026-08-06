@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+/*
+ * A report a business owner is meant to read end to end, and quite possibly
+ * print and hand to their web developer. So: editorial column widths, real
+ * typographic hierarchy, and severity colours that survive both themes and a
+ * black-and-white printer.
+ */
+
+:root {
+  --paper: #fbfaf8;
+  --paper-raised: #ffffff;
+  --paper-sunken: #f2f0ec;
+  --ink: #16181d;
+  --ink-muted: #5b6069;
+  --ink-faint: #8b9099;
+  --rule: #e2ded7;
+  --rule-strong: #cec8bf;
+
+  --accent: #1c4ed8;
+  --accent-soft: #eaefff;
+
+  --critical: #b42318;
+  --critical-soft: #fef2f1;
+  --high: #b54708;
+  --high-soft: #fff6ed;
+  --medium: #8a6100;
+  --medium-soft: #fffaeb;
+  --low: #4a5561;
+  --low-soft: #f2f4f7;
+  --good: #05714a;
+  --good-soft: #eefbf4;
+
+  --code-bg: #f5f3ef;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0d0e11;
+    --paper-raised: #15171c;
+    --paper-sunken: #1a1d23;
+    --ink: #e8e9ec;
+    --ink-muted: #9ba1ac;
+    --ink-faint: #6d747f;
+    --rule: #262a32;
+    --rule-strong: #363b45;
+
+    --accent: #7ba2ff;
+    --accent-soft: #16213c;
+
+    --critical: #ff8a7a;
+    --critical-soft: #2a1512;
+    --high: #ffb066;
+    --high-soft: #2a1c0d;
+    --medium: #e8c25a;
+    --medium-soft: #262008;
+    --low: #a3adba;
+    --low-soft: #1c1f25;
+    --good: #5ad39b;
+    --good-soft: #0c2419;
+
+    --code-bg: #1a1d23;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-raised: var(--paper-raised);
+  --color-sunken: var(--paper-sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--ink-muted);
+  --color-faint: var(--ink-faint);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-critical: var(--critical);
+  --color-critical-soft: var(--critical-soft);
+  --color-high: var(--high);
+  --color-high-soft: var(--high-soft);
+  --color-medium: var(--medium);
+  --color-medium-soft: var(--medium-soft);
+  --color-low: var(--low);
+  --color-low-soft: var(--low-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-code: var(--code-bg);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-wrap: pretty;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+/* Long evidence strings (URLs, robots.txt) must never widen the page. */
+pre {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+/* Native disclosure widgets keep the report server-rendered and printable. */
+details > summary {
+  cursor: pointer;
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details > summary .marker::after {
+  content: "＋";
+  color: var(--ink-faint);
+}
+details[open] > summary .marker::after {
+  content: "－";
+}
+
+@media print {
+  :root {
+    --paper: #fff;
+    --paper-raised: #fff;
+    --paper-sunken: #f7f7f7;
+    --ink: #000;
+    --ink-muted: #333;
+    --rule: #ccc;
+  }
+  .no-print {
+    display: none !important;
+  }
+  details > summary .marker::after {
+    content: "";
+  }
+  section,
+  article {
+    break-inside: avoid;
+  }
+  h2 {
+    break-after: avoid;
+  }
+}

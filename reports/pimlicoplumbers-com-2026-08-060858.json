@@ -1,0 +1,2153 @@
+{
+  "schemaVersion": 2,
+  "slug": "pimlicoplumbers-com-2026-08-060858",
+  "generatedAt": "2026-08-06T08:58:44.420Z",
+  "durationMs": 43116,
+  "input": {
+    "url": "https://www.pimlicoplumbers.com"
+  },
+  "target": {
+    "url": "https://www.pimlicoplumbers.com/",
+    "domain": "pimlicoplumbers.com",
+    "finalUrl": "https://www.pimlicoplumbers.com/"
+  },
+  "identity": {
+    "name": "Pimlico Plumbers",
+    "category": "plumbing services",
+    "location": "London",
+    "isLocal": true,
+    "summary": "Pimlico Plumbers provides plumbing, heating, electrical, and other property maintenance services to residential and commercial customers in London",
+    "namedCompetitors": [],
+    "provenance": {
+      "name": "schema.org JSON-LD on the homepage",
+      "category": "read off the website copy by the language model",
+      "location": "read off the website copy by the language model",
+      "isLocal": "language model judgement, cross-checked against whether a location was found",
+      "summary": "language model, one sentence from the site copy"
+    }
+  },
+  "score": {
+    "overall": 56,
+    "band": {
+      "label": "Inconsistent",
+      "description": "You appear for some questions and vanish for others — usually the ones that bring new customers."
+    },
+    "components": [
+      {
+        "id": "visibility",
+        "label": "AI Answer Presence",
+        "score": 24,
+        "weight": 0.45,
+        "detail": "Whether live AI engines actually cite you when asked questions your customers ask.",
+        "math": "Discovery questions 0 × 0.5 + Brand questions 68 × 0.3 + Comparison questions 18 × 0.2 ÷ 1 = 24/100. Scored over 6 answer(s) where the engine actually searched the web.",
+        "subComponents": [
+          {
+            "id": "visibility-discovery",
+            "label": "Discovery questions",
+            "score": 0,
+            "weight": 0.5,
+            "detail": "Questions where nobody types your name. This is where new customers come from.",
+            "math": "“I need a plumbing service in London. Who are t…” → absent (0); “What should I look for when choosing a plumbin…” → absent (0). Total 0 of 2 possible = 0/100."
+          },
+          {
+            "id": "visibility-brand",
+            "label": "Brand questions",
+            "score": 68,
+            "weight": 0.3,
+            "detail": "Questions where the customer already knows your name. Failing here is an emergency.",
+            "math": "“What is Pimlico Plumbers, based in London? Wha…” → cited in the top 3 sources (1); “Is Pimlico Plumbers in London any good? What d…” → named but not cited (0.35). Total 1.35 of 2 possible = 68/100."
+          },
+          {
+            "id": "visibility-comparison",
+            "label": "Comparison questions",
+            "score": 18,
+            "weight": 0.2,
+            "detail": "Shortlist and pricing questions — the moment a buyer decides between you and someone else.",
+            "math": "“How does Pimlico Plumbers compare to other plu…” → named but not cited (0.35); “How much does plumbing service in London typic…” → absent (0). Total 0.35 of 2 possible = 18/100."
+          }
+        ]
+      },
+      {
+        "id": "crawlability",
+        "label": "AI Crawlability",
+        "score": 98,
+        "weight": 0.3,
+        "detail": "Whether AI engines can physically fetch and read your pages at all.",
+        "math": "Retrieval crawlers can fetch you 100 × 0.5 + Eligible for Google AI Overviews 100 × 0.25 + Readable without JavaScript 90 × 0.2 + Training crawlers allowed 100 × 0.05 = 98/100.",
+        "subComponents": [
+          {
+            "id": "crawl-retrieval",
+            "label": "Retrieval crawlers can fetch you",
+            "score": 100,
+            "weight": 0.5,
+            "detail": "These are the crawlers that fetch your page so an engine can quote it in an answer right now. Blocking one makes you uncitable in that product.",
+            "math": "Weighted across 7 retrieval crawlers: 17 of 17 possible = 100/100. All allowed."
+          },
+          {
+            "id": "crawl-google",
+            "label": "Eligible for Google AI Overviews",
+            "score": 100,
+            "weight": 0.25,
+            "detail": "Google’s AI Overviews and AI Mode read the normal Search index, so the requirement is ordinary indexability — not a separate AI file.",
+            "math": "Googlebot allowed in robots.txt: pass (4); Homepage returns a success status: pass (3); Not marked \"noindex\": pass (3); Has a page title: pass (1); Has a meta description: pass (0.5) = 100/100."
+          },
+          {
+            "id": "crawl-render",
+            "label": "Readable without JavaScript",
+            "score": 90,
+            "weight": 0.2,
+            "detail": "Google renders JavaScript. The other AI crawlers are much less reliable at it, so content that only appears after scripts run is content they may never see.",
+            "math": "Plain HTTP fetch saw 2,537 words; a real browser saw 897. Parity 100%, minus 10 for 1 key fact(s) missing from the raw HTML = 90/100."
+          },
+          {
+            "id": "crawl-training",
+            "label": "Training crawlers allowed",
+            "score": 100,
+            "weight": 0.05,
+            "detail": "Affects whether future models remember your brand at all. Blocking these is a legitimate choice, so it barely moves the score.",
+            "math": "Weighted across 6 training crawlers = 100/100."
+          }
+        ]
+      },
+      {
+        "id": "credibility",
+        "label": "Citation-Worthiness",
+        "score": 62,
+        "weight": 0.25,
+        "detail": "Once an engine has read your page, how likely it is to quote you rather than the next result.",
+        "math": "Quotes from named people 45 × 0.24 + Concrete numbers instead of vague claims 88 × 0.23 + Links to outside sources that back up claims 50 × 0.21 + How easy the writing is to follow 96 × 0.13 + Says something only you could say 40 × 0.19 = 62 = 62/100.",
+        "subComponents": [
+          {
+            "id": "content-quotations",
+            "label": "Quotes from named people",
+            "score": 45,
+            "weight": 0.24,
+            "detail": "Quotation Addition, the largest single effect in the paper (+25-40% visibility)",
+            "math": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100."
+          },
+          {
+            "id": "content-statistics",
+            "label": "Concrete numbers instead of vague claims",
+            "score": 88,
+            "weight": 0.23,
+            "detail": "Statistics Addition (+24-37%)",
+            "math": "34 distinct figures inside real sentences across 7,287 words = 4.7 per 1,000 words. Target is 6 per 1,000 → score 88/100. 21 sentences use a vague quantity word instead. (51 figures in price lists and menus were not counted — a price list is not a citable statistic.)"
+          },
+          {
+            "id": "content-citations",
+            "label": "Links to outside sources that back up claims",
+            "score": 50,
+            "weight": 0.21,
+            "detail": "Cite Sources (+22-30%, and largest for lower-ranked sites)",
+            "math": "6 unique outbound links: 0 authority (×3), 0 press (×2), 3 general (×0.5, capped at 2 points total), 3 social (×0) = 1.5 weighted points. Target is 6 → score 50/100."
+          },
+          {
+            "id": "content-readability",
+            "label": "How easy the writing is to follow",
+            "score": 96,
+            "weight": 0.13,
+            "detail": "Fluency Optimisation (+15-30%); Flesch is an admitted proxy for it",
+            "math": "Flesch Reading Ease 53.5 (reading age ~grade 10.2) across 5,483 words of body text. Full marks for 55-80, tapering to zero at 15 → score 96/100."
+          },
+          {
+            "id": "content-specificity",
+            "label": "Says something only you could say",
+            "score": 40,
+            "weight": 0.19,
+            "detail": "Google Search Central: non-commodity, unique-point-of-view content",
+            "math": "Language-model judgement over 7 quoted passages from your own copy → 40/100. The copy includes some specific details about the business, such as its location and pricing system, but also contains generic marketing language that could apply to any competitor. The use of phrases like '24/7 availability' and 'no hidden fees' are common in the industry and do not uniquely identify Pimlico Plumbers."
+          }
+        ]
+      }
+    ],
+    "caps": [],
+    "formula": "AI Answer Presence 24 × 45%  +  AI Crawlability 98 × 30%  +  Citation-Worthiness 62 × 25%  =  56"
+  },
+  "headline": {
+    "verdict": "When a customer asks an AI assistant for plumbing services in London, Pimlico Plumbers is not in the answer — plumbers-4u.co.uk is.",
+    "bullets": [
+      "Across 6 live AI answers where the engine searched the web, your website was used as a source on 1 of them.",
+      "plumbers-4u.co.uk was cited on 2 of the questions we asked — including ones where you were absent entirely.",
+      "When customers ask AI for a recommendation in your category, you are never in the answer. Of 2 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I need a plumbing service in London.",
+      "Start here: Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category. (2-3 hours for the listings, then ongoing, You, today).",
+      "Overall AI visibility score 56/100. Every number in this report shows the arithmetic behind it, and every finding names the page it came from."
+    ]
+  },
+  "visibility": {
+    "available": true,
+    "engine": "Exa answer engine (live neural web search) (exa/answer)",
+    "engines": [
+      {
+        "id": "perplexity-sonar",
+        "label": "Perplexity (Sonar, live web search)",
+        "model": "perplexity/sonar",
+        "evidenceMeaning": "Perplexity itself, via OpenRouter — one of the AI search products your customers actually use, answering with live web search and returning the pages it cited.",
+        "used": false,
+        "unavailableReason": "OpenRouter refused the request for lack of credit (HTTP 402). Top up at openrouter.ai/settings/credits, or remove OPENROUTER_API_KEY to fall back to the free engines.",
+        "queriesRun": 0
+      },
+      {
+        "id": "openai-online",
+        "label": "OpenAI GPT-4o mini with live web search",
+        "model": "openai/gpt-4o-mini:online",
+        "evidenceMeaning": "An OpenAI model answering with live web search attached. A close stand-in for \"ChatGPT with search turned on\" — the same retrieve-then-answer behaviour, though not the ChatGPT product itself.",
+        "used": false,
+        "unavailableReason": "OpenRouter refused the request for lack of credit (HTTP 402). Top up at openrouter.ai/settings/credits, or remove OPENROUTER_API_KEY to fall back to the free engines.",
+        "queriesRun": 0
+      },
+      {
+        "id": "exa-answer",
+        "label": "Exa answer engine (live neural web search)",
+        "model": "exa/answer",
+        "evidenceMeaning": "A retrieval-augmented answer engine: it searches the live web, writes an answer, and returns the pages it cited. Evidence of what an AI answer built from current web sources looks like for this question — though Exa is a search API rather than a consumer assistant like ChatGPT or Perplexity.",
+        "used": true,
+        "queriesRun": 6
+      },
+      {
+        "id": "gemini-grounded",
+        "label": "Gemini with live Google Search grounding",
+        "model": "gemini-flash-latest",
+        "evidenceMeaning": "The closest available proxy for Google AI Overviews and AI Mode, which are built on the same Google Search index this engine grounds against.",
+        "used": false,
+        "unavailableReason": "Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+        "queriesRun": 0
+      },
+      {
+        "id": "groq-compound",
+        "label": "Groq compound with live web search",
+        "model": "groq/compound",
+        "evidenceMeaning": "Evidence of the general \"assistant searches the web, then writes an answer from what it found\" behaviour that ChatGPT search and Perplexity also use. It is not those products, and it does not use Google's index.",
+        "used": false,
+        "unavailableReason": "Not needed — Perplexity (Sonar, live web search) and OpenAI GPT-4o mini with live web search and Exa answer engine (live neural web search) and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+        "queriesRun": 0
+      }
+    ],
+    "queries": [
+      {
+        "query": "What is Pimlico Plumbers, based in London? What do they do?",
+        "tier": "brand",
+        "rationale": "The most basic test there is. If the engine answers this without citing your own website, it is describing your business using someone else’s words.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Pimlico Plumbers is a London-based property maintenance and domestic service provider established in 1979 [1][2][3]. Owned by Neighborly since 2021, the company functions as a large-scale independent firm providing multi-trade services to residential and commercial clients across London [1][2][4][5]. They employ a team of specialists to handle plumbing, heating, electrical, drainage, carpentry, roofing, and building renovation needs [6][7][5]. Operating 24 hours a day year-round, they offer both emergency repairs and planned maintenance projects [1][6][5].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.pimlicoplumbers.com/about-us/",
+            "domain": "pimlicoplumbers.com",
+            "title": "About Us | Trusted For Over 40 Years | Pimlico",
+            "position": 1,
+            "isTarget": true
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Pimlico_Plumbers",
+            "domain": "en.wikipedia.org",
+            "title": "Pimlico Plumbers",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://open.endole.co.uk/insight/brand/123400-pimlico-plumbers",
+            "domain": "open.endole.co.uk",
+            "title": "Pimlico Plumbers - Brand Profile - Endole",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.cbinsights.com/company/pimlico-plumbers",
+            "domain": "cbinsights.com",
+            "title": "Pimlico Plumbers - Products, Competitors, Financials, Employees, Headquarters Locations",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.preqin.com/data/profile/asset/pimlico-plumbers-limited/517735",
+            "domain": "preqin.com",
+            "title": "Pimlico Plumbers Limited Asset Profile | Preqin",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://pimlicoplumbers.com/",
+            "domain": "pimlicoplumbers.com",
+            "title": "Pimlico Plumbers",
+            "position": 6,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.pimlicoplumbers.com/home-renovations/about-us/",
+            "domain": "pimlicoplumbers.com",
+            "title": "About Us & Our Home Renovation Services | Pimlico Plumbers",
+            "position": 7,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.bloomberg.com/profile/company/3955004Z:LN",
+            "domain": "bloomberg.com",
+            "title": "Pimlico Plumbers Ltd - Company Profile and News - Bloomberg Markets",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "en.wikipedia.org",
+          "open.endole.co.uk",
+          "cbinsights.com",
+          "preqin.com",
+          "bloomberg.com"
+        ]
+      },
+      {
+        "query": "Is Pimlico Plumbers in London any good? What do customers say about them?",
+        "tier": "brand",
+        "rationale": "Reputation questions are extremely common in AI chat. Whoever gets cited here controls how your business is described to a buyer.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Customer sentiment regarding Pimlico Plumbers is mixed [1][2]. Many clients praise the company for the professionalism, skill, and punctuality of its engineers, often highlighting successful emergency repairs [1][3][4][2]. Conversely, a significant number of customers report dissatisfaction regarding high pricing, hidden charges, and inconsistent communication [1][3][2]. Some recent reviews also express frustration over alleged declines in service quality and reliability [3][4][5]. Because the company does not utilize a centralized, verified review platform, experiences vary widely based on individual service calls [2].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://ratingfacts.com/reviews/pimlicoplumbers.com",
+            "domain": "ratingfacts.com",
+            "title": "Pimlicoplumbers Reviews & Ratings | RatingFacts",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://pressorbit.co.uk/blog/pimlico-plumbers-owner-reviews-case/",
+            "domain": "pressorbit.co.uk",
+            "title": "Pimlico Plumbers - Owner, Reviews, Landmark Case and Net Worth - Pressorbit.co.uk",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://ca.trustpilot.com/review/www.pimlicoplumbers.com",
+            "domain": "ca.trustpilot.com",
+            "title": "Pimlico Plumbers   Reviews   10,280",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://ie.trustpilot.com/review/www.pimlicoplumbers.com",
+            "domain": "ie.trustpilot.com",
+            "title": "Pimlico Plumbers   Reviews   10,279",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://wefix.london/media/pimlico-plumbers-quits-late-night-customer-emergencies/",
+            "domain": "wefix.london",
+            "title": "Pimlico Plumbers quits late-night customer emergencies - WEFIX",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.yelp.co.uk/biz/pimlico-plumbers-london?hrid=lldifaZCcOiX5YNUgYTugA",
+            "domain": "yelp.co.uk",
+            "title": "PIMLICO PLUMBERS - Updated April 2026 - 14 Photos & 110 Reviews - 1 Sail Street, London - Plumbing - Phone Number - Yelp",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://localpage.uk/listings/pimlico-plumbers-limited",
+            "domain": "localpage.uk",
+            "title": "Pimlico Plumbers Limited | London",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.b2bcustomerexperience.co.uk/post/customer-experience-as-competitive-advantage-lessons-from-pimlico-plumbers",
+            "domain": "b2bcustomerexperience.co.uk",
+            "title": "Customer Experience as Competitive Advantage: Lessons from Pimlico Plumbers",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "ratingfacts.com",
+          "pressorbit.co.uk",
+          "ca.trustpilot.com",
+          "ie.trustpilot.com",
+          "wefix.london",
+          "yelp.co.uk",
+          "localpage.uk",
+          "b2bcustomerexperience.co.uk"
+        ]
+      },
+      {
+        "query": "I need a plumbing service in London. Who are the best ones and why?",
+        "tier": "discovery",
+        "rationale": "The single most valuable question for a local business, and the one where being absent costs real money. Your name is not in the question — you have to be found, not looked up. Phrased the way a person actually talks to a chatbot rather than as keywords.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Several highly-rated plumbing services operate across all London boroughs, each emphasizing 24/7 emergency availability, Gas Safe certification, and upfront, fixed pricing [1][2][3][4][5][6][7][8].\n\nBrilliant Plumbing [1] and AK Plumbing [4] are notable for their 15-minute response targets and fixed-price guarantees. Plumus [2] highlights 60 years of combined experience, while Metropolitan Plumbing [3] and KJ Corgi LTD [5] emphasize long-standing local reputations of 15 and 28 years, respectively. The Gas Group [6] offers a transparent menu of service costs, and Plumbers4U [7] focuses on rigorous ISO-certified safety protocols for complex emergencies. You should compare these based on your specific borough and the urgency of your repair.",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://brilliantplumbing.co.uk/",
+            "domain": "brilliantplumbing.co.uk",
+            "title": "Home - Brilliant Plumbing Services",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://plumus.com/",
+            "domain": "plumus.com",
+            "title": "Plumbing, Heating, and Drainage Experts in London | Plumus",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.metropolitanplumbing.co.uk/",
+            "domain": "metropolitanplumbing.co.uk",
+            "title": "Metropolitan Plumbing | Expert Plumbing & Heating Specialists in London",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://ak-plumbinglondon.com/",
+            "domain": "ak-plumbinglondon.com",
+            "title": "24/7 Emergency Plumber London | Same-Day Callout — AK Plumbing London",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://kjcorgiltd.com/",
+            "domain": "kjcorgiltd.com",
+            "title": "KJ Corgi LTD",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://tgg.org.uk/",
+            "domain": "tgg.org.uk",
+            "title": "The Gas Group — Gas, Heating, Plumbing &amp; Electrical | London &amp; UK",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://plumbers-4u.co.uk/",
+            "domain": "plumbers-4u.co.uk",
+            "title": "Plumbers4U: 24 Hour Plumbing And Heating Services in London",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://bensplumbingandheatinggroup.co.uk/",
+            "domain": "bensplumbingandheatinggroup.co.uk",
+            "title": "Ben's Plumbing and Heating Group Ltd",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "brilliantplumbing.co.uk",
+          "plumus.com",
+          "metropolitanplumbing.co.uk",
+          "ak-plumbinglondon.com",
+          "kjcorgiltd.com",
+          "tgg.org.uk",
+          "plumbers-4u.co.uk",
+          "bensplumbingandheatinggroup.co.uk"
+        ]
+      },
+      {
+        "query": "What should I look for when choosing a plumbing service in London?",
+        "tier": "discovery",
+        "rationale": "An advice question, not a shopping question. Engines answering these lean heavily on whoever has written genuinely useful guidance — it is the cheapest kind of visibility to earn.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "When choosing a plumbing service in London, verify their credentials by checking the Gas Safe Register for any gas-related work [1][2][3]. Confirm they are members of reputable schemes like WaterSafe or APHC, which indicate adherence to professional standards and water regulations [1][4][3]. \n\nAlways request written, transparent quotes that separate labour and material costs, including the specific make and model of parts [3]. Ensure they have public liability insurance and a genuine local business address [1][2]. Before hiring, read recent reviews across multiple platforms like Google and Trustpilot, looking for consistent feedback on punctuality, pricing, and communication [1][5].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.homecureplumbers.co.uk/how-to-choose-a-reliable-local-plumber-in-london/",
+            "domain": "homecureplumbers.co.uk",
+            "title": "How to Choose a Reliable Local Plumber in London",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.maintracts.co.uk/blog/what-questions-should-you-ask-a-gas-safe-plumber-in-london-before-hiring",
+            "domain": "maintracts.co.uk",
+            "title": "Questions To Ask A Gas Safe Plumber In London Before Hiring",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.mybuildally.co.uk/blog/plumber-quote-what-to-check",
+            "domain": "mybuildally.co.uk",
+            "title": "Plumber Quote Checklist - 8 Things Most People Miss | MyBuildAlly",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/advice-for-finding-a-plumber/",
+            "domain": "dwi.gov.uk",
+            "title": "Advice for Finding a Plumber - Drinking Water Inspectorate",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://drainageblast.co.uk/who-to-call-for-emergency-plumbing-your-guide-for-london-homeowners/",
+            "domain": "drainageblast.co.uk",
+            "title": "Who to Call for Emergency Plumbing in London | 2026 Guide",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.buildington.co.uk/blog/plumbing-considerations-for-london-property-owners",
+            "domain": "buildington.co.uk",
+            "title": "Plumbing Considerations for London Property Owners – Buildington Blog",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.londontradingstandards.org.uk/projects/finding-a-tradesperson/",
+            "domain": "londontradingstandards.org.uk",
+            "title": "FINDING A TRADESPERSON - London Trading Standards",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://cityprime.co.uk/plumbing-heating-repairs-london/",
+            "domain": "cityprime.co.uk",
+            "title": "Plumbing and Heating Repairs London Guide",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "homecureplumbers.co.uk",
+          "maintracts.co.uk",
+          "mybuildally.co.uk",
+          "dwi.gov.uk",
+          "drainageblast.co.uk",
+          "buildington.co.uk",
+          "londontradingstandards.org.uk",
+          "cityprime.co.uk"
+        ]
+      },
+      {
+        "query": "How does Pimlico Plumbers compare to other plumbing services in London? What are the alternatives?",
+        "tier": "comparison",
+        "rationale": "The shortlist question. If the engine can name alternatives to you but cannot cite you, you are the one being compared against, unfavourably.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Pimlico Plumbers is a long-established, large-scale service provider in London known for 24/7 emergency availability and a vast fleet that ensures quick response times [1][2][3]. While they are highly recognized and reliable for urgent tasks, they are widely considered a premium, higher-cost option compared to many competitors [1][2][4][3]. Customers sometimes report concerns regarding high call-out fees and a lack of transparency in billing [3][5].\n\nAlternatives include:\n\nRenzy: A tech-focused, modern provider offering transparent, upfront pricing, and lower hourly rates, though they primarily focus on business hours [1].\n\nIndigo Plumbers: A direct alternative that claims to be 20 to 30 percent cheaper than Pimlico, offering fixed quotes and no call-out fees for similar multi-trade services [4].\n\nOther notable providers in the London market include PH247, Aspect, Dyno-Rod, and Plumbers 4 U, which also provide varying degrees of 24/7 emergency coverage and different price points depending on your need for speed versus budget [2][6].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://renzy.co.uk/comparison/pimlico-vs-renzy",
+            "domain": "renzy.co.uk",
+            "title": "Pimlico Plumbers vs Renzy: London Plumber Comparison 2026",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://bestdirectory.co.uk/the-10-best-plumbers-in-london-emergency-fixes-reviews-2025/",
+            "domain": "bestdirectory.co.uk",
+            "title": "The 10 Best Plumbers in London (2025) - Best Directory",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://abbeyplumbers.co.uk/plumbing/pimlico-plumbers/",
+            "domain": "abbeyplumbers.co.uk",
+            "title": "Pimlico Plumbers | Plumbers in Greater London, England",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://indigoplumbers.co.uk/pimlico-plumbers-alternative/",
+            "domain": "indigoplumbers.co.uk",
+            "title": "Pimlico Plumbers Alternative London | 30% Cheaper | Indigo",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://fanaticplumbers.co.uk/blog/choosing-the-perfect-plumber-in-london-how-fanatic-plumbers-stands-out/",
+            "domain": "fanaticplumbers.co.uk",
+            "title": "Top Plumbers in London Compared | Why Fanatic Plumbers Leads the Way",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://plumbers-4u.co.uk/",
+            "domain": "plumbers-4u.co.uk",
+            "title": "Plumbers 4 U",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://phamnews.co.uk/11146-2/",
+            "domain": "phamnews.co.uk",
+            "title": "Acquisition aimed to lead London plumbing market - PHAM News - Plumbing, Heating and Air Movement News Magazine",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://growjo.com/company/Pimlico_Plumbers",
+            "domain": "growjo.com",
+            "title": "Pimlico Plumbers: Revenue, Competitors, Alternatives",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "renzy.co.uk",
+          "bestdirectory.co.uk",
+          "abbeyplumbers.co.uk",
+          "indigoplumbers.co.uk",
+          "fanaticplumbers.co.uk",
+          "plumbers-4u.co.uk",
+          "phamnews.co.uk",
+          "growjo.com"
+        ]
+      },
+      {
+        "query": "How much does plumbing service in London typically cost?",
+        "tier": "comparison",
+        "rationale": "Price questions are where AI answers are most confident and most consequential. If your prices are not readable on your site, the engine quotes someone else’s.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "In London, plumbing costs are generally 20 to 40 percent higher than the UK national average [1][2][3]. Plumbers in London typically charge between 63 and 107 pounds per hour or 275 to 485 pounds per day [4][2]. For specific jobs, small repairs like fixing a leaking tap range from 60 to 200 pounds, while drain unblocking typically costs 60 to 200 pounds [1][5]. Larger projects, such as bathroom installations, generally range from 1,500 to 5,625 pounds [1][5]. Many professionals also charge a call-out or service fee of 75 to 180 pounds, which may be waived if you proceed with the work [6].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.tradematch.uk/cost-guides/plumber/london",
+            "domain": "tradematch.uk",
+            "title": "Plumber Costs in London 2026 | Price Guide | TradeMatch UK",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://whattocharge.co.uk/trades/plumber/",
+            "domain": "whattocharge.co.uk",
+            "title": "Plumber Costs UK 2026: £45–£75/hr | Prices for 30+ Jobs, Boilers & Bathrooms",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tradematch.uk/cost-guides/plumber",
+            "domain": "tradematch.uk",
+            "title": "How Much Does a Plumber Cost in 2026? | TradeMatch UK",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://whattocharge.co.uk/rates/london/plumber/",
+            "domain": "whattocharge.co.uk",
+            "title": "How Much Does a Plumber Charge in London? (2026 Rates) | What to Charge",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tradematch.uk/trades/plumber/services/bathroom-plumbing/london",
+            "domain": "tradematch.uk",
+            "title": "Bathroom Plumbing in London | Vetted Plumber Professionals | TradeMatch UK",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://whatcosts.com/plumbing/united-kingdom/london",
+            "domain": "whatcosts.com",
+            "title": "Plumber Prices London 2026 — From £55 | WhatCosts",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://job2build.co.uk/costs/plumber/london",
+            "domain": "job2build.co.uk",
+            "title": "Plumber Costs in London (UK 2026) | Job2Build",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.checkatrade.com/blog/cost-guides/plumbing-installation-costs/",
+            "domain": "checkatrade.com",
+            "title": "Plumbing Installation Costs 2026 | New Plumbing Prices UK",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "tradematch.uk",
+          "whattocharge.co.uk",
+          "whatcosts.com",
+          "job2build.co.uk",
+          "checkatrade.com"
+        ]
+      }
+    ],
+    "competitorLeaderboard": [
+      {
+        "domain": "plumbers-4u.co.uk",
+        "citations": 2,
+        "queries": [
+          "I need a plumbing service in London. Who are the best ones and why?",
+          "How does Pimlico Plumbers compare to other plumbing services in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "en.wikipedia.org",
+        "citations": 1,
+        "queries": [
+          "What is Pimlico Plumbers, based in London? What do they do?"
+        ]
+      },
+      {
+        "domain": "open.endole.co.uk",
+        "citations": 1,
+        "queries": [
+          "What is Pimlico Plumbers, based in London? What do they do?"
+        ]
+      },
+      {
+        "domain": "cbinsights.com",
+        "citations": 1,
+        "queries": [
+          "What is Pimlico Plumbers, based in London? What do they do?"
+        ]
+      },
+      {
+        "domain": "preqin.com",
+        "citations": 1,
+        "queries": [
+          "What is Pimlico Plumbers, based in London? What do they do?"
+        ]
+      },
+      {
+        "domain": "bloomberg.com",
+        "citations": 1,
+        "queries": [
+          "What is Pimlico Plumbers, based in London? What do they do?"
+        ]
+      },
+      {
+        "domain": "ratingfacts.com",
+        "citations": 1,
+        "queries": [
+          "Is Pimlico Plumbers in London any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "pressorbit.co.uk",
+        "citations": 1,
+        "queries": [
+          "Is Pimlico Plumbers in London any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "ca.trustpilot.com",
+        "citations": 1,
+        "queries": [
+          "Is Pimlico Plumbers in London any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "ie.trustpilot.com",
+        "citations": 1,
+        "queries": [
+          "Is Pimlico Plumbers in London any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "wefix.london",
+        "citations": 1,
+        "queries": [
+          "Is Pimlico Plumbers in London any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "yelp.co.uk",
+        "citations": 1,
+        "queries": [
+          "Is Pimlico Plumbers in London any good? What do customers say about them?"
+        ]
+      }
+    ],
+    "targetCitations": 1,
+    "manualSpotChecks": []
+  },
+  "crawlability": {
+    "robotsTxt": {
+      "url": "https://www.pimlicoplumbers.com/robots.txt",
+      "status": 200,
+      "body": "User-agent: *\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\nSitemap: https://www.pimlicoplumbers.com/sitemap_index.xml"
+    },
+    "contentSignals": {
+      "present": false,
+      "cdnManaged": false
+    },
+    "edgeVendor": "Cloudflare",
+    "bots": [
+      {
+        "bot": "OAI-SearchBot",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can list your site as a source when it searches the web",
+        "robots": "allowed",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as OAI-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ChatGPT-User",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can open your page when a user asks it to look at your site",
+        "robots": "allowed"
+      },
+      {
+        "bot": "Claude-SearchBot",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can cite your site in answers that use web search",
+        "robots": "allowed",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as Claude-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Claude-User",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can open your page on a user’s behalf",
+        "robots": "allowed"
+      },
+      {
+        "bot": "PerplexityBot",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can index and cite your site",
+        "robots": "allowed",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as PerplexityBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Perplexity-User",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can fetch your page for a specific user question",
+        "robots": "allowed"
+      },
+      {
+        "bot": "Google-Extended",
+        "operator": "Google",
+        "purpose": "retrieval",
+        "affects": "Whether the Gemini app can ground its answers in your site",
+        "robots": "allowed"
+      },
+      {
+        "bot": "GPTBot",
+        "operator": "OpenAI",
+        "purpose": "training",
+        "affects": "Whether future OpenAI models learn your brand exists",
+        "robots": "allowed",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as GPTBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ClaudeBot",
+        "operator": "Anthropic",
+        "purpose": "training",
+        "affects": "Whether future Anthropic models learn your brand exists",
+        "robots": "allowed"
+      },
+      {
+        "bot": "anthropic-ai",
+        "operator": "Anthropic (legacy token)",
+        "purpose": "training",
+        "affects": "Legacy opt-out token still honoured by some tooling",
+        "robots": "allowed"
+      },
+      {
+        "bot": "Applebot-Extended",
+        "operator": "Apple",
+        "purpose": "training",
+        "affects": "Whether Apple Intelligence / Siri summaries can learn from your site",
+        "robots": "allowed"
+      },
+      {
+        "bot": "CCBot",
+        "operator": "Common Crawl",
+        "purpose": "training",
+        "affects": "The open web dataset most open-source models train on",
+        "robots": "allowed"
+      },
+      {
+        "bot": "meta-externalagent",
+        "operator": "Meta",
+        "purpose": "training",
+        "affects": "Whether Meta AI (WhatsApp / Instagram assistants) learns from your site",
+        "robots": "allowed"
+      }
+    ],
+    "google": {
+      "googlebotAllowed": true,
+      "httpStatus": 200,
+      "hasTitle": true,
+      "title": "Pimlico | Plumbing, Heating & Electrical Services in London",
+      "hasMetaDescription": true,
+      "metaDescription": "Pimlico is London’s leading property maintenance service company, handling all your plumbing, heating, electrical, drainage, building, renovation and HVAC needs.",
+      "noindex": false,
+      "canonical": "https://www.pimlicoplumbers.com/"
+    },
+    "renderGap": {
+      "available": true,
+      "rawWords": 2537,
+      "renderedWords": 897,
+      "parity": 1,
+      "missingFromRaw": [
+        {
+          "fact": "Phone number",
+          "value": "02080159070"
+        }
+      ],
+      "rawSample": "London's No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off all kitchen styles Don't miss out on our biggest discount yet. Book your FREE consultation today! T&Cs apply FIND OUT MORE Get 10% off bathroom installations Now's the perfect time to transform your bathroom. Book your free quote today before the offer ends. T&C's apply FIND OUT MORE Summer sale – 10% of…",
+      "renderedSample": "London's No.1 - improving and maintaining properties for over 45 years Get 25% off all kitchen styles Don't miss out on our biggest discount yet. Book your FREE consultation today! T&Cs apply FIND OUT MORE Plumbing We offer solutions for any plumbing problem, from leaks to a whole new bathroom. Heating Professional heating engineers offering boiler and central heating services Electrics Our elect…"
+    },
+    "llmsTxt": {
+      "present": false,
+      "url": "https://www.pimlicoplumbers.com/llms.txt",
+      "status": 404
+    }
+  },
+  "credibility": {
+    "pagesAnalysed": [
+      {
+        "url": "https://www.pimlicoplumbers.com/",
+        "words": 2537,
+        "title": "Pimlico | Plumbing, Heating & Electrical Services in London"
+      },
+      {
+        "url": "https://www.pimlicoplumbers.com/rates/pimlico-plumbers-same-rates-everyday/",
+        "words": 1717,
+        "title": "Same rates, everyday | Pimlico Plumbers"
+      },
+      {
+        "url": "https://www.pimlicoplumbers.com/rates/",
+        "words": 567,
+        "title": "Our Trade Rates | Find Tradesmen | Pimlico"
+      },
+      {
+        "url": "https://www.pimlicoplumbers.com/about-us/",
+        "words": 1118,
+        "title": "About Us | Trusted For Over 40 Years | Pimlico"
+      },
+      {
+        "url": "https://www.pimlicoplumbers.com/services/plumbing/",
+        "words": 1348,
+        "title": "Local Plumbers in London | Pimlico Plumbers"
+      }
+    ],
+    "signals": [
+      {
+        "id": "quotations",
+        "label": "Quotes from named people",
+        "score": 45,
+        "math": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100.",
+        "examples": [
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "s No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off all kitchen styles Don",
+            "note": "Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "s the perfect time to transform your bathroom. Book your free quote today before the offer ends. T&C",
+            "note": "Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "s the perfect time to book your boiler service. Service now. Save later BOOK NOW Get 10% off boiler installations* Over half of boiler breakdowns happen in winter. Fix the issues this summer, before …",
+            "note": "Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+          }
+        ]
+      },
+      {
+        "id": "statistics",
+        "label": "Concrete numbers instead of vague claims",
+        "score": 88,
+        "math": "34 distinct figures inside real sentences across 7,287 words = 4.7 per 1,000 words. Target is 6 per 1,000 → score 88/100. 21 sentences use a vague quantity word instead. (51 figures in price lists and menus were not counted — a price list is not a citable statistic.)",
+        "examples": [
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "Heating Professional heating engineers offering boiler and central heating services Electrics Our electricians deal with many electrical issues, installations, and diagnostics.",
+            "note": "Uses the vague quantity \"many\" where a real number would be citable."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "We have used them several times and been satisfied every time, They are not the cheapest, but they get it right first time!",
+            "note": "Uses the vague quantity \"several\" where a real number would be citable."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "Will use again Sue Quality craftsmanship and great customer service I have used Pimlico Plumbers for a few jobs in the past few years (mostly plumbing and electrical).",
+            "note": "Uses the vague quantity \"most\" where a real number would be citable."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "Caroline Highly experienced carpenter This carpenter was found to be most efficient in all aspects of the work that was carried out, and highly experienced.",
+            "note": "Uses the vague quantity \"most\" where a real number would be citable."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "London's No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off all kitchen styles Don't miss out on our biggest discount yet.",
+            "note": "Good — contains a concrete percentage (\"25%\") an AI answer can quote."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "London's No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off all kitchen styles Don't miss out on our biggest discount yet.",
+            "note": "Good — contains a concrete count with unit (\"45 years\") an AI answer can quote."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "T&Cs apply FIND OUT MORE Get 10% off bathroom installations Now's the perfect time to transform your bathroom.",
+            "note": "Good — contains a concrete percentage (\"10%\") an AI answer can quote."
+          }
+        ]
+      },
+      {
+        "id": "citations",
+        "label": "Links to outside sources that back up claims",
+        "score": 50,
+        "math": "6 unique outbound links: 0 authority (×3), 0 press (×2), 3 general (×0.5, capped at 2 points total), 3 social (×0) = 1.5 weighted points. Target is 6 → score 50/100.",
+        "examples": [
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/services/plumbing/",
+            "snippet": "Trustpilot → uk.trustpilot.com",
+            "note": "Outbound link to a general source."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/services/plumbing/",
+            "snippet": "Become a Franchisee → pimlicoplumbersfranchise.co.uk",
+            "note": "Outbound link to a general source."
+          },
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/services/plumbing/",
+            "snippet": "Blue Frontier → bluefrontier.co.uk",
+            "note": "Outbound link to a general source."
+          }
+        ]
+      },
+      {
+        "id": "readability",
+        "label": "How easy the writing is to follow",
+        "score": 96,
+        "math": "Flesch Reading Ease 53.5 (reading age ~grade 10.2) across 5,483 words of body text. Full marks for 55-80, tapering to zero at 15 → score 96/100.",
+        "examples": [
+          {
+            "pageUrl": "https://www.pimlicoplumbers.com/",
+            "snippet": "Speaking on the news, Neighbourly commented, “Pimlico Plumbers wide array of trade services, as well as its exceptional customer care, perfectly align with Neighbourly’s purpose, which is to build an extensive service community known for providing excellent e…",
+            "note": "Hardest paragraph on the site (reading ease 7.5). Long sentences and long words — engines summarising this have to do more work, and the paper found harder-to-read sources get picked less."
+          }
+        ]
+      }
+    ],
+    "stuffing": {
+      "detected": false,
+      "penalty": 0,
+      "phrases": []
+    },
+    "commodityVerdict": {
+      "available": true,
+      "specificityScore": 40,
+      "reasoning": "The copy includes some specific details about the business, such as its location and pricing system, but also contains generic marketing language that could apply to any competitor. The use of phrases like '24/7 availability' and 'no hidden fees' are common in the industry and do not uniquely identify Pimlico Plumbers.",
+      "genericClaims": [
+        "Now's the perfect time to transform your bathroom.",
+        "Over half of boiler breakdowns happen in winter.",
+        "24/7 availability",
+        "No need to take time off work"
+      ],
+      "firstHandClaims": [
+        "We are a London based multi-services company",
+        "At Pimlico, our helpful and experienced 24-hour call center team makes customers fully aware of our rates",
+        "With Pimlico Plumbers, you get the same rates* Monday to Sunday"
+      ]
+    },
+    "rewrites": [
+      {
+        "pageUrl": "https://www.pimlicoplumbers.com/about-us/",
+        "original": "Our multi-skilled, multi-trade team of more than 200 workers deliver unrivalled services to both residential and commercial customers in and around the M25, with a fleet of fully equipped Pimlico vehicles helping them get the job done.",
+        "issues": [
+          "vague quantity words instead of a number",
+          "no concrete figure",
+          "nothing quoted from a named person"
+        ],
+        "rewrite": "Our multi-skilled, multi-trade team of [number of workers] workers, led by [name and job title of the team leader], deliver services to both residential and commercial customers in and around the M25, with a fleet of [number of vehicles] fully equipped Pimlico vehicles helping them get the job done, as [name and job title of the customer] notes, according to a report by [source of the report].",
+        "technique": "The techniques applied were Statistics, by replacing 'more than 200 workers' with a placeholder for the actual number, Quotation, by adding a quote from a named person, and Cite sources, by pointing to a verifiable outside source.",
+        "needsOwnerInput": true
+      },
+      {
+        "pageUrl": "https://www.pimlicoplumbers.com/services/plumbing/",
+        "original": "We have been offering plumbing as our core service for more than 45 years in London, and our local registered and trusted professional plumbers and engineers provide a service that is second to none.",
+        "issues": [
+          "vague quantity words instead of a number",
+          "no concrete figure",
+          "nothing quoted from a named person"
+        ],
+        "rewrite": "We have been offering plumbing as our core service for more than 45 years in London, and our [number] local registered and trusted professional plumbers and engineers, as [name and job title of the customer] notes, provide a service that is highly regarded, according to a review by [name of publication or review platform]",
+        "technique": "The techniques applied are statistics, by replacing vague quantity words with a specific number placeholder, quotation, by attributing a claim to a named person, and cite sources, by pointing a factual claim at a verifiable outside source",
+        "needsOwnerInput": true
+      },
+      {
+        "pageUrl": "https://www.pimlicoplumbers.com/",
+        "original": "Over half of boiler breakdowns happen in winter. Fix the issues this summer, before you're left in the cold. Book now and enjoy complete peace of mind this winter. *T&Cs apply",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person"
+        ],
+        "rewrite": "According to [name and job title of the spokesperson], around [your actual percentage, e.g. 60] per cent of boiler breakdowns happen in winter, as stated in a report by [reliable source, e.g. the UK's Office for National Statistics]. Fix the issues this summer, before you're left in the cold, says [name and job title of the spokesperson]. Book now and enjoy complete peace of mind this winter. *T&Cs apply",
+        "technique": "The technique applied is quotation and citing sources, which changes the paragraph to attribute a claim to a named person and point to a verifiable outside source.",
+        "needsOwnerInput": true
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "js-only-content",
+      "check": "crawlability",
+      "severity": "medium",
+      "title": "Most of your page only exists after JavaScript runs",
+      "whatWeFound": "A plain request for https://www.pimlicoplumbers.com/ — what a lightweight crawler receives — returned 2,537 readable words. The same page loaded in a full browser had 897 words (100% parity). Specific things present for a browser but absent from the plain response: Phone number (\"02080159070\").",
+      "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "What each visitor sees",
+          "beforeLabel": "Plain request — what an AI crawler gets (2,537 words)",
+          "before": "London's No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off all kitchen styles Don't miss out on our biggest discount yet. Book your FREE consultation today! T&Cs apply FIND OUT MORE Get 10% off bathroom installations Now's the perfect time to transform your bathroom. Book your free quote today before the offer ends. T&C's apply FIND OUT MORE Summer sale – 10% of…",
+          "afterLabel": "Full browser — what a person gets (897 words)",
+          "after": "London's No.1 - improving and maintaining properties for over 45 years Get 25% off all kitchen styles Don't miss out on our biggest discount yet. Book your FREE consultation today! T&Cs apply FIND OUT MORE Plumbing We offer solutions for any plumbing problem, from leaks to a whole new bathroom. Heating Professional heating engineers offering boiler and central heating services Electrics Our elect…"
+        },
+        {
+          "kind": "table",
+          "label": "Facts an AI crawler cannot see",
+          "columns": [
+            "Type",
+            "Value visible only to browsers"
+          ],
+          "rows": [
+            [
+              "Phone number",
+              "02080159070"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+        "steps": [
+          "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+          "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+          "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+          "To verify: run `curl -s https://www.pimlicoplumbers.com/ | wc -w` and check the number is close to what a browser shows."
+        ],
+        "copyPaste": [
+          {
+            "label": "Check it yourself from a terminal",
+            "language": "bash",
+            "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://www.pimlicoplumbers.com/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+          }
+        ],
+        "whoDoesIt": "Your web developer",
+        "timeEstimate": "Half a day to a few days, depending on the framework"
+      },
+      "impact": 4,
+      "effort": 4,
+      "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+    },
+    {
+      "id": "crawlers-all-allowed",
+      "check": "crawlability",
+      "severity": "good",
+      "title": "Every AI engine is allowed to read your site",
+      "whatWeFound": "Your robots.txt permits all the retrieval crawlers we test, Googlebot included, and live requests as 4 real crawler identities were all served the page normally.",
+      "whyItMatters": "This is the part most often broken by accident, and it is the part you cannot fix with better writing. Yours is clear — so anything else in this report is about being chosen, not about being reachable.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Retrieval crawler access",
+          "columns": [
+            "Crawler",
+            "robots.txt",
+            "Live request"
+          ],
+          "rows": [
+            [
+              "OAI-SearchBot (OpenAI)",
+              "allowed",
+              "HTTP 200"
+            ],
+            [
+              "ChatGPT-User (OpenAI)",
+              "allowed",
+              "not probed"
+            ],
+            [
+              "Claude-SearchBot (Anthropic)",
+              "allowed",
+              "HTTP 200"
+            ],
+            [
+              "Claude-User (Anthropic)",
+              "allowed",
+              "not probed"
+            ],
+            [
+              "PerplexityBot (Perplexity)",
+              "allowed",
+              "HTTP 200"
+            ],
+            [
+              "Perplexity-User (Perplexity)",
+              "allowed",
+              "not probed"
+            ],
+            [
+              "Google-Extended (Google)",
+              "allowed",
+              "not probed"
+            ]
+          ]
+        }
+      ],
+      "impact": 1,
+      "effort": 1,
+      "basis": "Each engine operator publishes separate crawlers for retrieval (fetching a page to cite it in an answer now) and for model training. Blocking the retrieval crawler removes you from that product’s answers immediately; blocking the training crawler only affects future models. Most \"block AI bots\" snippets pasted in 2023 hit both."
+    },
+    {
+      "id": "absent-discovery",
+      "check": "visibility",
+      "severity": "critical",
+      "title": "When customers ask AI for a recommendation in your category, you are never in the answer",
+      "whatWeFound": "Of 2 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I need a plumbing service in London. Who are the best ones and why?” — the engine searched the web and built its answer from 8 sources: brilliantplumbing.co.uk, plumus.com, metropolitanplumbing.co.uk, ak-plumbinglondon.com, kjcorgiltd.com, tgg.org.uk. pimlicoplumbers.com was not among them.",
+      "whyItMatters": "These are the questions that produce customers who have never heard of you. A customer asking this gets a shortlist, and you are not on it — plumbers-4u.co.uk is, on 2 of the 6 questions we asked. Note that this is separate from your Google ranking: you can be the top Google result for the same words and still be absent here, because the engine picks a handful of sources and summarises them rather than showing a list.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "The questions asked, and whether you appeared",
+          "columns": [
+            "Question a customer would ask",
+            "Result",
+            "Sources the engine used instead"
+          ],
+          "rows": [
+            [
+              "I need a plumbing service in London. Who are the best ones and why?",
+              "Absent",
+              "brilliantplumbing.co.uk, plumus.com, metropolitanplumbing.co.uk, ak-plumbinglondon.com"
+            ],
+            [
+              "What should I look for when choosing a plumbing service in London?",
+              "Absent",
+              "homecureplumbers.co.uk, maintracts.co.uk, mybuildally.co.uk, dwi.gov.uk"
+            ]
+          ]
+        },
+        {
+          "kind": "quote",
+          "label": "Verbatim answer to “I need a plumbing service in London. Who are the best ones and why?”",
+          "value": "Several highly-rated plumbing services operate across all London boroughs, each emphasizing 24/7 emergency availability, Gas Safe certification, and upfront, fixed pricing [1][2][3][4][5][6][7][8]. Brilliant Plumbing [1] and AK Plumbing [4] are notable for their 15-minute response targets and fixed-price guarantees. Plumus [2] highlights 60 years of combined experience, while Metropolitan Plumbing [3] and KJ Corgi LTD [5] emphasize long-standing local reputations of 15 and 28 years, respectively. The Gas Group [6] offers a transparent menu of service costs, and Plumbers4U [7] focuses on rigorous ISO-certified safety protocols for complex emergencies. You should compare these based on your specific borough and the urgency of your repair.",
+          "source": "Exa answer engine (live neural web search), live web search, 2026-08-06"
+        }
+      ],
+      "fix": {
+        "summary": "Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category.",
+        "steps": [
+          "Work through the source-pool table below: claim, complete and get reviews on every directory and review platform the engine cited.",
+          "Then fix the content problems in Check 3 — those are what make your own pages worth citing once they are found.",
+          "Re-run this audit in 4-6 weeks. Directory and review changes show up fastest; content changes take longer."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "2-3 hours for the listings, then ongoing"
+      },
+      "impact": 5,
+      "effort": 3,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "source-pool",
+      "check": "visibility",
+      "severity": "high",
+      "title": "These are the pages AI engines actually read to answer questions about your category",
+      "whatWeFound": "Across 6 questions, the engine kept returning to the same non-competitor sources: en.wikipedia.org (encyclopaedia, cited on 1 question); ca.trustpilot.com (review platform, cited on 1 question); ie.trustpilot.com (review platform, cited on 1 question); yelp.co.uk (review platform, cited on 1 question).",
+      "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Where to appear, in the order the engine trusts them",
+          "columns": [
+            "Source",
+            "What it is",
+            "Times cited",
+            "How to get on it"
+          ],
+          "rows": [
+            [
+              "en.wikipedia.org",
+              "encyclopaedia",
+              "1",
+              "Not something to game. Being covered by press first is what eventually makes a page possible."
+            ],
+            [
+              "ca.trustpilot.com",
+              "review platform",
+              "1",
+              "Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+            ],
+            [
+              "ie.trustpilot.com",
+              "review platform",
+              "1",
+              "Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+            ],
+            [
+              "yelp.co.uk",
+              "review platform",
+              "1",
+              "Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+        "steps": [
+          "en.wikipedia.org — Not something to game. Being covered by press first is what eventually makes a page possible.",
+          "ca.trustpilot.com — Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions.",
+          "ie.trustpilot.com — Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions.",
+          "yelp.co.uk — Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20-30 minutes per listing"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+    },
+    {
+      "id": "described-by-others",
+      "check": "visibility",
+      "severity": "high",
+      "title": "AI engines describe your business using someone else’s pages",
+      "whatWeFound": "On 2 question(s), the engine named Pimlico Plumbers in its answer but did not use your website as a source. For “Is Pimlico Plumbers in London any good? What do customers say about them?” it cited ratingfacts.com, pressorbit.co.uk, ca.trustpilot.com, ie.trustpilot.com, wefix.london — pimlicoplumbers.com is not in that list.",
+      "whyItMatters": "The engine knows you exist but is getting its facts from third parties: directories, old reviews, aggregator pages. Whatever those pages say about your prices, opening hours, services or reputation is what the customer is told — including anything out of date. You have brand recognition here and no control over the description.",
+      "evidence": [
+        {
+          "kind": "quote",
+          "label": "What the engine says about you (“Is Pimlico Plumbers in London any good? What do customers say about them?”)",
+          "value": "Customer sentiment regarding Pimlico Plumbers is mixed [1][2]. Many clients praise the company for the professionalism, skill, and punctuality of its engineers, often highlighting successful emergency repairs [1][3][4][2]. Conversely, a significant number of customers report dissatisfaction regarding high pricing, hidden charges, and inconsistent communication [1][3][2]. Some recent reviews also express frustration over alleged declines in service quality and reliability [3][4][5]. Because the company does not utilize a centralized, verified review platform, experiences vary widely based on individual service calls [2].",
+          "source": "Exa answer engine (live neural web search), live web search"
+        },
+        {
+          "kind": "table",
+          "label": "Sources it used instead of your website",
+          "columns": [
+            "Question",
+            "Sources cited"
+          ],
+          "rows": [
+            [
+              "Is Pimlico Plumbers in London any good? What do customers say about t…",
+              "ratingfacts.com, pressorbit.co.uk, ca.trustpilot.com, ie.trustpilot.com, wefix.london, yelp.co.uk, localpage.uk, b2bcustomerexperience.co.uk"
+            ],
+            [
+              "How does Pimlico Plumbers compare to other plumbing services in Londo…",
+              "renzy.co.uk, bestdirectory.co.uk, abbeyplumbers.co.uk, indigoplumbers.co.uk, fanaticplumbers.co.uk, plumbers-4u.co.uk, phamnews.co.uk, growjo.com"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Put the facts an engine needs in plain text on your own pages, so yours is the easiest page to quote — then correct the third-party pages it is using instead.",
+        "steps": [
+          "Make sure your homepage and services pages state, in ordinary sentences, what you do, where you do it, who for, and what it costs.",
+          "Open each third-party page listed above and correct anything out of date.",
+          "Where a page cannot be corrected, publishing the correct fact clearly on your own site is the next best thing."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "1-2 hours"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "already-cited",
+      "check": "visibility",
+      "severity": "good",
+      "title": "You are already cited on 1 of 6 questions",
+      "whatWeFound": "pimlicoplumbers.com was used as a source for: “What is Pimlico Plumbers, based in London? What do they do?” (position 1).",
+      "whyItMatters": "Something on your site is already good enough to be quoted. The pages that won these answers are the template for the rest of the site — and worth protecting when you next redesign.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Questions where your site was cited",
+          "columns": [
+            "Question",
+            "Your position in the sources",
+            "Also cited"
+          ],
+          "rows": [
+            [
+              "What is Pimlico Plumbers, based in London? What do they do?",
+              "1",
+              "en.wikipedia.org, open.endole.co.uk, cbinsights.com"
+            ]
+          ]
+        }
+      ],
+      "impact": 1,
+      "effort": 1,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "no-quotes",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "Nothing on your site is quoted from a named person",
+      "whatWeFound": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100. For example, on https://www.pimlicoplumbers.com/: Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it.",
+      "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "What we found on each page",
+          "columns": [
+            "Page",
+            "Observation"
+          ],
+          "rows": [
+            [
+              "https://www.pimlicoplumbers.com/",
+              "s No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off al… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+            ],
+            [
+              "https://www.pimlicoplumbers.com/",
+              "s the perfect time to transform your bathroom. Book your free quote today before the offe… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+            ],
+            [
+              "https://www.pimlicoplumbers.com/",
+              "s the perfect time to book your boiler service. Service now. Save later BOOK NOW Get 10% … — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+        "steps": [
+          "Pick two recent customers and one member of staff.",
+          "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+          "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+          "If you already have testimonials, add the missing names and roles rather than writing new ones."
+        ],
+        "copyPaste": [
+          {
+            "label": "Template — replace everything in brackets with real detail",
+            "language": "html",
+            "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes plus waiting for replies"
+      },
+      "impact": 4,
+      "effort": 1,
+      "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    },
+    {
+      "id": "commodity-content",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "Your website could be any competitor’s website",
+      "whatWeFound": "The copy includes some specific details about the business, such as its location and pricing system, but also contains generic marketing language that could apply to any competitor. The use of phrases like '24/7 availability' and 'no hidden fees' are common in the industry and do not uniquely identify Pimlico Plumbers. We scored the copy 40/100 for how much of it only you could have written. Lines any competitor could also claim, quoted from your own pages: “Now's the perfect time to transform your bathroom.”; “Over half of boiler breakdowns happen in winter.”; “24/7 availability”; “No need to take time off work”.",
+      "whyItMatters": "Google states directly that unique, first-hand content is the strongest thing a site owner can do to appear in AI features — more than any technical change. The reason is that an engine choosing between five interchangeable pages has no reason to pick yours. Something only you know — your own process, your own results, your own numbers, the specific problem you keep seeing — is the only durable advantage here.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Interchangeable lines, quoted from your site",
+          "columns": [
+            "Line on your site",
+            "Problem"
+          ],
+          "rows": [
+            [
+              "Now's the perfect time to transform your bathroom.",
+              "Any competitor could write this word for word"
+            ],
+            [
+              "Over half of boiler breakdowns happen in winter.",
+              "Any competitor could write this word for word"
+            ],
+            [
+              "24/7 availability",
+              "Any competitor could write this word for word"
+            ],
+            [
+              "No need to take time off work",
+              "Any competitor could write this word for word"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "label": "Lines that are genuinely yours — do more of this",
+          "columns": [
+            "Line on your site",
+            "Why it works"
+          ],
+          "rows": [
+            [
+              "We are a London based multi-services company",
+              "Specific to you; an engine can attribute it"
+            ],
+            [
+              "At Pimlico, our helpful and experienced 24-hour call center team makes customers fully aware of our rates",
+              "Specific to you; an engine can attribute it"
+            ],
+            [
+              "With Pimlico Plumbers, you get the same rates* Monday to Sunday",
+              "Specific to you; an engine can attribute it"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Publish one page of something only you could write. Not a rewrite — new first-hand material.",
+        "steps": [
+          "Pick the question customers ask you most often that you have never written down.",
+          "Answer it the way you would on the phone, with the specifics: what you actually do, what it actually costs, what usually goes wrong, what you tell people to do instead.",
+          "Include your own numbers: how many of these you handle a year, how long it takes, typical price range.",
+          "One page like this is worth more than a rewrite of every existing page."
+        ],
+        "copyPaste": [
+          {
+            "label": "Outline to fill in",
+            "language": "markdown",
+            "content": "# [The exact question customers ask you most]\n\n**Short answer:** [one or two sentences]\n\n## What actually happens\n[Your real process, step by step, with how long each part takes]\n\n## What it costs\n[Real range, and what moves it up or down]\n\n## What usually goes wrong\n[The mistake you see most — this is the part no competitor will copy]\n\n## How we know\nWe have handled [your real number] of these in London since [year].\n\n> \"[A real customer sentence about this specific problem]\"\n> — [Full name], [role or location]",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "2 hours to write, and worth more than the rest of this list combined"
+      },
+      "impact": 5,
+      "effort": 3,
+      "basis": "Google Search Central names unique, non-commodity, first-hand content as the highest-leverage thing a site owner can do for AI features — above any technical trick."
+    },
+    {
+      "id": "paragraph-rewrites",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "3 of your paragraphs, rewritten and ready to paste",
+      "whatWeFound": "We took the 3 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+      "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "https://www.pimlicoplumbers.com/about-us/ — vague quantity words instead of a number, no concrete figure, nothing quoted from a named person",
+          "beforeLabel": "Currently on your site",
+          "before": "Our multi-skilled, multi-trade team of more than 200 workers deliver unrivalled services to both residential and commercial customers in and around the M25, with a fleet of fully equipped Pimlico vehicles helping them get the job done.",
+          "afterLabel": "The techniques applied were Statistics, by replacing 'more than 200 workers' with a placeholder for the actual number, Quotation, by adding a quote from a named person, and Cite sources, by pointing to a verifiable outside source.",
+          "after": "Our multi-skilled, multi-trade team of [number of workers] workers, led by [name and job title of the team leader], deliver services to both residential and commercial customers in and around the M25, with a fleet of [number of vehicles] fully equipped Pimlico vehicles helping them get the job done, as [name and job title of the customer] notes, according to a report by [source of the report]."
+        },
+        {
+          "kind": "compare",
+          "label": "https://www.pimlicoplumbers.com/services/plumbing/ — vague quantity words instead of a number, no concrete figure, nothing quoted from a named person",
+          "beforeLabel": "Currently on your site",
+          "before": "We have been offering plumbing as our core service for more than 45 years in London, and our local registered and trusted professional plumbers and engineers provide a service that is second to none.",
+          "afterLabel": "The techniques applied are statistics, by replacing vague quantity words with a specific number placeholder, quotation, by attributing a claim to a named person, and cite sources, by pointing a factual claim at a verifiable outside source",
+          "after": "We have been offering plumbing as our core service for more than 45 years in London, and our [number] local registered and trusted professional plumbers and engineers, as [name and job title of the customer] notes, provide a service that is highly regarded, according to a review by [name of publication or review platform]"
+        },
+        {
+          "kind": "compare",
+          "label": "https://www.pimlicoplumbers.com/ — no concrete figure, nothing quoted from a named person",
+          "beforeLabel": "Currently on your site",
+          "before": "Over half of boiler breakdowns happen in winter. Fix the issues this summer, before you're left in the cold. Book now and enjoy complete peace of mind this winter. *T&Cs apply",
+          "afterLabel": "The technique applied is quotation and citing sources, which changes the paragraph to attribute a claim to a named person and point to a verifiable outside source.",
+          "after": "According to [name and job title of the spokesperson], around [your actual percentage, e.g. 60] per cent of boiler breakdowns happen in winter, as stated in a report by [reliable source, e.g. the UK's Office for National Statistics]. Fix the issues this summer, before you're left in the cold, says [name and job title of the spokesperson]. Book now and enjoy complete peace of mind this winter. *T&Cs apply"
+        }
+      ],
+      "fix": {
+        "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+        "steps": [
+          "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+          "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+          "Paste over the original paragraph."
+        ],
+        "copyPaste": [
+          {
+            "label": "Replacement paragraph for https://www.pimlicoplumbers.com/about-us/",
+            "language": "text",
+            "content": "Our multi-skilled, multi-trade team of [number of workers] workers, led by [name and job title of the team leader], deliver services to both residential and commercial customers in and around the M25, with a fleet of [number of vehicles] fully equipped Pimlico vehicles helping them get the job done, as [name and job title of the customer] notes, according to a report by [source of the report].",
+            "needsOwnerInput": true
+          },
+          {
+            "label": "Replacement paragraph for https://www.pimlicoplumbers.com/services/plumbing/",
+            "language": "text",
+            "content": "We have been offering plumbing as our core service for more than 45 years in London, and our [number] local registered and trusted professional plumbers and engineers, as [name and job title of the customer] notes, provide a service that is highly regarded, according to a review by [name of publication or review platform]",
+            "needsOwnerInput": true
+          },
+          {
+            "label": "Replacement paragraph for https://www.pimlicoplumbers.com/",
+            "language": "text",
+            "content": "According to [name and job title of the spokesperson], around [your actual percentage, e.g. 60] per cent of boiler breakdowns happen in winter, as stated in a report by [reliable source, e.g. the UK's Office for National Statistics]. Fix the issues this summer, before you're left in the cold, says [name and job title of the spokesperson]. Book now and enjoy complete peace of mind this winter. *T&Cs apply",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20 minutes once you have the numbers"
+      },
+      "impact": 3,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    }
+  ],
+  "priorities": [
+    {
+      "finding": {
+        "id": "absent-discovery",
+        "check": "visibility",
+        "severity": "critical",
+        "title": "When customers ask AI for a recommendation in your category, you are never in the answer",
+        "whatWeFound": "Of 2 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I need a plumbing service in London. Who are the best ones and why?” — the engine searched the web and built its answer from 8 sources: brilliantplumbing.co.uk, plumus.com, metropolitanplumbing.co.uk, ak-plumbinglondon.com, kjcorgiltd.com, tgg.org.uk. pimlicoplumbers.com was not among them.",
+        "whyItMatters": "These are the questions that produce customers who have never heard of you. A customer asking this gets a shortlist, and you are not on it — plumbers-4u.co.uk is, on 2 of the 6 questions we asked. Note that this is separate from your Google ranking: you can be the top Google result for the same words and still be absent here, because the engine picks a handful of sources and summarises them rather than showing a list.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "The questions asked, and whether you appeared",
+            "columns": [
+              "Question a customer would ask",
+              "Result",
+              "Sources the engine used instead"
+            ],
+            "rows": [
+              [
+                "I need a plumbing service in London. Who are the best ones and why?",
+                "Absent",
+                "brilliantplumbing.co.uk, plumus.com, metropolitanplumbing.co.uk, ak-plumbinglondon.com"
+              ],
+              [
+                "What should I look for when choosing a plumbing service in London?",
+                "Absent",
+                "homecureplumbers.co.uk, maintracts.co.uk, mybuildally.co.uk, dwi.gov.uk"
+              ]
+            ]
+          },
+          {
+            "kind": "quote",
+            "label": "Verbatim answer to “I need a plumbing service in London. Who are the best ones and why?”",
+            "value": "Several highly-rated plumbing services operate across all London boroughs, each emphasizing 24/7 emergency availability, Gas Safe certification, and upfront, fixed pricing [1][2][3][4][5][6][7][8]. Brilliant Plumbing [1] and AK Plumbing [4] are notable for their 15-minute response targets and fixed-price guarantees. Plumus [2] highlights 60 years of combined experience, while Metropolitan Plumbing [3] and KJ Corgi LTD [5] emphasize long-standing local reputations of 15 and 28 years, respectively. The Gas Group [6] offers a transparent menu of service costs, and Plumbers4U [7] focuses on rigorous ISO-certified safety protocols for complex emergencies. You should compare these based on your specific borough and the urgency of your repair.",
+            "source": "Exa answer engine (live neural web search), live web search, 2026-08-06"
+          }
+        ],
+        "fix": {
+          "summary": "Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category.",
+          "steps": [
+            "Work through the source-pool table below: claim, complete and get reviews on every directory and review platform the engine cited.",
+            "Then fix the content problems in Check 3 — those are what make your own pages worth citing once they are found.",
+            "Re-run this audit in 4-6 weeks. Directory and review changes show up fastest; content changes take longer."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "2-3 hours for the listings, then ongoing"
+        },
+        "impact": 5,
+        "effort": 3,
+        "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+      },
+      "ratio": 1.67,
+      "rank": 1
+    },
+    {
+      "finding": {
+        "id": "source-pool",
+        "check": "visibility",
+        "severity": "high",
+        "title": "These are the pages AI engines actually read to answer questions about your category",
+        "whatWeFound": "Across 6 questions, the engine kept returning to the same non-competitor sources: en.wikipedia.org (encyclopaedia, cited on 1 question); ca.trustpilot.com (review platform, cited on 1 question); ie.trustpilot.com (review platform, cited on 1 question); yelp.co.uk (review platform, cited on 1 question).",
+        "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Where to appear, in the order the engine trusts them",
+            "columns": [
+              "Source",
+              "What it is",
+              "Times cited",
+              "How to get on it"
+            ],
+            "rows": [
+              [
+                "en.wikipedia.org",
+                "encyclopaedia",
+                "1",
+                "Not something to game. Being covered by press first is what eventually makes a page possible."
+              ],
+              [
+                "ca.trustpilot.com",
+                "review platform",
+                "1",
+                "Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+              ],
+              [
+                "ie.trustpilot.com",
+                "review platform",
+                "1",
+                "Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+              ],
+              [
+                "yelp.co.uk",
+                "review platform",
+                "1",
+                "Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+          "steps": [
+            "en.wikipedia.org — Not something to game. Being covered by press first is what eventually makes a page possible.",
+            "ca.trustpilot.com — Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions.",
+            "ie.trustpilot.com — Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions.",
+            "yelp.co.uk — Claim your profile and ask recent customers for reviews. Engines quote review platforms heavily for \"is X any good\" questions."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20-30 minutes per listing"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+      },
+      "ratio": 2,
+      "rank": 2
+    },
+    {
+      "finding": {
+        "id": "described-by-others",
+        "check": "visibility",
+        "severity": "high",
+        "title": "AI engines describe your business using someone else’s pages",
+        "whatWeFound": "On 2 question(s), the engine named Pimlico Plumbers in its answer but did not use your website as a source. For “Is Pimlico Plumbers in London any good? What do customers say about them?” it cited ratingfacts.com, pressorbit.co.uk, ca.trustpilot.com, ie.trustpilot.com, wefix.london — pimlicoplumbers.com is not in that list.",
+        "whyItMatters": "The engine knows you exist but is getting its facts from third parties: directories, old reviews, aggregator pages. Whatever those pages say about your prices, opening hours, services or reputation is what the customer is told — including anything out of date. You have brand recognition here and no control over the description.",
+        "evidence": [
+          {
+            "kind": "quote",
+            "label": "What the engine says about you (“Is Pimlico Plumbers in London any good? What do customers say about them?”)",
+            "value": "Customer sentiment regarding Pimlico Plumbers is mixed [1][2]. Many clients praise the company for the professionalism, skill, and punctuality of its engineers, often highlighting successful emergency repairs [1][3][4][2]. Conversely, a significant number of customers report dissatisfaction regarding high pricing, hidden charges, and inconsistent communication [1][3][2]. Some recent reviews also express frustration over alleged declines in service quality and reliability [3][4][5]. Because the company does not utilize a centralized, verified review platform, experiences vary widely based on individual service calls [2].",
+            "source": "Exa answer engine (live neural web search), live web search"
+          },
+          {
+            "kind": "table",
+            "label": "Sources it used instead of your website",
+            "columns": [
+              "Question",
+              "Sources cited"
+            ],
+            "rows": [
+              [
+                "Is Pimlico Plumbers in London any good? What do customers say about t…",
+                "ratingfacts.com, pressorbit.co.uk, ca.trustpilot.com, ie.trustpilot.com, wefix.london, yelp.co.uk, localpage.uk, b2bcustomerexperience.co.uk"
+              ],
+              [
+                "How does Pimlico Plumbers compare to other plumbing services in Londo…",
+                "renzy.co.uk, bestdirectory.co.uk, abbeyplumbers.co.uk, indigoplumbers.co.uk, fanaticplumbers.co.uk, plumbers-4u.co.uk, phamnews.co.uk, growjo.com"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Put the facts an engine needs in plain text on your own pages, so yours is the easiest page to quote — then correct the third-party pages it is using instead.",
+          "steps": [
+            "Make sure your homepage and services pages state, in ordinary sentences, what you do, where you do it, who for, and what it costs.",
+            "Open each third-party page listed above and correct anything out of date.",
+            "Where a page cannot be corrected, publishing the correct fact clearly on your own site is the next best thing."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "1-2 hours"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+      },
+      "ratio": 2,
+      "rank": 3
+    },
+    {
+      "finding": {
+        "id": "no-quotes",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "Nothing on your site is quoted from a named person",
+        "whatWeFound": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100. For example, on https://www.pimlicoplumbers.com/: Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it.",
+        "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "What we found on each page",
+            "columns": [
+              "Page",
+              "Observation"
+            ],
+            "rows": [
+              [
+                "https://www.pimlicoplumbers.com/",
+                "s No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off al… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+              ],
+              [
+                "https://www.pimlicoplumbers.com/",
+                "s the perfect time to transform your bathroom. Book your free quote today before the offe… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+              ],
+              [
+                "https://www.pimlicoplumbers.com/",
+                "s the perfect time to book your boiler service. Service now. Save later BOOK NOW Get 10% … — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+          "steps": [
+            "Pick two recent customers and one member of staff.",
+            "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+            "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+            "If you already have testimonials, add the missing names and roles rather than writing new ones."
+          ],
+          "copyPaste": [
+            {
+              "label": "Template — replace everything in brackets with real detail",
+              "language": "html",
+              "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes plus waiting for replies"
+        },
+        "impact": 4,
+        "effort": 1,
+        "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 4,
+      "rank": 4
+    },
+    {
+      "finding": {
+        "id": "paragraph-rewrites",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "3 of your paragraphs, rewritten and ready to paste",
+        "whatWeFound": "We took the 3 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+        "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "https://www.pimlicoplumbers.com/about-us/ — vague quantity words instead of a number, no concrete figure, nothing quoted from a named person",
+            "beforeLabel": "Currently on your site",
+            "before": "Our multi-skilled, multi-trade team of more than 200 workers deliver unrivalled services to both residential and commercial customers in and around the M25, with a fleet of fully equipped Pimlico vehicles helping them get the job done.",
+            "afterLabel": "The techniques applied were Statistics, by replacing 'more than 200 workers' with a placeholder for the actual number, Quotation, by adding a quote from a named person, and Cite sources, by pointing to a verifiable outside source.",
+            "after": "Our multi-skilled, multi-trade team of [number of workers] workers, led by [name and job title of the team leader], deliver services to both residential and commercial customers in and around the M25, with a fleet of [number of vehicles] fully equipped Pimlico vehicles helping them get the job done, as [name and job title of the customer] notes, according to a report by [source of the report]."
+          },
+          {
+            "kind": "compare",
+            "label": "https://www.pimlicoplumbers.com/services/plumbing/ — vague quantity words instead of a number, no concrete figure, nothing quoted from a named person",
+            "beforeLabel": "Currently on your site",
+            "before": "We have been offering plumbing as our core service for more than 45 years in London, and our local registered and trusted professional plumbers and engineers provide a service that is second to none.",
+            "afterLabel": "The techniques applied are statistics, by replacing vague quantity words with a specific number placeholder, quotation, by attributing a claim to a named person, and cite sources, by pointing a factual claim at a verifiable outside source",
+            "after": "We have been offering plumbing as our core service for more than 45 years in London, and our [number] local registered and trusted professional plumbers and engineers, as [name and job title of the customer] notes, provide a service that is highly regarded, according to a review by [name of publication or review platform]"
+          },
+          {
+            "kind": "compare",
+            "label": "https://www.pimlicoplumbers.com/ — no concrete figure, nothing quoted from a named person",
+            "beforeLabel": "Currently on your site",
+            "before": "Over half of boiler breakdowns happen in winter. Fix the issues this summer, before you're left in the cold. Book now and enjoy complete peace of mind this winter. *T&Cs apply",
+            "afterLabel": "The technique applied is quotation and citing sources, which changes the paragraph to attribute a claim to a named person and point to a verifiable outside source.",
+            "after": "According to [name and job title of the spokesperson], around [your actual percentage, e.g. 60] per cent of boiler breakdowns happen in winter, as stated in a report by [reliable source, e.g. the UK's Office for National Statistics]. Fix the issues this summer, before you're left in the cold, says [name and job title of the spokesperson]. Book now and enjoy complete peace of mind this winter. *T&Cs apply"
+          }
+        ],
+        "fix": {
+          "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+          "steps": [
+            "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+            "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+            "Paste over the original paragraph."
+          ],
+          "copyPaste": [
+            {
+              "label": "Replacement paragraph for https://www.pimlicoplumbers.com/about-us/",
+              "language": "text",
+              "content": "Our multi-skilled, multi-trade team of [number of workers] workers, led by [name and job title of the team leader], deliver services to both residential and commercial customers in and around the M25, with a fleet of [number of vehicles] fully equipped Pimlico vehicles helping them get the job done, as [name and job title of the customer] notes, according to a report by [source of the report].",
+              "needsOwnerInput": true
+            },
+            {
+              "label": "Replacement paragraph for https://www.pimlicoplumbers.com/services/plumbing/",
+              "language": "text",
+              "content": "We have been offering plumbing as our core service for more than 45 years in London, and our [number] local registered and trusted professional plumbers and engineers, as [name and job title of the customer] notes, provide a service that is highly regarded, according to a review by [name of publication or review platform]",
+              "needsOwnerInput": true
+            },
+            {
+              "label": "Replacement paragraph for https://www.pimlicoplumbers.com/",
+              "language": "text",
+              "content": "According to [name and job title of the spokesperson], around [your actual percentage, e.g. 60] per cent of boiler breakdowns happen in winter, as stated in a report by [reliable source, e.g. the UK's Office for National Statistics]. Fix the issues this summer, before you're left in the cold, says [name and job title of the spokesperson]. Book now and enjoy complete peace of mind this winter. *T&Cs apply",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20 minutes once you have the numbers"
+        },
+        "impact": 3,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 3,
+      "rank": 5
+    },
+    {
+      "finding": {
+        "id": "commodity-content",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "Your website could be any competitor’s website",
+        "whatWeFound": "The copy includes some specific details about the business, such as its location and pricing system, but also contains generic marketing language that could apply to any competitor. The use of phrases like '24/7 availability' and 'no hidden fees' are common in the industry and do not uniquely identify Pimlico Plumbers. We scored the copy 40/100 for how much of it only you could have written. Lines any competitor could also claim, quoted from your own pages: “Now's the perfect time to transform your bathroom.”; “Over half of boiler breakdowns happen in winter.”; “24/7 availability”; “No need to take time off work”.",
+        "whyItMatters": "Google states directly that unique, first-hand content is the strongest thing a site owner can do to appear in AI features — more than any technical change. The reason is that an engine choosing between five interchangeable pages has no reason to pick yours. Something only you know — your own process, your own results, your own numbers, the specific problem you keep seeing — is the only durable advantage here.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Interchangeable lines, quoted from your site",
+            "columns": [
+              "Line on your site",
+              "Problem"
+            ],
+            "rows": [
+              [
+                "Now's the perfect time to transform your bathroom.",
+                "Any competitor could write this word for word"
+              ],
+              [
+                "Over half of boiler breakdowns happen in winter.",
+                "Any competitor could write this word for word"
+              ],
+              [
+                "24/7 availability",
+                "Any competitor could write this word for word"
+              ],
+              [
+                "No need to take time off work",
+                "Any competitor could write this word for word"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "label": "Lines that are genuinely yours — do more of this",
+            "columns": [
+              "Line on your site",
+              "Why it works"
+            ],
+            "rows": [
+              [
+                "We are a London based multi-services company",
+                "Specific to you; an engine can attribute it"
+              ],
+              [
+                "At Pimlico, our helpful and experienced 24-hour call center team makes customers fully aware of our rates",
+                "Specific to you; an engine can attribute it"
+              ],
+              [
+                "With Pimlico Plumbers, you get the same rates* Monday to Sunday",
+                "Specific to you; an engine can attribute it"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Publish one page of something only you could write. Not a rewrite — new first-hand material.",
+          "steps": [
+            "Pick the question customers ask you most often that you have never written down.",
+            "Answer it the way you would on the phone, with the specifics: what you actually do, what it actually costs, what usually goes wrong, what you tell people to do instead.",
+            "Include your own numbers: how many of these you handle a year, how long it takes, typical price range.",
+            "One page like this is worth more than a rewrite of every existing page."
+          ],
+          "copyPaste": [
+            {
+              "label": "Outline to fill in",
+              "language": "markdown",
+              "content": "# [The exact question customers ask you most]\n\n**Short answer:** [one or two sentences]\n\n## What actually happens\n[Your real process, step by step, with how long each part takes]\n\n## What it costs\n[Real range, and what moves it up or down]\n\n## What usually goes wrong\n[The mistake you see most — this is the part no competitor will copy]\n\n## How we know\nWe have handled [your real number] of these in London since [year].\n\n> \"[A real customer sentence about this specific problem]\"\n> — [Full name], [role or location]",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "2 hours to write, and worth more than the rest of this list combined"
+        },
+        "impact": 5,
+        "effort": 3,
+        "basis": "Google Search Central names unique, non-commodity, first-hand content as the highest-leverage thing a site owner can do for AI features — above any technical trick."
+      },
+      "ratio": 1.67,
+      "rank": 6
+    },
+    {
+      "finding": {
+        "id": "js-only-content",
+        "check": "crawlability",
+        "severity": "medium",
+        "title": "Most of your page only exists after JavaScript runs",
+        "whatWeFound": "A plain request for https://www.pimlicoplumbers.com/ — what a lightweight crawler receives — returned 2,537 readable words. The same page loaded in a full browser had 897 words (100% parity). Specific things present for a browser but absent from the plain response: Phone number (\"02080159070\").",
+        "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "What each visitor sees",
+            "beforeLabel": "Plain request — what an AI crawler gets (2,537 words)",
+            "before": "London's No.1 - improving and maintaining properties for over 45 years Trustpilot Get 25% off all kitchen styles Don't miss out on our biggest discount yet. Book your FREE consultation today! T&Cs apply FIND OUT MORE Get 10% off bathroom installations Now's the perfect time to transform your bathroom. Book your free quote today before the offer ends. T&C's apply FIND OUT MORE Summer sale – 10% of…",
+            "afterLabel": "Full browser — what a person gets (897 words)",
+            "after": "London's No.1 - improving and maintaining properties for over 45 years Get 25% off all kitchen styles Don't miss out on our biggest discount yet. Book your FREE consultation today! T&Cs apply FIND OUT MORE Plumbing We offer solutions for any plumbing problem, from leaks to a whole new bathroom. Heating Professional heating engineers offering boiler and central heating services Electrics Our elect…"
+          },
+          {
+            "kind": "table",
+            "label": "Facts an AI crawler cannot see",
+            "columns": [
+              "Type",
+              "Value visible only to browsers"
+            ],
+            "rows": [
+              [
+                "Phone number",
+                "02080159070"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+          "steps": [
+            "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+            "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+            "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+            "To verify: run `curl -s https://www.pimlicoplumbers.com/ | wc -w` and check the number is close to what a browser shows."
+          ],
+          "copyPaste": [
+            {
+              "label": "Check it yourself from a terminal",
+              "language": "bash",
+              "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://www.pimlicoplumbers.com/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+            }
+          ],
+          "whoDoesIt": "Your web developer",
+          "timeEstimate": "Half a day to a few days, depending on the framework"
+        },
+        "impact": 4,
+        "effort": 4,
+        "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+      },
+      "ratio": 1,
+      "rank": 7
+    }
+  ],
+  "limitations": [
+    "Check 1 was run against Exa answer engine (live neural web search). No engine here is ChatGPT or Claude themselves — neither exposes the sources behind a consumer answer through an API. Those are checked by hand where a spot-check file exists for this business, and every hand-recorded result is labelled as such.",
+    "An engine that answers without searching the web is recorded separately and excluded from the score. We observed no retrieval decision in those cases, so treating them as \"not visible\" would be inventing a result — but the answer still reaches customers, which is why it gets its own finding.",
+    "AI answers are not deterministic. The same question can return different sources an hour later, and answers vary by user, location and engine version. Treat a single run as a sample: absence across several questions is meaningful, absence on one is not.",
+    "Google publishes an AI-features performance report inside Search Console, but it requires the site owner’s own login. This tool cannot read it, and does not guess at it — check it yourself under Performance → Search type, and compare it with Check 1.",
+    "Content quality was judged on 5 page(s) — the homepage plus the most substantial pages linked from it. This is a sample of the site, not a full crawl.",
+    "The live crawler probe changes only the name the request gives for itself. Firewalls that verify crawlers by IP address will refuse our test request even when they would accept the real crawler, so a \"refused\" result is strong evidence rather than proof. Every such finding says how to confirm it in about a minute.",
+    "The content weights in Check 3 come from a controlled study run against GPT-3.5-era generative engines and Perplexity in 2023-24 (Aggarwal et al., KDD 2024). It is the best empirical evidence available on what raises citation rates, but it is a strong prior rather than a guarantee about how every current engine behaves.",
+    "llms.txt is deliberately not scored. Google states plainly that Google Search ignores it, and no major engine has confirmed using it. Its status is reported as a footnote so you can see it was checked, not skipped."
+  ],
+  "runWarnings": [
+    "Perplexity (Sonar, live web search) could not be used: OpenRouter refused the request for lack of credit (HTTP 402). Top up at openrouter.ai/settings/credits, or remove OPENROUTER_API_KEY to fall back to the free engines.",
+    "OpenAI GPT-4o mini with live web search could not be used: OpenRouter refused the request for lack of credit (HTTP 402). Top up at openrouter.ai/settings/credits, or remove OPENROUTER_API_KEY to fall back to the free engines.",
+    "Gemini with live Google Search grounding could not be used: Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine."
+  ],
+  "providers": [
+    {
+      "name": "Perplexity (Sonar, live web search)",
+      "usedFor": "Check 1 — not used on this run. OpenRouter refused the request for lack of credit (HTTP 402). Top up at openrouter.ai/settings/credits, or remove OPENROUTER_API_KEY to fall back to the free engines.",
+      "model": "perplexity/sonar",
+      "live": false
+    },
+    {
+      "name": "OpenAI GPT-4o mini with live web search",
+      "usedFor": "Check 1 — not used on this run. OpenRouter refused the request for lack of credit (HTTP 402). Top up at openrouter.ai/settings/credits, or remove OPENROUTER_API_KEY to fall back to the free engines.",
+      "model": "openai/gpt-4o-mini:online",
+      "live": false
+    },
+    {
+      "name": "Exa answer engine (live neural web search)",
+      "usedFor": "Check 1 — put 6 customer question(s) to this engine and recorded which pages it retrieved. A retrieval-augmented answer engine: it searches the live web, writes an answer, and returns the pages it cited. Evidence of what an AI answer built from current web sources looks like for this question — though Exa is a search API rather than a consumer assistant like ChatGPT or Perplexity.",
+      "model": "exa/answer",
+      "live": true
+    },
+    {
+      "name": "Gemini with live Google Search grounding",
+      "usedFor": "Check 1 — not used on this run. Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+      "model": "gemini-flash-latest",
+      "live": false
+    },
+    {
+      "name": "Groq compound with live web search",
+      "usedFor": "Check 1 — not used on this run. Not needed — Perplexity (Sonar, live web search) and OpenAI GPT-4o mini with live web search and Exa answer engine (live neural web search) and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+      "model": "groq/compound",
+      "live": false
+    },
+    {
+      "name": "Groq (text model)",
+      "usedFor": "Business identity, the \"could a competitor say this?\" judgement, and the rewritten paragraphs",
+      "model": "llama-3.3-70b-versatile",
+      "live": true
+    },
+    {
+      "name": "Playwright (headless Chromium)",
+      "usedFor": "Check 2 — comparing what a browser sees against what a plain crawler receives",
+      "model": "chromium",
+      "live": true
+    }
+  ]
+}

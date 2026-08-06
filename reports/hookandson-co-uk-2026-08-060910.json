@@ -1,0 +1,1841 @@
+{
+  "schemaVersion": 2,
+  "slug": "hookandson-co-uk-2026-08-060910",
+  "generatedAt": "2026-08-06T09:10:53.522Z",
+  "durationMs": 34356,
+  "input": {
+    "url": "https://www.hookandson.co.uk"
+  },
+  "target": {
+    "url": "https://www.hookandson.co.uk/",
+    "domain": "hookandson.co.uk",
+    "finalUrl": "https://www.hookandson.co.uk/"
+  },
+  "identity": {
+    "name": "Hook & Son",
+    "category": "raw dairy farm",
+    "location": "Hailsham",
+    "isLocal": true,
+    "summary": "Hook & Son sells raw milk, cream, butter, yoghurt, and ghee directly to the public from their farm",
+    "namedCompetitors": [],
+    "provenance": {
+      "name": "schema.org JSON-LD on the homepage",
+      "category": "read off the website copy by the language model",
+      "location": "schema.org postal address on the homepage",
+      "isLocal": "language model judgement, cross-checked against whether a location was found",
+      "summary": "language model, one sentence from the site copy"
+    }
+  },
+  "score": {
+    "overall": 86,
+    "band": {
+      "label": "Strong",
+      "description": "AI engines can read you and do cite you. Protect this and keep the content fresh."
+    },
+    "components": [
+      {
+        "id": "visibility",
+        "label": "AI Answer Presence",
+        "score": 88,
+        "weight": 0.45,
+        "detail": "Whether live AI engines actually cite you when asked questions your customers ask.",
+        "math": "Discovery questions 85 × 0.5 + Brand questions 85 × 0.3 + Comparison questions 100 × 0.2 ÷ 1 = 88/100. Scored over 6 answer(s) where the engine actually searched the web.",
+        "subComponents": [
+          {
+            "id": "visibility-discovery",
+            "label": "Discovery questions",
+            "score": 85,
+            "weight": 0.5,
+            "detail": "Questions where nobody types your name. This is where new customers come from.",
+            "math": "“I need a raw dairy farm in Hailsham. Who are t…” → cited in the top 3 sources (1); “What should I look for when choosing a raw dai…” → cited further down (0.7). Total 1.7 of 2 possible = 85/100."
+          },
+          {
+            "id": "visibility-brand",
+            "label": "Brand questions",
+            "score": 85,
+            "weight": 0.3,
+            "detail": "Questions where the customer already knows your name. Failing here is an emergency.",
+            "math": "“What is Hook & Son, based in Hailsham? What do…” → cited in the top 3 sources (1); “Is Hook & Son in Hailsham any good? What do cu…” → cited further down (0.7). Total 1.7 of 2 possible = 85/100."
+          },
+          {
+            "id": "visibility-comparison",
+            "label": "Comparison questions",
+            "score": 100,
+            "weight": 0.2,
+            "detail": "Shortlist and pricing questions — the moment a buyer decides between you and someone else.",
+            "math": "“How does Hook & Son compare to other raw dairy…” → cited in the top 3 sources (1); “How much does raw dairy farm in Hailsham typic…” → cited in the top 3 sources (1). Total 2 of 2 possible = 100/100."
+          }
+        ]
+      },
+      {
+        "id": "crawlability",
+        "label": "AI Crawlability",
+        "score": 98,
+        "weight": 0.3,
+        "detail": "Whether AI engines can physically fetch and read your pages at all.",
+        "math": "Retrieval crawlers can fetch you 100 × 0.5 + Eligible for Google AI Overviews 100 × 0.25 + Readable without JavaScript 90 × 0.2 + Training crawlers allowed 100 × 0.05 = 98/100.",
+        "subComponents": [
+          {
+            "id": "crawl-retrieval",
+            "label": "Retrieval crawlers can fetch you",
+            "score": 100,
+            "weight": 0.5,
+            "detail": "These are the crawlers that fetch your page so an engine can quote it in an answer right now. Blocking one makes you uncitable in that product.",
+            "math": "Weighted across 7 retrieval crawlers: 17 of 17 possible = 100/100. All allowed."
+          },
+          {
+            "id": "crawl-google",
+            "label": "Eligible for Google AI Overviews",
+            "score": 100,
+            "weight": 0.25,
+            "detail": "Google’s AI Overviews and AI Mode read the normal Search index, so the requirement is ordinary indexability — not a separate AI file.",
+            "math": "Googlebot allowed in robots.txt: pass (4); Homepage returns a success status: pass (3); Not marked \"noindex\": pass (3); Has a page title: pass (1); Has a meta description: pass (0.5) = 100/100."
+          },
+          {
+            "id": "crawl-render",
+            "label": "Readable without JavaScript",
+            "score": 90,
+            "weight": 0.2,
+            "detail": "Google renders JavaScript. The other AI crawlers are much less reliable at it, so content that only appears after scripts run is content they may never see.",
+            "math": "Plain HTTP fetch saw 367 words; a real browser saw 367. Parity 100%, minus 10 for 1 key fact(s) missing from the raw HTML = 90/100."
+          },
+          {
+            "id": "crawl-training",
+            "label": "Training crawlers allowed",
+            "score": 100,
+            "weight": 0.05,
+            "detail": "Affects whether future models remember your brand at all. Blocking these is a legitimate choice, so it barely moves the score.",
+            "math": "Weighted across 6 training crawlers = 100/100."
+          }
+        ]
+      },
+      {
+        "id": "credibility",
+        "label": "Citation-Worthiness",
+        "score": 69,
+        "weight": 0.25,
+        "detail": "Once an engine has read your page, how likely it is to quote you rather than the next result.",
+        "math": "Quotes from named people 45 × 0.24 + Concrete numbers instead of vague claims 97 × 0.23 + Links to outside sources that back up claims 29 × 0.21 + How easy the writing is to follow 100 × 0.13 + Says something only you could say 90 × 0.19 = 69 = 69/100.",
+        "subComponents": [
+          {
+            "id": "content-quotations",
+            "label": "Quotes from named people",
+            "score": 45,
+            "weight": 0.24,
+            "detail": "Quotation Addition, the largest single effect in the paper (+25-40% visibility)",
+            "math": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100."
+          },
+          {
+            "id": "content-statistics",
+            "label": "Concrete numbers instead of vague claims",
+            "score": 97,
+            "weight": 0.23,
+            "detail": "Statistics Addition (+24-37%)",
+            "math": "5 distinct figures inside real sentences across 889 words = 5.6 per 1,000 words. Target is 6 per 1,000 → score 97/100. 1 sentences use a vague quantity word instead."
+          },
+          {
+            "id": "content-citations",
+            "label": "Links to outside sources that back up claims",
+            "score": 29,
+            "weight": 0.21,
+            "detail": "Cite Sources (+22-30%, and largest for lower-ranked sites)",
+            "math": "9 unique outbound links: 0 authority (×3), 0 press (×2), 1 general (×0.5, capped at 2 points total), 8 social (×0) = 0.5 weighted points. Target is 6 → score 29/100."
+          },
+          {
+            "id": "content-readability",
+            "label": "How easy the writing is to follow",
+            "score": 100,
+            "weight": 0.13,
+            "detail": "Fluency Optimisation (+15-30%); Flesch is an admitted proxy for it",
+            "math": "Flesch Reading Ease 63.9 (reading age ~grade 10.3) across 820 words of body text. Full marks for 55-80, tapering to zero at 15 → score 100/100."
+          },
+          {
+            "id": "content-specificity",
+            "label": "Says something only you could say",
+            "score": 90,
+            "weight": 0.19,
+            "detail": "Google Search Central: non-commodity, unique-point-of-view content",
+            "math": "Language-model judgement over 5 quoted passages from your own copy → 90/100. The website copy is full of first-hand details, such as the farm's history, specific farming practices, and personal anecdotes from the owners. The text includes named specifics, like the farm's location, the owners' names, and the types of grass and clover used. This level of detail makes the copy highly specific to Hook & Son."
+          }
+        ]
+      }
+    ],
+    "caps": [],
+    "formula": "AI Answer Presence 88 × 45%  +  AI Crawlability 98 × 30%  +  Citation-Worthiness 69 × 25%  =  86"
+  },
+  "headline": {
+    "verdict": "Hook & Son is being cited by AI engines on the questions we tested — the work now is holding that position and closing the gaps below.",
+    "bullets": [
+      "Across 6 live AI answers where the engine searched the web, your website was used as a source on 6 of them.",
+      "bigbarn.co.uk was cited on 5 of the questions we asked — including ones where you were absent entirely.",
+      "Start here: Claim and complete a listing on each source above, starting with the most-cited. (20-30 minutes per listing, You, today).",
+      "Overall AI visibility score 86/100. Every number in this report shows the arithmetic behind it, and every finding names the page it came from."
+    ]
+  },
+  "visibility": {
+    "available": true,
+    "engine": "Exa answer engine (live neural web search) (exa/answer)",
+    "engines": [
+      {
+        "id": "perplexity-sonar",
+        "label": "Perplexity (Sonar, live web search)",
+        "model": "perplexity/sonar",
+        "evidenceMeaning": "Perplexity itself, via OpenRouter — one of the AI search products your customers actually use, answering with live web search and returning the pages it cited.",
+        "used": false,
+        "unavailableReason": "No API key configured for Perplexity (Sonar, live web search).",
+        "queriesRun": 0
+      },
+      {
+        "id": "openai-online",
+        "label": "OpenAI GPT-4o mini with live web search",
+        "model": "openai/gpt-4o-mini:online",
+        "evidenceMeaning": "An OpenAI model answering with live web search attached. A close stand-in for \"ChatGPT with search turned on\" — the same retrieve-then-answer behaviour, though not the ChatGPT product itself.",
+        "used": false,
+        "unavailableReason": "No API key configured for OpenAI GPT-4o mini with live web search.",
+        "queriesRun": 0
+      },
+      {
+        "id": "exa-answer",
+        "label": "Exa answer engine (live neural web search)",
+        "model": "exa/answer",
+        "evidenceMeaning": "A retrieval-augmented answer engine: it searches the live web, writes an answer, and returns the pages it cited. Evidence of what an AI answer built from current web sources looks like for this question — though Exa is a search API rather than a consumer assistant like ChatGPT or Perplexity.",
+        "used": true,
+        "queriesRun": 6
+      },
+      {
+        "id": "gemini-grounded",
+        "label": "Gemini with live Google Search grounding",
+        "model": "gemini-flash-latest",
+        "evidenceMeaning": "The closest available proxy for Google AI Overviews and AI Mode, which are built on the same Google Search index this engine grounds against.",
+        "used": false,
+        "unavailableReason": "Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+        "queriesRun": 0
+      },
+      {
+        "id": "groq-compound",
+        "label": "Groq compound with live web search",
+        "model": "groq/compound",
+        "evidenceMeaning": "Evidence of the general \"assistant searches the web, then writes an answer from what it found\" behaviour that ChatGPT search and Perplexity also use. It is not those products, and it does not use Google's index.",
+        "used": false,
+        "unavailableReason": "Not needed — Exa answer engine (live neural web search) and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+        "queriesRun": 0
+      }
+    ],
+    "queries": [
+      {
+        "query": "What is Hook & Son, based in Hailsham? What do they do?",
+        "tier": "brand",
+        "rationale": "The most basic test there is. If the engine answers this without citing your own website, it is describing your business using someone else’s words.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Hook & Son is a family-owned, organic dairy farm based at Longleys Farm in Hailsham, East Sussex [1][2][3]. Operated by Phil and Steve Hook, the farm specializes in producing and selling grass-fed dairy products, including raw and pasteurised milk, cream, butter, yoghurt, and ghee, as well as grass-finished beef and rose veal [4][1][5][6]. They distribute their produce directly to customers through their own delivery rounds, farmers' markets, an online courier service, and a flagship shop in London's Borough Market [1][7].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.hookandson.co.uk/our-story",
+            "domain": "hookandson.co.uk",
+            "title": "Our Story | Hook & Son",
+            "position": 1,
+            "isTarget": true
+          },
+          {
+            "url": "https://find-and-update.company-information.service.gov.uk/company/10109288",
+            "domain": "find-and-update.company-information.service.gov.uk",
+            "title": "PGT HOOK AND SON LIMITED overview - Find and update company information - GOV.UK",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hookandson.co.uk/the-farm",
+            "domain": "hookandson.co.uk",
+            "title": "The Farm | Hook & Son",
+            "position": 3,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.hookandson.co.uk/",
+            "domain": "hookandson.co.uk",
+            "title": "Hook & Son – Raw Milk, Cream, Butter, Yoghurt, Ghee",
+            "position": 4,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.bigbarn.co.uk/producer/town/hook-son-raw-milk-22742/",
+            "domain": "bigbarn.co.uk",
+            "title": "Hook & Son Raw Milk Hailsham",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.thecompanycheck.com/company/b/hook-son/5y15qs4d41npfm26v",
+            "domain": "thecompanycheck.com",
+            "title": "Hook Son — Company Profile | The Company Check",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://agriculture.businessmap.uk/hook-son/",
+            "domain": "agriculture.businessmap.uk",
+            "title": "Hook & Son - Hailsham AgriConnect Hub",
+            "position": 7,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "find-and-update.company-information.service.gov.uk",
+          "bigbarn.co.uk",
+          "thecompanycheck.com",
+          "agriculture.businessmap.uk"
+        ]
+      },
+      {
+        "query": "Is Hook & Son in Hailsham any good? What do customers say about them?",
+        "tier": "brand",
+        "rationale": "Reputation questions are extremely common in AI chat. Whoever gets cited here controls how your business is described to a buyer.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Customers generally praise Hook & Son for the taste and quality of their grass-fed dairy products and meat, often highlighting the health benefits of their raw milk [1][2]. However, the business has received a food hygiene rating of 1 out of 5—indicating major improvement is necessary—following inspections in September 2025 and March 2026 [3][4]. Inspectors cited issues with food handling, cleanliness, and the management of food safety [5][3]. The owner disputes these ratings, claiming they reflect prejudice against raw milk producers, a stance the Food Standards Agency explicitly denies [3][6].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://hook-son.wheree.com/",
+            "domain": "hook-son.wheree.com",
+            "title": "HOOK & SON - Reviews, Photos & Phone Number - Updated June 2026 - Farmers Market Store in Hailsham Central and North, Wealden City - Wheree",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bigbarn.co.uk/producer/town/hook-son-raw-milk-22742/",
+            "domain": "bigbarn.co.uk",
+            "title": "Hook & Son Raw Milk Hailsham",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.theargus.co.uk/news/26296407.hailsham-raw-milk-producer-given-low-hygiene-rating/",
+            "domain": "theargus.co.uk",
+            "title": "Hailsham raw milk producer given low hygiene rating again | The Argus",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.eatible.co.uk/south-east/wealden/p-g-t-hook-son",
+            "domain": "eatible.co.uk",
+            "title": "Food Hygiene Rating 1/5 for P G T Hook & Son, HAILSHAM, BN27 1ER | Eatible",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://hygieneratings.uk/179586-p-g-t-hook-son-hailsham",
+            "domain": "hygieneratings.uk",
+            "title": "P G T Hook & Son, Hailsham",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.theargus.co.uk/news/25543170.hailsham-raw-milk-producer-defends-low-hygiene-rating/",
+            "domain": "theargus.co.uk",
+            "title": "Hailsham raw milk producer defends low hygiene rating | The Argus",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.misterwhat.co.uk/company/937474-hook-son-hailsham",
+            "domain": "misterwhat.co.uk",
+            "title": "Hook & Son Hailsham BN27 1ER, Dairies",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hookandson.co.uk/our-story",
+            "domain": "hookandson.co.uk",
+            "title": "Our Story | Hook & Son",
+            "position": 8,
+            "isTarget": true
+          }
+        ],
+        "outcome": "cited",
+        "points": 0.7,
+        "competitorDomains": [
+          "hook-son.wheree.com",
+          "bigbarn.co.uk",
+          "theargus.co.uk",
+          "eatible.co.uk",
+          "hygieneratings.uk",
+          "misterwhat.co.uk"
+        ]
+      },
+      {
+        "query": "I need a raw dairy farm in Hailsham. Who are the best ones and why?",
+        "tier": "discovery",
+        "rationale": "The single most valuable question for a local business, and the one where being absent costs real money. Your name is not in the question — you have to be found, not looked up. Phrased the way a person actually talks to a chatbot rather than as keywords.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "In Hailsham, there are two primary providers of raw dairy:\n\nHook & Son is a well-established organic, grass-fed dairy farm at Longleys Farm that has been in operation for over 250 years [1][2]. They produce a wide range of raw dairy products, including milk, cream, butter, yoghurt, and ghee, and offer a doorstep delivery service throughout East Sussex as well as nationwide courier delivery [3][1][4].\n\nButterworth Farmers is an ethical micro-dairy located at Hackhurst Farm [5]. They specialize in cream-topped raw milk from Jersey and Dexter cows and sell their products directly from the farm and at various local markets [5].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.hookandson.co.uk/our-story",
+            "domain": "hookandson.co.uk",
+            "title": "Our Story | Hook & Son",
+            "position": 1,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.hookandson.co.uk/the-farm",
+            "domain": "hookandson.co.uk",
+            "title": "The Farm | Hook & Son",
+            "position": 2,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.hookandson.co.uk/",
+            "domain": "hookandson.co.uk",
+            "title": "Hook & Son – Raw Milk, Cream, Butter, Yoghurt, Ghee",
+            "position": 3,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.hookandson.co.uk/doorstep-delivery",
+            "domain": "hookandson.co.uk",
+            "title": "Doorstep Delivery | Hook & Son",
+            "position": 4,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.foodbevg.com/GB/Hailsham/118206604626885/Butterworth-Farmers",
+            "domain": "foodbevg.com",
+            "title": "Butterworth Farmers, Hackhurst Farm, Hackhurst Lane, Hailsham (2026)",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bigbarn.co.uk/producer/town/hook-son-raw-milk-22742/",
+            "domain": "bigbarn.co.uk",
+            "title": "Hook & Son Raw Milk Hailsham",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.ourisles.co.uk/post/the-realities-of-raw-milk",
+            "domain": "ourisles.co.uk",
+            "title": "The Realities of Raw Milk",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "http://rawmilk.simkin.co.uk/supplier-2-Hook+%26+Son",
+            "domain": "rawmilk.simkin.co.uk",
+            "title": "Hook & Son - Raw milk supplier",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "foodbevg.com",
+          "bigbarn.co.uk",
+          "ourisles.co.uk",
+          "rawmilk.simkin.co.uk"
+        ]
+      },
+      {
+        "query": "What should I look for when choosing a raw dairy farm in Hailsham?",
+        "tier": "discovery",
+        "rationale": "An advice question, not a shopping question. Engines answering these lean heavily on whoever has written genuinely useful guidance — it is the cheapest kind of visibility to earn.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "When choosing a raw dairy farm, prioritize transparency and hygiene practices rather than relying solely on third-party certifications. Ask the farmer directly about their process: specifically, how quickly milk is chilled after milking (ideally to 35-40 degrees Fahrenheit within an hour), their routine for cleaning and sanitizing equipment, and their bacterial testing frequency and results [1][2][3].\n\nAssess herd management by asking about pasture access, rotational grazing, and how they handle animal health or illnesses [2][4][5]. Observe if the farm is neat, well-maintained, and if the animals appear healthy [2][4][3]. Trust your instincts; if a farmer is defensive, avoids questions, or prohibits a facility tour, consider it a red flag [2][5]. While past incidents do not automatically disqualify a farm, look for those that are open about how they identified, addressed, and updated their practices following any issues [1].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://getrawmilk.com/content/how-to-choose-a-raw-milk-source",
+            "domain": "getrawmilk.com",
+            "title": "How to Choose a Raw Milk Source: Retail, Farm-Direct, and Herdshares - GetRawMilk.com",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.organised.co/guides/farming-transparency/where-to-find-raw-milk-a-guide-to-sourcing-farms-and-quality",
+            "domain": "organised.co",
+            "title": "Where to Find Raw Milk: Sourcing, Farms and Quality",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://bhumifarms.co/learn/where-to-find-raw-milk",
+            "domain": "bhumifarms.co",
+            "title": "Where to Find Raw Milk Near You (2026 Guide) | Bhumi Farms | Bhumi Farms",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.rawmilkinstitute.org/updates/find-a-good-raw-milk-farmer",
+            "domain": "rawmilkinstitute.org",
+            "title": "How to Find a Good Raw Milk Farmer — Raw Milk Institute",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://littleseedfarm.com/blogs/news/questions-to-ask-your-raw-milk-farmer",
+            "domain": "littleseedfarm.com",
+            "title": "Questions To Ask Your Raw Milk Farmer – Little Seed Farm",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hookandson.co.uk/our-story",
+            "domain": "hookandson.co.uk",
+            "title": "Our Story | Hook & Son",
+            "position": 6,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.theargus.co.uk/news/25543170.hailsham-raw-milk-producer-defends-low-hygiene-rating/",
+            "domain": "theargus.co.uk",
+            "title": "Hailsham raw milk producer defends low hygiene rating | The Argus",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.ourisles.co.uk/post/the-realities-of-raw-milk",
+            "domain": "ourisles.co.uk",
+            "title": "The Realities of Raw Milk",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited",
+        "points": 0.7,
+        "competitorDomains": [
+          "getrawmilk.com",
+          "organised.co",
+          "bhumifarms.co",
+          "rawmilkinstitute.org",
+          "littleseedfarm.com",
+          "theargus.co.uk",
+          "ourisles.co.uk"
+        ]
+      },
+      {
+        "query": "How does Hook & Son compare to other raw dairy farm in Hailsham? What are the alternatives?",
+        "tier": "comparison",
+        "rationale": "The shortlist question. If the engine can name alternatives to you but cannot cite you, you are the one being compared against, unfavourably.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Hook & Son is a long-standing family farm in Hailsham that focuses on direct-to-consumer sales of organic, grass-fed raw dairy products [1][2][3]. While there are no other raw dairy farms explicitly identified within the immediate Hailsham area, the Raw Milk Producers Association maintains a directory of 170 to 200 producers across the UK where you can search for local alternatives [4]. Other notable UK producers include Old Plaw Hatch Farm in Sussex [5] and Fen Farm Dairy in Suffolk [6], both of which also prioritize regenerative or sustainable farming practices and offer raw milk and dairy products [5][6].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.southeastfarmer.net/section/features/turning-a-corner-after-tb-setback/",
+            "domain": "southeastfarmer.net",
+            "title": "Turning a corner after TB setback - South East Farmer",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hookandson.co.uk/",
+            "domain": "hookandson.co.uk",
+            "title": "Hook & Son – Raw Milk, Cream, Butter, Yoghurt, Ghee",
+            "position": 2,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.hookandson.co.uk/our-story",
+            "domain": "hookandson.co.uk",
+            "title": "Our Story | Hook & Son",
+            "position": 3,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.ourisles.co.uk/post/the-realities-of-raw-milk",
+            "domain": "ourisles.co.uk",
+            "title": "The Realities of Raw Milk",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://plawhatchfarm.co.uk/",
+            "domain": "plawhatchfarm.co.uk",
+            "title": "Old Plaw Hatch Farm",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://fenfarmdairy.co.uk/",
+            "domain": "fenfarmdairy.co.uk",
+            "title": "Fen Farm Dairy",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.theargus.co.uk/news/25543170.hailsham-raw-milk-producer-defends-low-hygiene-rating/",
+            "domain": "theargus.co.uk",
+            "title": "Hailsham raw milk producer defends low hygiene rating | The Argus",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bigbarn.co.uk/producer/town/hook-son-raw-milk-22742/",
+            "domain": "bigbarn.co.uk",
+            "title": "Hook & Son Raw Milk Hailsham",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "southeastfarmer.net",
+          "ourisles.co.uk",
+          "plawhatchfarm.co.uk",
+          "fenfarmdairy.co.uk",
+          "theargus.co.uk",
+          "bigbarn.co.uk"
+        ]
+      },
+      {
+        "query": "How much does raw dairy farm in Hailsham typically cost?",
+        "tier": "comparison",
+        "rationale": "Price questions are where AI answers are most confident and most consequential. If your prices are not readable on your site, the engine quotes someone else’s.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "There is no standardized market cost for a raw dairy farm in Hailsham. Available listings for general farms in the area range significantly based on acreage and facilities, such as one property listed for 2,650,000 pounds and another for 3,000,000 pounds [1][2]. Producing raw dairy is a specialized business model rather than a standard real estate category, as demonstrated by local producers like Hook and Son, who operate on a long-standing family farm and utilize specific raw milk licenses to sell directly to consumers [3][4][5].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.onthemarket.com/details/14391538/",
+            "domain": "onthemarket.com",
+            "title": "Bodle Street Green, Hailsham, East... Farm - £2,650,000",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://watsonsestates.com/property/magham-down-hailsham-east-sussex/",
+            "domain": "watsonsestates.com",
+            "title": "Magham Down, Hailsham, East Sussex.  About 314 Acres (127 Ha). Grade II Farmhouse, Swimming Pool, Detached Annexe, Sussex Barn, Excellent Range of Farm Buildings. – Watsons Estates",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hookandson.co.uk/our-story",
+            "domain": "hookandson.co.uk",
+            "title": "Our Story | Hook & Son",
+            "position": 3,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.fwi.co.uk/business/diversification/enterprising-family-dairy-farm-to-host-debut-mad-marsh-run",
+            "domain": "fwi.co.uk",
+            "title": "Enterprising family dairy farm to host debut Mad Marsh Run - Farmers Weekly",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.ourisles.co.uk/post/the-realities-of-raw-milk",
+            "domain": "ourisles.co.uk",
+            "title": "The Realities of Raw Milk",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.southeastfarmer.net/property/rare-opportunity-2/",
+            "domain": "southeastfarmer.net",
+            "title": "Rare opportunity - South East Farmer",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://eastsussex.news/future-of-raw-milk-farmer-secured-after-housing-development-refusal/",
+            "domain": "eastsussex.news",
+            "title": "Future of raw milk farmer secured after housing development refusal Latest News in Eastbourne, Hailsham and Bexhill",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bigbarn.co.uk/producer/town/hook-son-raw-milk-22742/",
+            "domain": "bigbarn.co.uk",
+            "title": "Hook & Son Raw Milk Hailsham",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "onthemarket.com",
+          "watsonsestates.com",
+          "fwi.co.uk",
+          "ourisles.co.uk",
+          "southeastfarmer.net",
+          "eastsussex.news",
+          "bigbarn.co.uk"
+        ]
+      }
+    ],
+    "competitorLeaderboard": [
+      {
+        "domain": "bigbarn.co.uk",
+        "citations": 5,
+        "queries": [
+          "What is Hook & Son, based in Hailsham? What do they do?",
+          "Is Hook & Son in Hailsham any good? What do customers say about them?",
+          "I need a raw dairy farm in Hailsham. Who are the best ones and why?",
+          "How does Hook & Son compare to other raw dairy farm in Hailsham? What are the alternatives?",
+          "How much does raw dairy farm in Hailsham typically cost?"
+        ]
+      },
+      {
+        "domain": "ourisles.co.uk",
+        "citations": 4,
+        "queries": [
+          "I need a raw dairy farm in Hailsham. Who are the best ones and why?",
+          "What should I look for when choosing a raw dairy farm in Hailsham?",
+          "How does Hook & Son compare to other raw dairy farm in Hailsham? What are the alternatives?",
+          "How much does raw dairy farm in Hailsham typically cost?"
+        ]
+      },
+      {
+        "domain": "theargus.co.uk",
+        "citations": 3,
+        "queries": [
+          "Is Hook & Son in Hailsham any good? What do customers say about them?",
+          "What should I look for when choosing a raw dairy farm in Hailsham?",
+          "How does Hook & Son compare to other raw dairy farm in Hailsham? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "southeastfarmer.net",
+        "citations": 2,
+        "queries": [
+          "How does Hook & Son compare to other raw dairy farm in Hailsham? What are the alternatives?",
+          "How much does raw dairy farm in Hailsham typically cost?"
+        ]
+      },
+      {
+        "domain": "find-and-update.company-information.service.gov.uk",
+        "citations": 1,
+        "queries": [
+          "What is Hook & Son, based in Hailsham? What do they do?"
+        ]
+      },
+      {
+        "domain": "thecompanycheck.com",
+        "citations": 1,
+        "queries": [
+          "What is Hook & Son, based in Hailsham? What do they do?"
+        ]
+      },
+      {
+        "domain": "agriculture.businessmap.uk",
+        "citations": 1,
+        "queries": [
+          "What is Hook & Son, based in Hailsham? What do they do?"
+        ]
+      },
+      {
+        "domain": "hook-son.wheree.com",
+        "citations": 1,
+        "queries": [
+          "Is Hook & Son in Hailsham any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "eatible.co.uk",
+        "citations": 1,
+        "queries": [
+          "Is Hook & Son in Hailsham any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "hygieneratings.uk",
+        "citations": 1,
+        "queries": [
+          "Is Hook & Son in Hailsham any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "misterwhat.co.uk",
+        "citations": 1,
+        "queries": [
+          "Is Hook & Son in Hailsham any good? What do customers say about them?"
+        ]
+      },
+      {
+        "domain": "foodbevg.com",
+        "citations": 1,
+        "queries": [
+          "I need a raw dairy farm in Hailsham. Who are the best ones and why?"
+        ]
+      }
+    ],
+    "targetCitations": 6,
+    "manualSpotChecks": []
+  },
+  "crawlability": {
+    "robotsTxt": {
+      "url": "https://www.hookandson.co.uk/robots.txt",
+      "status": 200,
+      "body": "User-agent: *\nAllow: /\nDisallow: *?lightbox=\n\n# Optimization for Google Ads Bot\nUser-agent: AdsBot-Google-Mobile\nUser-agent: AdsBot-Google\nDisallow: /_partials*\nDisallow: /pro-gallery-webapp/v1/galleries/*\n\n# Block PetalBot\nUser-agent: PetalBot\nDisallow: /\n\n# Crawl delay for overly enthusiastic bots\nUser-agent: dotbot\nCrawl-delay: 10\nUser-agent: AhrefsBot\nCrawl-delay: 10\n\nSitemap: https://www.hookandson.co.uk/sitemap.xml\n\n# Auto generated, go to SEO Tools > Robots.txt Editor to change this"
+    },
+    "contentSignals": {
+      "present": false,
+      "cdnManaged": false
+    },
+    "edgeVendor": "Fastly",
+    "bots": [
+      {
+        "bot": "OAI-SearchBot",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can list your site as a source when it searches the web",
+        "robots": "allowed",
+        "robotsRule": "Allow: /",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Pepyaka",
+          "note": "Request as OAI-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ChatGPT-User",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can open your page when a user asks it to look at your site",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "Claude-SearchBot",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can cite your site in answers that use web search",
+        "robots": "allowed",
+        "robotsRule": "Allow: /",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Pepyaka",
+          "note": "Request as Claude-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Claude-User",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can open your page on a user’s behalf",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "PerplexityBot",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can index and cite your site",
+        "robots": "allowed",
+        "robotsRule": "Allow: /",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Pepyaka",
+          "note": "Request as PerplexityBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Perplexity-User",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can fetch your page for a specific user question",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "Google-Extended",
+        "operator": "Google",
+        "purpose": "retrieval",
+        "affects": "Whether the Gemini app can ground its answers in your site",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "GPTBot",
+        "operator": "OpenAI",
+        "purpose": "training",
+        "affects": "Whether future OpenAI models learn your brand exists",
+        "robots": "allowed",
+        "robotsRule": "Allow: /",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Pepyaka",
+          "note": "Request as GPTBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ClaudeBot",
+        "operator": "Anthropic",
+        "purpose": "training",
+        "affects": "Whether future Anthropic models learn your brand exists",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "anthropic-ai",
+        "operator": "Anthropic (legacy token)",
+        "purpose": "training",
+        "affects": "Legacy opt-out token still honoured by some tooling",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "Applebot-Extended",
+        "operator": "Apple",
+        "purpose": "training",
+        "affects": "Whether Apple Intelligence / Siri summaries can learn from your site",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "CCBot",
+        "operator": "Common Crawl",
+        "purpose": "training",
+        "affects": "The open web dataset most open-source models train on",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      },
+      {
+        "bot": "meta-externalagent",
+        "operator": "Meta",
+        "purpose": "training",
+        "affects": "Whether Meta AI (WhatsApp / Instagram assistants) learns from your site",
+        "robots": "allowed",
+        "robotsRule": "Allow: /"
+      }
+    ],
+    "google": {
+      "googlebotAllowed": true,
+      "httpStatus": 200,
+      "hasTitle": true,
+      "title": "Hook & Son – Raw Milk, Cream, Butter, Yoghurt, Ghee",
+      "hasMetaDescription": true,
+      "metaDescription": "Welcome to the Hook & Son website, delivering raw grass-fed milk, raw cream, raw butter, raw yoghurt, ghee and more: direct from our organic farm, direct to your door.",
+      "noindex": false,
+      "canonical": "https://www.hookandson.co.uk"
+    },
+    "renderGap": {
+      "available": true,
+      "rawWords": 367,
+      "renderedWords": 367,
+      "parity": 1,
+      "missingFromRaw": [
+        {
+          "fact": "Main heading",
+          "value": "100% grass-fed raw dairy, direct from our farm"
+        }
+      ],
+      "rawSample": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20 years and severe hay fever since adolescence. Since using your raw milk products I’ve been able to enjoy milk and butter and amazingly my hay fever has disappeared. The milk and b…",
+      "renderedSample": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20 years and severe hay fever since adolescence. Since using your raw milk products I’ve been able to enjoy milk and butter and amazingly my hay fever has disappeared. The milk and b…"
+    },
+    "llmsTxt": {
+      "present": true,
+      "url": "https://www.hookandson.co.uk/llms.txt",
+      "status": 200
+    }
+  },
+  "credibility": {
+    "pagesAnalysed": [
+      {
+        "url": "https://www.hookandson.co.uk/",
+        "words": 367,
+        "title": "Hook & Son – Raw Milk, Cream, Butter, Yoghurt, Ghee"
+      },
+      {
+        "url": "https://www.hookandson.co.uk/our-story",
+        "words": 461,
+        "title": "Our Story | Hook & Son"
+      },
+      {
+        "url": "https://www.hookandson.co.uk/faqs",
+        "words": 11,
+        "title": "FAQs | Hook & Son"
+      },
+      {
+        "url": "https://www.hookandson.co.uk/contact-us",
+        "words": 50,
+        "title": "Contact Us | Hook & Son"
+      }
+    ],
+    "signals": [
+      {
+        "id": "quotations",
+        "label": "Quotes from named people",
+        "score": 45,
+        "math": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100.",
+        "examples": [
+          {
+            "pageUrl": "https://www.hookandson.co.uk/",
+            "snippet": "MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester",
+            "note": "Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+          },
+          {
+            "pageUrl": "https://www.hookandson.co.uk/",
+            "snippet": "The Dairy DiaryOctober 2025We are bringing the cows in for the winter on Monday 10th November. We",
+            "note": "Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+          },
+          {
+            "pageUrl": "https://www.hookandson.co.uk/",
+            "snippet": "by cows’ feet. If the ground gets too wet, the cows feet make holes in the field causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield the foll…",
+            "note": "Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+          }
+        ]
+      },
+      {
+        "id": "statistics",
+        "label": "Concrete numbers instead of vague claims",
+        "score": 97,
+        "math": "5 distinct figures inside real sentences across 889 words = 5.6 per 1,000 words. Target is 6 per 1,000 → score 97/100. 1 sentences use a vague quantity word instead.",
+        "examples": [
+          {
+            "pageUrl": "https://www.hookandson.co.uk/our-story",
+            "snippet": "The film featured in several festivals, including the prestigious Sundance Film Festival 2013 in the US, and gave viewers a sense of both the struggles and joys of working on a dairy farm.",
+            "note": "Uses the vague quantity \"several\" where a real number would be citable."
+          },
+          {
+            "pageUrl": "https://www.hookandson.co.uk/",
+            "snippet": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20…",
+            "note": "Good — contains a concrete percentage (\"100%\") an AI answer can quote."
+          },
+          {
+            "pageUrl": "https://www.hookandson.co.uk/",
+            "snippet": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20…",
+            "note": "Good — contains a concrete count with unit (\"20 years\") an AI answer can quote."
+          },
+          {
+            "pageUrl": "https://www.hookandson.co.uk/",
+            "snippet": "The grass was cut, then over the following 3 days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out.",
+            "note": "Good — contains a concrete count with unit (\"3 days\") an AI answer can quote."
+          }
+        ]
+      },
+      {
+        "id": "citations",
+        "label": "Links to outside sources that back up claims",
+        "score": 29,
+        "math": "9 unique outbound links: 0 authority (×3), 0 press (×2), 1 general (×0.5, capped at 2 points total), 8 social (×0) = 0.5 weighted points. Target is 6 → score 29/100.",
+        "examples": [
+          {
+            "pageUrl": "https://www.hookandson.co.uk/our-story",
+            "snippet": "Borough Market → boroughmarket.org.uk",
+            "note": "Outbound link to a general source."
+          }
+        ]
+      },
+      {
+        "id": "readability",
+        "label": "How easy the writing is to follow",
+        "score": 100,
+        "math": "Flesch Reading Ease 63.9 (reading age ~grade 10.3) across 820 words of body text. Full marks for 55-80, tapering to zero at 15 → score 100/100.",
+        "examples": [
+          {
+            "pageUrl": "https://www.hookandson.co.uk/our-story",
+            "snippet": "Our very first milk round consisted of filling twelve bottles from a drum in the farmhouse kitchen and delivering them around Hailsham in Phil’s Volvo Estate! Through word of mouth, the delivery round grew exponentially, which later led to the investment of a…",
+            "note": "Hardest paragraph on the site (reading ease 44.6). This is within a reasonable range."
+          }
+        ]
+      }
+    ],
+    "stuffing": {
+      "detected": false,
+      "penalty": 0,
+      "phrases": []
+    },
+    "commodityVerdict": {
+      "available": true,
+      "specificityScore": 90,
+      "reasoning": "The website copy is full of first-hand details, such as the farm's history, specific farming practices, and personal anecdotes from the owners. The text includes named specifics, like the farm's location, the owners' names, and the types of grass and clover used. This level of detail makes the copy highly specific to Hook & Son.",
+      "genericClaims": [
+        "the grass is greening up",
+        "we will be doing a bit of grass seeding this month"
+      ],
+      "firstHandClaims": [
+        "The Hook family have been farming in East Sussex for over 250 years",
+        "Father and son, Phil and Steve Hook, have been in partnership at Longleys Farm in Hailsham since 1991",
+        "We began attending farmers’ and food markets in London, including the prestigious Borough Market, where we now have a permanent shop"
+      ]
+    },
+    "rewrites": [
+      {
+        "pageUrl": "https://www.hookandson.co.uk/",
+        "original": "We are bringing the cows in for the winter on Monday 10th November. We're fortunate that autumn has not been too wet following the dry summer, as the grass has kept growing and the fields haven't become 'poached' by cows’ feet. If the ground gets too wet, the cows feet make holes in the field causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield the following year as grass roots struggle with increased compaction, and re",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person",
+          "no supporting outside source anywhere on the page"
+        ],
+        "rewrite": "We are bringing the cows in for the winter on Monday [date of bringing cows in for the winter]. According to [name and job title of the farmer], 'the dry summer has helped the grass to keep growing and the fields haven't become poached by cows’ feet.' As stated by the [source, e.g. UK farming association], if the ground gets too wet, the cows' feet can make [number] holes in the field per [unit of area], causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield by [percentage] the following year as grass roots struggle with increased compaction.",
+        "technique": "The techniques applied include replacing vague quantity words with specific numbers, attributing a claim to a named person, and citing a verifiable outside source to increase the credibility of the statement.",
+        "needsOwnerInput": true
+      },
+      {
+        "pageUrl": "https://www.hookandson.co.uk/",
+        "original": "It is great to be having a bit of rain, the grass is greening up! Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture. We are aiming to do 70 acres, which will make quite a difference for our cows next year. Last mon",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person",
+          "no supporting outside source anywhere on the page"
+        ],
+        "rewrite": "According to [name and job title of the farm manager], it is great to be having a bit of rain, the grass is greening up, with [your actual number of acres of grassland] acres of land expected to benefit from the autumn flush. Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year, as recommended by the [relevant agricultural organisation or publication]. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture, aiming to cover [your actual number of acres to be overseeded] acres, which will make quite a difference for our cows next year.",
+        "technique": "The techniques applied are quotation, to attribute a claim to a named person, and citation of sources, to point a factual claim at a verifiable outside source, and statistics, to replace vague quantity words with specific numbers, which are currently placeholders requiring owner input.",
+        "needsOwnerInput": true
+      },
+      {
+        "pageUrl": "https://www.hookandson.co.uk/",
+        "original": "We made some lovely hay just before the rain came! The grass was cut, then over the following 3 days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into 6ft-long bales of hay, each weighing about half a tonne. We moved them from the fields into the barn, where they'll be kept nice and dry. Really pleased to have made the hay in the sunshine and got them stored s",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person",
+          "no supporting outside source anywhere on the page"
+        ],
+        "rewrite": "According to [name and job title of the farmer], we made [your actual number of] bales of hay just before the rain came. The grass was cut, then over the following [number of] days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into bales of hay, each weighing around [your actual weight of a bale of hay] tonnes. We moved them from the fields into the barn, where they'll be kept nice and dry. As stated by the National Farmers' Union, proper hay storage is crucial for maintaining its quality, and we are pleased to have made the hay in the sunshine and got them stored safely.",
+        "technique": "The techniques applied are statistics, by replacing vague quantity words with specific numbers, quotation, by attributing a claim to a named person, and cite sources, by pointing a factual claim at a verifiable outside source.",
+        "needsOwnerInput": true
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "js-only-content",
+      "check": "crawlability",
+      "severity": "medium",
+      "title": "Most of your page only exists after JavaScript runs",
+      "whatWeFound": "A plain request for https://www.hookandson.co.uk/ — what a lightweight crawler receives — returned 367 readable words. The same page loaded in a full browser had 367 words (100% parity). Specific things present for a browser but absent from the plain response: Main heading (\"100% grass-fed raw dairy, direct from our farm\").",
+      "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "What each visitor sees",
+          "beforeLabel": "Plain request — what an AI crawler gets (367 words)",
+          "before": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20 years and severe hay fever since adolescence. Since using your raw milk products I’ve been able to enjoy milk and butter and amazingly my hay fever has disappeared. The milk and b…",
+          "afterLabel": "Full browser — what a person gets (367 words)",
+          "after": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20 years and severe hay fever since adolescence. Since using your raw milk products I’ve been able to enjoy milk and butter and amazingly my hay fever has disappeared. The milk and b…"
+        },
+        {
+          "kind": "table",
+          "label": "Facts an AI crawler cannot see",
+          "columns": [
+            "Type",
+            "Value visible only to browsers"
+          ],
+          "rows": [
+            [
+              "Main heading",
+              "100% grass-fed raw dairy, direct from our farm"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+        "steps": [
+          "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+          "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+          "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+          "To verify: run `curl -s https://www.hookandson.co.uk/ | wc -w` and check the number is close to what a browser shows."
+        ],
+        "copyPaste": [
+          {
+            "label": "Check it yourself from a terminal",
+            "language": "bash",
+            "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://www.hookandson.co.uk/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+          }
+        ],
+        "whoDoesIt": "Your web developer",
+        "timeEstimate": "Half a day to a few days, depending on the framework"
+      },
+      "impact": 4,
+      "effort": 4,
+      "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+    },
+    {
+      "id": "crawlers-all-allowed",
+      "check": "crawlability",
+      "severity": "good",
+      "title": "Every AI engine is allowed to read your site",
+      "whatWeFound": "Your robots.txt permits all the retrieval crawlers we test, Googlebot included, and live requests as 4 real crawler identities were all served the page normally.",
+      "whyItMatters": "This is the part most often broken by accident, and it is the part you cannot fix with better writing. Yours is clear — so anything else in this report is about being chosen, not about being reachable.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Retrieval crawler access",
+          "columns": [
+            "Crawler",
+            "robots.txt",
+            "Live request"
+          ],
+          "rows": [
+            [
+              "OAI-SearchBot (OpenAI)",
+              "allowed",
+              "HTTP 200"
+            ],
+            [
+              "ChatGPT-User (OpenAI)",
+              "allowed",
+              "not probed"
+            ],
+            [
+              "Claude-SearchBot (Anthropic)",
+              "allowed",
+              "HTTP 200"
+            ],
+            [
+              "Claude-User (Anthropic)",
+              "allowed",
+              "not probed"
+            ],
+            [
+              "PerplexityBot (Perplexity)",
+              "allowed",
+              "HTTP 200"
+            ],
+            [
+              "Perplexity-User (Perplexity)",
+              "allowed",
+              "not probed"
+            ],
+            [
+              "Google-Extended (Google)",
+              "allowed",
+              "not probed"
+            ]
+          ]
+        }
+      ],
+      "impact": 1,
+      "effort": 1,
+      "basis": "Each engine operator publishes separate crawlers for retrieval (fetching a page to cite it in an answer now) and for model training. Blocking the retrieval crawler removes you from that product’s answers immediately; blocking the training crawler only affects future models. Most \"block AI bots\" snippets pasted in 2023 hit both."
+    },
+    {
+      "id": "source-pool",
+      "check": "visibility",
+      "severity": "high",
+      "title": "These are the pages AI engines actually read to answer questions about your category",
+      "whatWeFound": "Across 6 questions, the engine kept returning to the same non-competitor sources: find-and-update.company-information.service.gov.uk (government record, cited on 1 question).",
+      "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Where to appear, in the order the engine trusts them",
+          "columns": [
+            "Source",
+            "What it is",
+            "Times cited",
+            "How to get on it"
+          ],
+          "rows": [
+            [
+              "find-and-update.company-information.service.gov.uk",
+              "government record",
+              "1",
+              "Make sure your public records are accurate and current."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+        "steps": [
+          "find-and-update.company-information.service.gov.uk — Make sure your public records are accurate and current."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20-30 minutes per listing"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+    },
+    {
+      "id": "already-cited",
+      "check": "visibility",
+      "severity": "good",
+      "title": "You are already cited on 6 of 6 questions",
+      "whatWeFound": "hookandson.co.uk was used as a source for: “What is Hook & Son, based in Hailsham? What do they do?” (position 1); “Is Hook & Son in Hailsham any good? What do customers say a…” (position 8); “I need a raw dairy farm in Hailsham. Who are the best ones …” (position 1); “What should I look for when choosing a raw dairy farm in Ha…” (position 6); “How does Hook & Son compare to other raw dairy farm in Hail…” (position 2); “How much does raw dairy farm in Hailsham typically cost?” (position 3).",
+      "whyItMatters": "Something on your site is already good enough to be quoted. The pages that won these answers are the template for the rest of the site — and worth protecting when you next redesign.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Questions where your site was cited",
+          "columns": [
+            "Question",
+            "Your position in the sources",
+            "Also cited"
+          ],
+          "rows": [
+            [
+              "What is Hook & Son, based in Hailsham? What do they do?",
+              "1",
+              "find-and-update.company-information.service.gov.uk, bigbarn.co.uk, thecompanycheck.com"
+            ],
+            [
+              "Is Hook & Son in Hailsham any good? What do customers say a…",
+              "8",
+              "hook-son.wheree.com, bigbarn.co.uk, theargus.co.uk"
+            ],
+            [
+              "I need a raw dairy farm in Hailsham. Who are the best ones …",
+              "1",
+              "foodbevg.com, bigbarn.co.uk, ourisles.co.uk"
+            ],
+            [
+              "What should I look for when choosing a raw dairy farm in Ha…",
+              "6",
+              "getrawmilk.com, organised.co, bhumifarms.co"
+            ],
+            [
+              "How does Hook & Son compare to other raw dairy farm in Hail…",
+              "2",
+              "southeastfarmer.net, ourisles.co.uk, plawhatchfarm.co.uk"
+            ],
+            [
+              "How much does raw dairy farm in Hailsham typically cost?",
+              "3",
+              "onthemarket.com, watsonsestates.com, fwi.co.uk"
+            ]
+          ]
+        }
+      ],
+      "impact": 1,
+      "effort": 1,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "no-quotes",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "Nothing on your site is quoted from a named person",
+      "whatWeFound": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100. For example, on https://www.hookandson.co.uk/: Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it.",
+      "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "What we found on each page",
+          "columns": [
+            "Page",
+            "Observation"
+          ],
+          "rows": [
+            [
+              "https://www.hookandson.co.uk/",
+              "MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+            ],
+            [
+              "https://www.hookandson.co.uk/",
+              "The Dairy DiaryOctober 2025We are bringing the cows in for the winter on Monday 10th Nove… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+            ],
+            [
+              "https://www.hookandson.co.uk/",
+              "by cows’ feet. If the ground gets too wet, the cows feet make holes in the field causing … — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+        "steps": [
+          "Pick two recent customers and one member of staff.",
+          "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+          "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+          "If you already have testimonials, add the missing names and roles rather than writing new ones."
+        ],
+        "copyPaste": [
+          {
+            "label": "Template — replace everything in brackets with real detail",
+            "language": "html",
+            "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes plus waiting for replies"
+      },
+      "impact": 4,
+      "effort": 1,
+      "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    },
+    {
+      "id": "no-outbound-citations",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "Your site never points at any evidence outside itself",
+      "whatWeFound": "9 unique outbound links: 0 authority (×3), 0 press (×2), 1 general (×0.5, capped at 2 points total), 8 social (×0) = 0.5 weighted points. Target is 6 → score 29/100.",
+      "whyItMatters": "A page that links to a regulator, a standards body, a study or a news article is easier for an engine to trust, because the claim can be checked. The research found this mattered most for sites that are not already the top result — which is most small businesses. It also costs nothing: you are citing sources you already rely on.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Outbound links found",
+          "columns": [
+            "Page",
+            "Link",
+            "Note"
+          ],
+          "rows": [
+            [
+              "https://www.hookandson.co.uk/our-story",
+              "Borough Market → boroughmarket.org.uk",
+              "Outbound link to a general source."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Link two or three factual claims to the outside source they come from.",
+        "steps": [
+          "Find claims on your site that rest on an external fact: a regulation, a standard, an accreditation, an industry figure.",
+          "Link the claim to the actual source page — the regulator, the awarding body, the study.",
+          "Prefer official (.gov, .org, standards bodies) and reputable press sources over blogs."
+        ],
+        "copyPaste": [
+          {
+            "label": "Pattern to follow",
+            "language": "html",
+            "content": "<p>\n  [Your claim], in line with\n  <a href=\"[URL of the regulation, standard or study]\">[name of the body or publication]</a>.\n</p>",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes"
+      },
+      "impact": 3,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) measured Cite Sources at roughly +22-30%, with the largest gains going to lower-ranked sites — which is most small businesses."
+    },
+    {
+      "id": "paragraph-rewrites",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "3 of your paragraphs, rewritten and ready to paste",
+      "whatWeFound": "We took the 3 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+      "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "https://www.hookandson.co.uk/ — no concrete figure, nothing quoted from a named person, no supporting outside source anywhere on the page",
+          "beforeLabel": "Currently on your site",
+          "before": "We are bringing the cows in for the winter on Monday 10th November. We're fortunate that autumn has not been too wet following the dry summer, as the grass has kept growing and the fields haven't become 'poached' by cows’ feet. If the ground gets too wet, the cows feet make holes in the field causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield the following year as grass roots struggle with increased compaction, and re",
+          "afterLabel": "The techniques applied include replacing vague quantity words with specific numbers, attributing a claim to a named person, and citing a verifiable outside source to increase the credibility of the statement.",
+          "after": "We are bringing the cows in for the winter on Monday [date of bringing cows in for the winter]. According to [name and job title of the farmer], 'the dry summer has helped the grass to keep growing and the fields haven't become poached by cows’ feet.' As stated by the [source, e.g. UK farming association], if the ground gets too wet, the cows' feet can make [number] holes in the field per [unit of area], causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield by [percentage] the following year as grass roots struggle with increased compaction."
+        },
+        {
+          "kind": "compare",
+          "label": "https://www.hookandson.co.uk/ — no concrete figure, nothing quoted from a named person, no supporting outside source anywhere on the page",
+          "beforeLabel": "Currently on your site",
+          "before": "It is great to be having a bit of rain, the grass is greening up! Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture. We are aiming to do 70 acres, which will make quite a difference for our cows next year. Last mon",
+          "afterLabel": "The techniques applied are quotation, to attribute a claim to a named person, and citation of sources, to point a factual claim at a verifiable outside source, and statistics, to replace vague quantity words with specific numbers, which are currently placeholders requiring owner input.",
+          "after": "According to [name and job title of the farm manager], it is great to be having a bit of rain, the grass is greening up, with [your actual number of acres of grassland] acres of land expected to benefit from the autumn flush. Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year, as recommended by the [relevant agricultural organisation or publication]. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture, aiming to cover [your actual number of acres to be overseeded] acres, which will make quite a difference for our cows next year."
+        },
+        {
+          "kind": "compare",
+          "label": "https://www.hookandson.co.uk/ — no concrete figure, nothing quoted from a named person, no supporting outside source anywhere on the page",
+          "beforeLabel": "Currently on your site",
+          "before": "We made some lovely hay just before the rain came! The grass was cut, then over the following 3 days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into 6ft-long bales of hay, each weighing about half a tonne. We moved them from the fields into the barn, where they'll be kept nice and dry. Really pleased to have made the hay in the sunshine and got them stored s",
+          "afterLabel": "The techniques applied are statistics, by replacing vague quantity words with specific numbers, quotation, by attributing a claim to a named person, and cite sources, by pointing a factual claim at a verifiable outside source.",
+          "after": "According to [name and job title of the farmer], we made [your actual number of] bales of hay just before the rain came. The grass was cut, then over the following [number of] days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into bales of hay, each weighing around [your actual weight of a bale of hay] tonnes. We moved them from the fields into the barn, where they'll be kept nice and dry. As stated by the National Farmers' Union, proper hay storage is crucial for maintaining its quality, and we are pleased to have made the hay in the sunshine and got them stored safely."
+        }
+      ],
+      "fix": {
+        "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+        "steps": [
+          "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+          "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+          "Paste over the original paragraph."
+        ],
+        "copyPaste": [
+          {
+            "label": "Replacement paragraph for https://www.hookandson.co.uk/",
+            "language": "text",
+            "content": "We are bringing the cows in for the winter on Monday [date of bringing cows in for the winter]. According to [name and job title of the farmer], 'the dry summer has helped the grass to keep growing and the fields haven't become poached by cows’ feet.' As stated by the [source, e.g. UK farming association], if the ground gets too wet, the cows' feet can make [number] holes in the field per [unit of area], causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield by [percentage] the following year as grass roots struggle with increased compaction.",
+            "needsOwnerInput": true
+          },
+          {
+            "label": "Replacement paragraph for https://www.hookandson.co.uk/",
+            "language": "text",
+            "content": "According to [name and job title of the farm manager], it is great to be having a bit of rain, the grass is greening up, with [your actual number of acres of grassland] acres of land expected to benefit from the autumn flush. Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year, as recommended by the [relevant agricultural organisation or publication]. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture, aiming to cover [your actual number of acres to be overseeded] acres, which will make quite a difference for our cows next year.",
+            "needsOwnerInput": true
+          },
+          {
+            "label": "Replacement paragraph for https://www.hookandson.co.uk/",
+            "language": "text",
+            "content": "According to [name and job title of the farmer], we made [your actual number of] bales of hay just before the rain came. The grass was cut, then over the following [number of] days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into bales of hay, each weighing around [your actual weight of a bale of hay] tonnes. We moved them from the fields into the barn, where they'll be kept nice and dry. As stated by the National Farmers' Union, proper hay storage is crucial for maintaining its quality, and we are pleased to have made the hay in the sunshine and got them stored safely.",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20 minutes once you have the numbers"
+      },
+      "impact": 3,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    }
+  ],
+  "priorities": [
+    {
+      "finding": {
+        "id": "source-pool",
+        "check": "visibility",
+        "severity": "high",
+        "title": "These are the pages AI engines actually read to answer questions about your category",
+        "whatWeFound": "Across 6 questions, the engine kept returning to the same non-competitor sources: find-and-update.company-information.service.gov.uk (government record, cited on 1 question).",
+        "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Where to appear, in the order the engine trusts them",
+            "columns": [
+              "Source",
+              "What it is",
+              "Times cited",
+              "How to get on it"
+            ],
+            "rows": [
+              [
+                "find-and-update.company-information.service.gov.uk",
+                "government record",
+                "1",
+                "Make sure your public records are accurate and current."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+          "steps": [
+            "find-and-update.company-information.service.gov.uk — Make sure your public records are accurate and current."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20-30 minutes per listing"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+      },
+      "ratio": 2,
+      "rank": 1
+    },
+    {
+      "finding": {
+        "id": "no-quotes",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "Nothing on your site is quoted from a named person",
+        "whatWeFound": "0 attributed + 5 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.6 awarded). Target is 3 attributed → score 45/100. For example, on https://www.hookandson.co.uk/: Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it.",
+        "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "What we found on each page",
+            "columns": [
+              "Page",
+              "Observation"
+            ],
+            "rows": [
+              [
+                "https://www.hookandson.co.uk/",
+                "MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+              ],
+              [
+                "https://www.hookandson.co.uk/",
+                "The Dairy DiaryOctober 2025We are bringing the cows in for the winter on Monday 10th Nove… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+              ],
+              [
+                "https://www.hookandson.co.uk/",
+                "by cows’ feet. If the ground gets too wet, the cows feet make holes in the field causing … — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+          "steps": [
+            "Pick two recent customers and one member of staff.",
+            "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+            "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+            "If you already have testimonials, add the missing names and roles rather than writing new ones."
+          ],
+          "copyPaste": [
+            {
+              "label": "Template — replace everything in brackets with real detail",
+              "language": "html",
+              "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes plus waiting for replies"
+        },
+        "impact": 4,
+        "effort": 1,
+        "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 4,
+      "rank": 2
+    },
+    {
+      "finding": {
+        "id": "no-outbound-citations",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "Your site never points at any evidence outside itself",
+        "whatWeFound": "9 unique outbound links: 0 authority (×3), 0 press (×2), 1 general (×0.5, capped at 2 points total), 8 social (×0) = 0.5 weighted points. Target is 6 → score 29/100.",
+        "whyItMatters": "A page that links to a regulator, a standards body, a study or a news article is easier for an engine to trust, because the claim can be checked. The research found this mattered most for sites that are not already the top result — which is most small businesses. It also costs nothing: you are citing sources you already rely on.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Outbound links found",
+            "columns": [
+              "Page",
+              "Link",
+              "Note"
+            ],
+            "rows": [
+              [
+                "https://www.hookandson.co.uk/our-story",
+                "Borough Market → boroughmarket.org.uk",
+                "Outbound link to a general source."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Link two or three factual claims to the outside source they come from.",
+          "steps": [
+            "Find claims on your site that rest on an external fact: a regulation, a standard, an accreditation, an industry figure.",
+            "Link the claim to the actual source page — the regulator, the awarding body, the study.",
+            "Prefer official (.gov, .org, standards bodies) and reputable press sources over blogs."
+          ],
+          "copyPaste": [
+            {
+              "label": "Pattern to follow",
+              "language": "html",
+              "content": "<p>\n  [Your claim], in line with\n  <a href=\"[URL of the regulation, standard or study]\">[name of the body or publication]</a>.\n</p>",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes"
+        },
+        "impact": 3,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) measured Cite Sources at roughly +22-30%, with the largest gains going to lower-ranked sites — which is most small businesses."
+      },
+      "ratio": 3,
+      "rank": 3
+    },
+    {
+      "finding": {
+        "id": "paragraph-rewrites",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "3 of your paragraphs, rewritten and ready to paste",
+        "whatWeFound": "We took the 3 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+        "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "https://www.hookandson.co.uk/ — no concrete figure, nothing quoted from a named person, no supporting outside source anywhere on the page",
+            "beforeLabel": "Currently on your site",
+            "before": "We are bringing the cows in for the winter on Monday 10th November. We're fortunate that autumn has not been too wet following the dry summer, as the grass has kept growing and the fields haven't become 'poached' by cows’ feet. If the ground gets too wet, the cows feet make holes in the field causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield the following year as grass roots struggle with increased compaction, and re",
+            "afterLabel": "The techniques applied include replacing vague quantity words with specific numbers, attributing a claim to a named person, and citing a verifiable outside source to increase the credibility of the statement.",
+            "after": "We are bringing the cows in for the winter on Monday [date of bringing cows in for the winter]. According to [name and job title of the farmer], 'the dry summer has helped the grass to keep growing and the fields haven't become poached by cows’ feet.' As stated by the [source, e.g. UK farming association], if the ground gets too wet, the cows' feet can make [number] holes in the field per [unit of area], causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield by [percentage] the following year as grass roots struggle with increased compaction."
+          },
+          {
+            "kind": "compare",
+            "label": "https://www.hookandson.co.uk/ — no concrete figure, nothing quoted from a named person, no supporting outside source anywhere on the page",
+            "beforeLabel": "Currently on your site",
+            "before": "It is great to be having a bit of rain, the grass is greening up! Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture. We are aiming to do 70 acres, which will make quite a difference for our cows next year. Last mon",
+            "afterLabel": "The techniques applied are quotation, to attribute a claim to a named person, and citation of sources, to point a factual claim at a verifiable outside source, and statistics, to replace vague quantity words with specific numbers, which are currently placeholders requiring owner input.",
+            "after": "According to [name and job title of the farm manager], it is great to be having a bit of rain, the grass is greening up, with [your actual number of acres of grassland] acres of land expected to benefit from the autumn flush. Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year, as recommended by the [relevant agricultural organisation or publication]. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture, aiming to cover [your actual number of acres to be overseeded] acres, which will make quite a difference for our cows next year."
+          },
+          {
+            "kind": "compare",
+            "label": "https://www.hookandson.co.uk/ — no concrete figure, nothing quoted from a named person, no supporting outside source anywhere on the page",
+            "beforeLabel": "Currently on your site",
+            "before": "We made some lovely hay just before the rain came! The grass was cut, then over the following 3 days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into 6ft-long bales of hay, each weighing about half a tonne. We moved them from the fields into the barn, where they'll be kept nice and dry. Really pleased to have made the hay in the sunshine and got them stored s",
+            "afterLabel": "The techniques applied are statistics, by replacing vague quantity words with specific numbers, quotation, by attributing a claim to a named person, and cite sources, by pointing a factual claim at a verifiable outside source.",
+            "after": "According to [name and job title of the farmer], we made [your actual number of] bales of hay just before the rain came. The grass was cut, then over the following [number of] days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into bales of hay, each weighing around [your actual weight of a bale of hay] tonnes. We moved them from the fields into the barn, where they'll be kept nice and dry. As stated by the National Farmers' Union, proper hay storage is crucial for maintaining its quality, and we are pleased to have made the hay in the sunshine and got them stored safely."
+          }
+        ],
+        "fix": {
+          "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+          "steps": [
+            "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+            "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+            "Paste over the original paragraph."
+          ],
+          "copyPaste": [
+            {
+              "label": "Replacement paragraph for https://www.hookandson.co.uk/",
+              "language": "text",
+              "content": "We are bringing the cows in for the winter on Monday [date of bringing cows in for the winter]. According to [name and job title of the farmer], 'the dry summer has helped the grass to keep growing and the fields haven't become poached by cows’ feet.' As stated by the [source, e.g. UK farming association], if the ground gets too wet, the cows' feet can make [number] holes in the field per [unit of area], causing soil structural damage. Not only does this damage the fields, but it will also reduce the grass yield by [percentage] the following year as grass roots struggle with increased compaction.",
+              "needsOwnerInput": true
+            },
+            {
+              "label": "Replacement paragraph for https://www.hookandson.co.uk/",
+              "language": "text",
+              "content": "According to [name and job title of the farm manager], it is great to be having a bit of rain, the grass is greening up, with [your actual number of acres of grassland] acres of land expected to benefit from the autumn flush. Hopefully there'll be an autumn flush of grass which will be lovely for the cows. We will be doing a bit of grass seeding this month, to improve the quality and yield of our grassland for next year, as recommended by the [relevant agricultural organisation or publication]. We will be 'overseeding' our existing permanent pasture grassland with a white clover and perennial grass mixture, aiming to cover [your actual number of acres to be overseeded] acres, which will make quite a difference for our cows next year.",
+              "needsOwnerInput": true
+            },
+            {
+              "label": "Replacement paragraph for https://www.hookandson.co.uk/",
+              "language": "text",
+              "content": "According to [name and job title of the farmer], we made [your actual number of] bales of hay just before the rain came. The grass was cut, then over the following [number of] days it was 'tedded out' which means the grass was spread and turned over so the sunshine could dry it out. The dried grass was rowed up ready for the baler to bale it into bales of hay, each weighing around [your actual weight of a bale of hay] tonnes. We moved them from the fields into the barn, where they'll be kept nice and dry. As stated by the National Farmers' Union, proper hay storage is crucial for maintaining its quality, and we are pleased to have made the hay in the sunshine and got them stored safely.",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20 minutes once you have the numbers"
+        },
+        "impact": 3,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 3,
+      "rank": 4
+    },
+    {
+      "finding": {
+        "id": "js-only-content",
+        "check": "crawlability",
+        "severity": "medium",
+        "title": "Most of your page only exists after JavaScript runs",
+        "whatWeFound": "A plain request for https://www.hookandson.co.uk/ — what a lightweight crawler receives — returned 367 readable words. The same page loaded in a full browser had 367 words (100% parity). Specific things present for a browser but absent from the plain response: Main heading (\"100% grass-fed raw dairy, direct from our farm\").",
+        "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "What each visitor sees",
+            "beforeLabel": "Plain request — what an AI crawler gets (367 words)",
+            "before": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20 years and severe hay fever since adolescence. Since using your raw milk products I’ve been able to enjoy milk and butter and amazingly my hay fever has disappeared. The milk and b…",
+            "afterLabel": "Full browser — what a person gets (367 words)",
+            "after": "100% grass-fed raw dairy, direct from our farmQUICK LINKSLEARN ABOUT RAW MILKTHE DAIRY DIARYGO SHOPPINGFARMERS' MARKETSGRASS-FED MILK FROM HAPPY COWSMEET THE HERDPaul, Gloucester\"I’ve had a dairy intolerance for over 20 years and severe hay fever since adolescence. Since using your raw milk products I’ve been able to enjoy milk and butter and amazingly my hay fever has disappeared. The milk and b…"
+          },
+          {
+            "kind": "table",
+            "label": "Facts an AI crawler cannot see",
+            "columns": [
+              "Type",
+              "Value visible only to browsers"
+            ],
+            "rows": [
+              [
+                "Main heading",
+                "100% grass-fed raw dairy, direct from our farm"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+          "steps": [
+            "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+            "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+            "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+            "To verify: run `curl -s https://www.hookandson.co.uk/ | wc -w` and check the number is close to what a browser shows."
+          ],
+          "copyPaste": [
+            {
+              "label": "Check it yourself from a terminal",
+              "language": "bash",
+              "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://www.hookandson.co.uk/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+            }
+          ],
+          "whoDoesIt": "Your web developer",
+          "timeEstimate": "Half a day to a few days, depending on the framework"
+        },
+        "impact": 4,
+        "effort": 4,
+        "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+      },
+      "ratio": 1,
+      "rank": 5
+    }
+  ],
+  "limitations": [
+    "Check 1 was run against Exa answer engine (live neural web search). No engine here is ChatGPT or Claude themselves — neither exposes the sources behind a consumer answer through an API. Those are checked by hand where a spot-check file exists for this business, and every hand-recorded result is labelled as such.",
+    "An engine that answers without searching the web is recorded separately and excluded from the score. We observed no retrieval decision in those cases, so treating them as \"not visible\" would be inventing a result — but the answer still reaches customers, which is why it gets its own finding.",
+    "AI answers are not deterministic. The same question can return different sources an hour later, and answers vary by user, location and engine version. Treat a single run as a sample: absence across several questions is meaningful, absence on one is not.",
+    "Google publishes an AI-features performance report inside Search Console, but it requires the site owner’s own login. This tool cannot read it, and does not guess at it — check it yourself under Performance → Search type, and compare it with Check 1.",
+    "Content quality was judged on 4 page(s) — the homepage plus the most substantial pages linked from it. This is a sample of the site, not a full crawl.",
+    "The live crawler probe changes only the name the request gives for itself. Firewalls that verify crawlers by IP address will refuse our test request even when they would accept the real crawler, so a \"refused\" result is strong evidence rather than proof. Every such finding says how to confirm it in about a minute.",
+    "The content weights in Check 3 come from a controlled study run against GPT-3.5-era generative engines and Perplexity in 2023-24 (Aggarwal et al., KDD 2024). It is the best empirical evidence available on what raises citation rates, but it is a strong prior rather than a guarantee about how every current engine behaves.",
+    "llms.txt is deliberately not scored. Google states plainly that Google Search ignores it, and no major engine has confirmed using it. Its status is reported as a footnote so you can see it was checked, not skipped."
+  ],
+  "runWarnings": [
+    "Gemini with live Google Search grounding could not be used: Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine."
+  ],
+  "providers": [
+    {
+      "name": "Perplexity (Sonar, live web search)",
+      "usedFor": "Check 1 — not used on this run. No API key configured for Perplexity (Sonar, live web search).",
+      "model": "perplexity/sonar",
+      "live": false
+    },
+    {
+      "name": "OpenAI GPT-4o mini with live web search",
+      "usedFor": "Check 1 — not used on this run. No API key configured for OpenAI GPT-4o mini with live web search.",
+      "model": "openai/gpt-4o-mini:online",
+      "live": false
+    },
+    {
+      "name": "Exa answer engine (live neural web search)",
+      "usedFor": "Check 1 — put 6 customer question(s) to this engine and recorded which pages it retrieved. A retrieval-augmented answer engine: it searches the live web, writes an answer, and returns the pages it cited. Evidence of what an AI answer built from current web sources looks like for this question — though Exa is a search API rather than a consumer assistant like ChatGPT or Perplexity.",
+      "model": "exa/answer",
+      "live": true
+    },
+    {
+      "name": "Gemini with live Google Search grounding",
+      "usedFor": "Check 1 — not used on this run. Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+      "model": "gemini-flash-latest",
+      "live": false
+    },
+    {
+      "name": "Groq compound with live web search",
+      "usedFor": "Check 1 — not used on this run. Not needed — Exa answer engine (live neural web search) and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+      "model": "groq/compound",
+      "live": false
+    },
+    {
+      "name": "Groq (text model)",
+      "usedFor": "Business identity, the \"could a competitor say this?\" judgement, and the rewritten paragraphs",
+      "model": "llama-3.3-70b-versatile",
+      "live": true
+    },
+    {
+      "name": "Playwright (headless Chromium)",
+      "usedFor": "Check 2 — comparing what a browser sees against what a plain crawler receives",
+      "model": "chromium",
+      "live": true
+    }
+  ]
+}

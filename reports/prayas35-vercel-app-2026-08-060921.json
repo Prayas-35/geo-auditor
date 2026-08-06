@@ -1,0 +1,2089 @@
+{
+  "schemaVersion": 2,
+  "slug": "prayas35-vercel-app-2026-08-060921",
+  "generatedAt": "2026-08-06T09:21:14.579Z",
+  "durationMs": 31544,
+  "input": {
+    "url": "https://prayas35.vercel.app"
+  },
+  "target": {
+    "url": "https://prayas35.vercel.app/",
+    "domain": "prayas35.vercel.app",
+    "finalUrl": "https://prayas35.vercel.app/"
+  },
+  "identity": {
+    "name": "Prayas Pal",
+    "category": "full stack developer",
+    "location": "",
+    "isLocal": false,
+    "summary": "Prayas Pal offers backend development and Web3 services to customers, likely businesses and individuals, looking for expertise in AI integration and decentralized systems",
+    "namedCompetitors": [],
+    "provenance": {
+      "name": "read off the homepage by the language model",
+      "category": "read off the website copy by the language model",
+      "location": "could not be determined",
+      "isLocal": "language model judgement, cross-checked against whether a location was found",
+      "summary": "language model, one sentence from the site copy"
+    }
+  },
+  "score": {
+    "overall": 37,
+    "band": {
+      "label": "Barely present",
+      "description": "AI engines mostly answer questions about your market without you in the answer."
+    },
+    "components": [
+      {
+        "id": "visibility",
+        "label": "AI Answer Presence",
+        "score": 14,
+        "weight": 0.45,
+        "detail": "Whether live AI engines actually cite you when asked questions your customers ask.",
+        "math": "Discovery questions 0 × 0.5 + Brand questions 35 × 0.3 + Comparison questions 18 × 0.2 ÷ 1 = 14/100. Scored over 6 answer(s) where the engine actually searched the web.",
+        "subComponents": [
+          {
+            "id": "visibility-discovery",
+            "label": "Discovery questions",
+            "score": 0,
+            "weight": 0.5,
+            "detail": "Questions where nobody types your name. This is where new customers come from.",
+            "math": "“I'm looking for full stack developer. What are…” → absent (0); “What should I look for when choosing a full st…” → absent (0). Total 0 of 2 possible = 0/100."
+          },
+          {
+            "id": "visibility-brand",
+            "label": "Brand questions",
+            "score": 35,
+            "weight": 0.3,
+            "detail": "Questions where the customer already knows your name. Failing here is an emergency.",
+            "math": "“What is Prayas Pal? What do they do?” → named but not cited (0.35); “Is Prayas Pal any good? What do customers say …” → named but not cited (0.35). Total 0.7 of 2 possible = 35/100."
+          },
+          {
+            "id": "visibility-comparison",
+            "label": "Comparison questions",
+            "score": 18,
+            "weight": 0.2,
+            "detail": "Shortlist and pricing questions — the moment a buyer decides between you and someone else.",
+            "math": "“How does Prayas Pal compare to other full stac…” → named but not cited (0.35); “What do full stack developers typically charge…” → absent (0). Total 0.35 of 2 possible = 18/100."
+          }
+        ]
+      },
+      {
+        "id": "crawlability",
+        "label": "AI Crawlability",
+        "score": 88,
+        "weight": 0.3,
+        "detail": "Whether AI engines can physically fetch and read your pages at all.",
+        "math": "Retrieval crawlers can fetch you 100 × 0.5 + Eligible for Google AI Overviews 100 × 0.25 + Readable without JavaScript 39 × 0.2 + Training crawlers allowed 100 × 0.05 = 88/100.",
+        "subComponents": [
+          {
+            "id": "crawl-retrieval",
+            "label": "Retrieval crawlers can fetch you",
+            "score": 100,
+            "weight": 0.5,
+            "detail": "These are the crawlers that fetch your page so an engine can quote it in an answer right now. Blocking one makes you uncitable in that product.",
+            "math": "Weighted across 7 retrieval crawlers: 17 of 17 possible = 100/100. All allowed."
+          },
+          {
+            "id": "crawl-google",
+            "label": "Eligible for Google AI Overviews",
+            "score": 100,
+            "weight": 0.25,
+            "detail": "Google’s AI Overviews and AI Mode read the normal Search index, so the requirement is ordinary indexability — not a separate AI file.",
+            "math": "Googlebot allowed in robots.txt: pass (4); Homepage returns a success status: pass (3); Not marked \"noindex\": pass (3); Has a page title: pass (1); Has a meta description: pass (0.5) = 100/100."
+          },
+          {
+            "id": "crawl-render",
+            "label": "Readable without JavaScript",
+            "score": 39,
+            "weight": 0.2,
+            "detail": "Google renders JavaScript. The other AI crawlers are much less reliable at it, so content that only appears after scripts run is content they may never see.",
+            "math": "Plain HTTP fetch saw 122 words; a real browser saw 316. Parity 39%, minus 0 for 0 key fact(s) missing from the raw HTML = 39/100."
+          },
+          {
+            "id": "crawl-training",
+            "label": "Training crawlers allowed",
+            "score": 100,
+            "weight": 0.05,
+            "detail": "Affects whether future models remember your brand at all. Blocking these is a legitimate choice, so it barely moves the score.",
+            "math": "Weighted across 6 training crawlers = 100/100."
+          }
+        ]
+      },
+      {
+        "id": "credibility",
+        "label": "Citation-Worthiness",
+        "score": 18,
+        "weight": 0.25,
+        "detail": "Once an engine has read your page, how likely it is to quote you rather than the next result.",
+        "math": "Quotes from named people 22 × 0.24 + Concrete numbers instead of vague claims 0 × 0.23 + Links to outside sources that back up claims 41 × 0.21 + How easy the writing is to follow 0 × 0.13 + Says something only you could say 20 × 0.19 = 18 = 18/100.",
+        "subComponents": [
+          {
+            "id": "content-quotations",
+            "label": "Quotes from named people",
+            "score": 22,
+            "weight": 0.24,
+            "detail": "Quotation Addition, the largest single effect in the paper (+25-40% visibility)",
+            "math": "0 attributed + 1 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.15 awarded). Target is 3 attributed → score 22/100."
+          },
+          {
+            "id": "content-statistics",
+            "label": "Concrete numbers instead of vague claims",
+            "score": 0,
+            "weight": 0.23,
+            "detail": "Statistics Addition (+24-37%)",
+            "math": "0 distinct figures inside real sentences across 122 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead. (1 figures in price lists and menus were not counted — a price list is not a citable statistic.)"
+          },
+          {
+            "id": "content-citations",
+            "label": "Links to outside sources that back up claims",
+            "score": 41,
+            "weight": 0.21,
+            "detail": "Cite Sources (+22-30%, and largest for lower-ranked sites)",
+            "math": "4 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 2 social (×0) = 1 weighted points. Target is 6 → score 41/100."
+          },
+          {
+            "id": "content-readability",
+            "label": "How easy the writing is to follow",
+            "score": 0,
+            "weight": 0.13,
+            "detail": "Fluency Optimisation (+15-30%); Flesch is an admitted proxy for it",
+            "math": "Only 53 words of body text were found — too little to score, and too little for an AI engine to quote."
+          },
+          {
+            "id": "content-specificity",
+            "label": "Says something only you could say",
+            "score": 20,
+            "weight": 0.19,
+            "detail": "Google Search Central: non-commodity, unique-point-of-view content",
+            "math": "Language-model judgement over 3 quoted passages from your own copy → 20/100. The copy is mostly generic and could apply to any backend developer or Web3 service provider. The language used is general and lacks specific details about the business, such as its history, unique approach, or notable projects."
+          }
+        ]
+      }
+    ],
+    "caps": [],
+    "formula": "AI Answer Presence 14 × 45%  +  AI Crawlability 88 × 30%  +  Citation-Worthiness 18 × 25%  =  37"
+  },
+  "headline": {
+    "verdict": "When a customer asks an AI assistant for a full stack developer, Prayas Pal is not in the answer — github.com is.",
+    "bullets": [
+      "Across 6 live AI answers where the engine searched the web, your website was used as a source on 0 of them.",
+      "github.com was cited on 3 of the questions we asked — including ones where you were absent entirely.",
+      "When customers ask AI for a recommendation in your category, you are never in the answer. Of 2 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I'm looking for full stack developer.",
+      "Start here: Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category. (2-3 hours for the listings, then ongoing, You, today).",
+      "Overall AI visibility score 37/100. Every number in this report shows the arithmetic behind it, and every finding names the page it came from."
+    ]
+  },
+  "visibility": {
+    "available": true,
+    "engine": "Exa answer engine (live neural web search) (exa/answer)",
+    "engines": [
+      {
+        "id": "perplexity-sonar",
+        "label": "Perplexity (Sonar, live web search)",
+        "model": "perplexity/sonar",
+        "evidenceMeaning": "Perplexity itself, via OpenRouter — one of the AI search products your customers actually use, answering with live web search and returning the pages it cited.",
+        "used": false,
+        "unavailableReason": "No API key configured for Perplexity (Sonar, live web search).",
+        "queriesRun": 0
+      },
+      {
+        "id": "openai-online",
+        "label": "OpenAI GPT-4o mini with live web search",
+        "model": "openai/gpt-4o-mini:online",
+        "evidenceMeaning": "An OpenAI model answering with live web search attached. A close stand-in for \"ChatGPT with search turned on\" — the same retrieve-then-answer behaviour, though not the ChatGPT product itself.",
+        "used": false,
+        "unavailableReason": "No API key configured for OpenAI GPT-4o mini with live web search.",
+        "queriesRun": 0
+      },
+      {
+        "id": "exa-answer",
+        "label": "Exa answer engine (live neural web search)",
+        "model": "exa/answer",
+        "evidenceMeaning": "A retrieval-augmented answer engine: it searches the live web, writes an answer, and returns the pages it cited. Evidence of what an AI answer built from current web sources looks like for this question — though Exa is a search API rather than a consumer assistant like ChatGPT or Perplexity.",
+        "used": true,
+        "queriesRun": 6
+      },
+      {
+        "id": "gemini-grounded",
+        "label": "Gemini with live Google Search grounding",
+        "model": "gemini-flash-latest",
+        "evidenceMeaning": "The closest available proxy for Google AI Overviews and AI Mode, which are built on the same Google Search index this engine grounds against.",
+        "used": false,
+        "unavailableReason": "Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+        "queriesRun": 0
+      },
+      {
+        "id": "groq-compound",
+        "label": "Groq compound with live web search",
+        "model": "groq/compound",
+        "evidenceMeaning": "Evidence of the general \"assistant searches the web, then writes an answer from what it found\" behaviour that ChatGPT search and Perplexity also use. It is not those products, and it does not use Google's index.",
+        "used": false,
+        "unavailableReason": "Not needed — Exa answer engine (live neural web search) and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+        "queriesRun": 0
+      }
+    ],
+    "queries": [
+      {
+        "query": "What is Prayas Pal? What do they do?",
+        "tier": "brand",
+        "rationale": "The most basic test there is. If the engine answers this without citing your own website, it is describing your business using someone else’s words.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "There are multiple professionals named Prayas Pal identified in the provided records:\n\nA Software Developer at Provenir with previous experience as an SDE at Amazon [1][2]. They specialize in backend development, cloud architecture, and system design using Java, Node.js, and AWS [1].\n\nA Computer Science undergraduate student and full-stack developer at RudraX Ltd with an interest in Web3 and backend frameworks [3][4][5].\n\nA Senior Engineer at L&T Technology Services Limited specializing in data science, including machine learning, NLP, and anomaly detection [6].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://linkedin.com/in/prayas-pal-45126a193",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.linkedin.com/posts/prayas-pal-45126a193_provenirindiameetup-provenir-activity-7439169086057701376-ffje",
+            "domain": "linkedin.com",
+            "title": "The Provenir India Meetup was a refreshing and memorable experience. Spending a couple of days together at a resort gave everyone the chance to step away from routine work and connect on … | Prayas Pal",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://linkedin.com/in/prayaspal",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://github.com/Prayas-35",
+            "domain": "github.com",
+            "title": "Prayas Pal (@Prayas-35)",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "http://github.com/prayas-35",
+            "domain": "github.com",
+            "title": "Prayas Pal",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://linkedin.com/in/prayas-pal-data-science",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://github.com/d-rorschach",
+            "domain": "github.com",
+            "title": "Prayas Pal",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hackerearth.com/@prayaspal",
+            "domain": "hackerearth.com",
+            "title": "Prayas Pal | Developer Profile on HackerEarth",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "linkedin.com",
+          "github.com",
+          "hackerearth.com"
+        ]
+      },
+      {
+        "query": "Is Prayas Pal any good? What do customers say about them?",
+        "tier": "brand",
+        "rationale": "Reputation questions are extremely common in AI chat. Whoever gets cited here controls how your business is described to a buyer.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "There are multiple professionals named Prayas Pal, so it is important to distinguish between them based on your specific needs:\n\nOne Prayas Pal is a software engineer with over 3.5 years of experience, having worked at Amazon and currently at Provenir [1]. This individual is skilled in backend development, system design, and cloud services using Java, Node.js, and AWS [1].\n\nAnother individual, Prayash Pal, markets himself as a business consultant who provides strategies for exponential business growth and marketing efficiency [2]. He has received testimonials praising his practical experience in helping brands scale their value [2].\n\nOther profiles include a computer science undergraduate focused on Web3 and backend development [3][4], and a professional with an MBA background specializing in data science and business analytics [5].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://linkedin.com/in/prayas-pal-45126a193",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://linkedin.com/in/prayashpal",
+            "domain": "linkedin.com",
+            "title": "Prayash Pal",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://linkedin.com/in/prayaspal",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://github.com/Prayas-35",
+            "domain": "github.com",
+            "title": "Prayas Pal (@Prayas-35)",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://linkedin.com/in/prayas-pal-data-science",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hackerearth.com/@prayaspal",
+            "domain": "hackerearth.com",
+            "title": "Prayas Pal | Developer Profile on HackerEarth",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "http://github.com/prayas-35",
+            "domain": "github.com",
+            "title": "Prayas Pal",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://github.com/d-rorschach",
+            "domain": "github.com",
+            "title": "Prayas Pal",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "linkedin.com",
+          "github.com",
+          "hackerearth.com"
+        ]
+      },
+      {
+        "query": "I'm looking for full stack developer. What are the best options and why?",
+        "tier": "discovery",
+        "rationale": "The category question with no brand name in it. This is where buyers who have never heard of you would discover you — or not. Phrased the way a real buyer asks a chatbot.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Full-stack developers are best suited for early-stage startups and small teams (typically under 5–20 engineers) where eliminating handoffs between frontend and backend is a priority for velocity [1][2][3][4].\n\nFor hiring, prioritize T-shaped candidates: those with deep expertise in one layer and working proficiency in others [5][3][4]. Avoid \"generalists\" who claim equal depth everywhere, as this often indicates shallow experience [5][3][4].\n\nYour selection process should:\n1. Define your exact stack (e.g., MERN, Django/React) rather than posting a vague title [1][3][6].\n2. Use a real-world technical assessment—like building an API and consuming it—rather than whiteboard puzzles [5][6].\n3. Vet candidates based on their ability to own a feature end-to-end, including basic DevOps (Docker, CI/CD) and security [1][5][7][4].\n\nFor urgent needs, vetted platforms like Toptal or StepTo can reduce hiring time to 1–3 weeks [1][6][7]. For long-term core product work, direct hiring via LinkedIn or GitHub remains the standard for building institutional knowledge [6][7]. Hire specialists only when your team grows, your application hits significant scale, or a specific layer (e.g., UI performance or database tuning) becomes a competitive bottleneck [2][7][4].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://stepto.net/hire-full-stack-developers",
+            "domain": "stepto.net",
+            "title": "How to Hire Full-Stack Developers in 2026: Complete Guide | StepTo | StepTo",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://squashapps.com/blog/full-stack-vs-specialist-developer/",
+            "domain": "squashapps.com",
+            "title": "Full Stack Developer vs Specialist: Which to Hire? (2026) — Squash Apps",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.remotecrew.io/blog/hire-fullstack-developers",
+            "domain": "remotecrew.io",
+            "title": "How to Hire Full Stack Developers in 2026 (Complete Guide)",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://digisoftsolution.com/blog/full-stack-developer-the-pros-cons-and-hidden-tradeoffs",
+            "domain": "digisoftsolution.com",
+            "title": "Full-Stack Developer: The Pros, Cons, and Hidden Tradeoffs",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://nextmantra.ai/blog/full-stack-developer-hiring-guide",
+            "domain": "nextmantra.ai",
+            "title": "Full Stack Developer Hiring Guide: Evaluate Breadth & Depth",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://onjob.io/blog/how-to-hire-a-full-stack-developer/",
+            "domain": "onjob.io",
+            "title": "How to Hire a Full Stack Developer | OnJob.io",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.4cornerresources.com/blog/how-to-hire-full-stack-developer/",
+            "domain": "4cornerresources.com",
+            "title": "How to Hire a Full Stack Developer in 2026",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://vercel.com/i/full-stack-framework",
+            "domain": "vercel.com",
+            "title": "Top full-stack frameworks for web development (2026) - Vercel",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "stepto.net",
+          "squashapps.com",
+          "remotecrew.io",
+          "digisoftsolution.com",
+          "nextmantra.ai",
+          "onjob.io",
+          "4cornerresources.com",
+          "vercel.com"
+        ]
+      },
+      {
+        "query": "What should I look for when choosing a full stack developer?",
+        "tier": "discovery",
+        "rationale": "An advice question, not a shopping question. Engines answering these lean heavily on whoever has written genuinely useful guidance — it is the cheapest kind of visibility to earn.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "To choose a strong full-stack developer, prioritize candidates who have successfully shipped complete, end-to-end features in production [1][2][3]. Look for \"T-shaped\" skills: deep expertise in one primary layer (frontend or backend) and genuine, functional competence in the other [4][5][3]. \n\nKey traits to evaluate:\n\nOwnership and Autonomy: They should be able to design a database schema, build the API, and craft the user interface independently without constant hand-holding [4][5][3].\n\nArchitecture and Trade-offs: A strong candidate discusses business goals and technical trade-offs—such as choosing between performance and development speed—before picking a tech stack [6][2].\n\nDeployment Capability: Modern full-stack developers should be able to deploy their own code, including knowledge of CI/CD pipelines, hosting, and cloud basics like AWS [7][2].\n\nCommunication: They must explain complex technical decisions clearly to non-technical stakeholders [6][2].\n\nAssessment Tips:\nAvoid \"keyword dump\" resumes listing dozens of frameworks [4][7]. Instead, provide a small, realistic take-home project or interview task that requires connecting a UI, an API, and a database [4][7][3]. Ask candidates to walk through a feature they built, specifically focusing on how they handled the boundaries and data flow between layers [5][3]. Be clear about whether your role is frontend-heavy or backend-heavy to match your specific team needs [5][3].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://hire-ua.com/hire-full-stack-developer/",
+            "domain": "hire-ua.com",
+            "title": "How to Hire a Full Stack Developer — The A-Z Guide for 2026 - HireUA",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://nkovalcin.com/blog/how-to-hire-full-stack-developer",
+            "domain": "nkovalcin.com",
+            "title": "How to Hire a Full-Stack Developer in 2026 | Norbert Kovalčín",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.pitchnhire.com/how-to-hire/full-stack-developer",
+            "domain": "pitchnhire.com",
+            "title": "How to Hire a Full Stack Developer",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://goodfit.so/roles/full-stack-developer",
+            "domain": "goodfit.so",
+            "title": "How to Hire a Full-stack Developer - Goodfit",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://nextmantra.ai/blog/full-stack-developer-hiring-guide",
+            "domain": "nextmantra.ai",
+            "title": "Full Stack Developer Hiring Guide: Evaluate Breadth & Depth",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://brettfarmiloe.com/what-i-look-for-when-hiring-a-full-stack-software-engineer-after-1500-website-optimizations/",
+            "domain": "brettfarmiloe.com",
+            "title": "What I Look For When Hiring a Full Stack Software Engineer After 1,500 Website Optimizations - Brett Farmiloe",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.kore1.com/hire-full-stack-developer/",
+            "domain": "kore1.com",
+            "title": "Hire Full Stack Developers in 2026 | Salary, Skills & Screening Guide",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://pages.hackerrank.com/blog/full-stack-developer-checklist",
+            "domain": "pages.hackerrank.com",
+            "title": "[Checklist] How to Effectively Screen Full-Stack Developers - HackerRank Blog",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "hire-ua.com",
+          "nkovalcin.com",
+          "pitchnhire.com",
+          "goodfit.so",
+          "nextmantra.ai",
+          "brettfarmiloe.com",
+          "kore1.com",
+          "pages.hackerrank.com"
+        ]
+      },
+      {
+        "query": "How does Prayas Pal compare to other full stack developers? What are the alternatives?",
+        "tier": "comparison",
+        "rationale": "The shortlist question. If the engine can name alternatives to you but cannot cite you, you are the one being compared against, unfavourably.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "The name Prayas Pal refers to a computer science undergraduate currently focused on back-end and Web3 development [1][2]. He is distinct from other developers with similar names in the industry, such as Prayas Das, a full-stack developer at Infosys with over five years of experience [3], and Prayas Jain, a senior full-stack developer who builds mobile and web applications using Django, React, and Next.js [4]. Another software engineer named Prayas Pal has prior experience at Amazon and Provenir, specializing in Java, Node.js, and cloud-based system design [5]. There are no direct professional competitors to Prayas Pal, as he is currently an undergraduate student [1].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://linkedin.com/in/prayaspal",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://github.com/Prayas-35",
+            "domain": "github.com",
+            "title": "Prayas Pal (@Prayas-35)",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://linkedin.com/in/prayasdas",
+            "domain": "linkedin.com",
+            "title": "Prayas Das",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.prayas.dev/",
+            "domain": "prayas.dev",
+            "title": "Prayas Jain",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://linkedin.com/in/prayas-pal-45126a193",
+            "domain": "linkedin.com",
+            "title": "Prayas Pal",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://github.com/d-rorschach",
+            "domain": "github.com",
+            "title": "Prayas Pal",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.hackerearth.com/@prayaspal",
+            "domain": "hackerearth.com",
+            "title": "Prayas Pal | Developer Profile on HackerEarth",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "http://github.com/prayas-35",
+            "domain": "github.com",
+            "title": "Prayas Pal",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "linkedin.com",
+          "github.com",
+          "prayas.dev",
+          "hackerearth.com"
+        ]
+      },
+      {
+        "query": "What do full stack developers typically charge?",
+        "tier": "comparison",
+        "rationale": "Price questions are where AI answers are most confident and most consequential. If your prices are not readable on your site, the engine quotes someone else’s.",
+        "engine": "Exa answer engine (live neural web search)",
+        "engineId": "exa-answer",
+        "model": "exa/answer",
+        "status": "ok",
+        "answer": "Full-stack developer rates vary significantly based on experience, location, and project complexity. Hourly rates generally range from $25 to $275 [1], with most experienced professionals charging between $70 and $180 per hour [2][3]. Junior talent typically starts around $25 per hour, while top-tier experts specializing in niche technologies can exceed $200 per hour [1][4].\n\nProject-based pricing is also common, with typical engagements ranging from $5,000 to over $60,000 for complex platforms [5]. Rates are heavily influenced by geography, with North American developers commanding higher premiums compared to those in Latin America or Asia [6][3].",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://golance.com/hiring/best-freelance-full-stack-developers-hourly-rate",
+            "domain": "golance.com",
+            "title": "Full Stack Developer Hourly Rate Guide 2026 — How Much to Pay | goLance",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.cisin.com/coffee-break/freelance-web-developer-hourly-rates-in-the-us.html",
+            "domain": "cisin.com",
+            "title": "US Freelance Web Developer Rates: What Experts Charge",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://cadence.withremote.ai/blog/freelance-developer-rates-2026",
+            "domain": "cadence.withremote.ai",
+            "title": "Freelance developer hourly rates by skill in 2026 | Cadence blog",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.fiverr.com/resources/guides/costs/full-stack-web-developer",
+            "domain": "fiverr.com",
+            "title": "Full Stack Developer Cost Insights | Fiverr",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://whatshouldicharge.io/web-developer/fullstack-development",
+            "domain": "whatshouldicharge.io",
+            "title": "Full-Stack Development Pricing | What to Charge | WhatShouldICharge",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://arc.dev/freelance-developer-rates/full-stack",
+            "domain": "arc.dev",
+            "title": "Full Stack Developer Hourly Rate 2026 - Arc",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.upwork.com/hire/full-stack-developers/cost/",
+            "domain": "upwork.com",
+            "title": "Full Stack Developers on Upwork cost  $16–$35/hr.",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.yunojuno.com/freelancer-rates-job-role/fullstack-engineer",
+            "domain": "yunojuno.com",
+            "title": "Full-stack Engineer Contractor Rates 2026 | Global Benchmarks",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "golance.com",
+          "cisin.com",
+          "cadence.withremote.ai",
+          "fiverr.com",
+          "whatshouldicharge.io",
+          "arc.dev",
+          "upwork.com",
+          "yunojuno.com"
+        ]
+      }
+    ],
+    "competitorLeaderboard": [
+      {
+        "domain": "linkedin.com",
+        "citations": 3,
+        "queries": [
+          "What is Prayas Pal? What do they do?",
+          "Is Prayas Pal any good? What do customers say about them?",
+          "How does Prayas Pal compare to other full stack developers? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "github.com",
+        "citations": 3,
+        "queries": [
+          "What is Prayas Pal? What do they do?",
+          "Is Prayas Pal any good? What do customers say about them?",
+          "How does Prayas Pal compare to other full stack developers? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "hackerearth.com",
+        "citations": 3,
+        "queries": [
+          "What is Prayas Pal? What do they do?",
+          "Is Prayas Pal any good? What do customers say about them?",
+          "How does Prayas Pal compare to other full stack developers? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "nextmantra.ai",
+        "citations": 2,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?",
+          "What should I look for when choosing a full stack developer?"
+        ]
+      },
+      {
+        "domain": "stepto.net",
+        "citations": 1,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?"
+        ]
+      },
+      {
+        "domain": "squashapps.com",
+        "citations": 1,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?"
+        ]
+      },
+      {
+        "domain": "remotecrew.io",
+        "citations": 1,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?"
+        ]
+      },
+      {
+        "domain": "digisoftsolution.com",
+        "citations": 1,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?"
+        ]
+      },
+      {
+        "domain": "onjob.io",
+        "citations": 1,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?"
+        ]
+      },
+      {
+        "domain": "4cornerresources.com",
+        "citations": 1,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?"
+        ]
+      },
+      {
+        "domain": "vercel.com",
+        "citations": 1,
+        "queries": [
+          "I'm looking for full stack developer. What are the best options and why?"
+        ]
+      },
+      {
+        "domain": "hire-ua.com",
+        "citations": 1,
+        "queries": [
+          "What should I look for when choosing a full stack developer?"
+        ]
+      }
+    ],
+    "targetCitations": 0,
+    "manualSpotChecks": []
+  },
+  "crawlability": {
+    "robotsTxt": {
+      "url": "https://prayas35.vercel.app/robots.txt",
+      "status": 404,
+      "body": null
+    },
+    "contentSignals": {
+      "present": false,
+      "cdnManaged": false
+    },
+    "edgeVendor": "Vercel",
+    "bots": [
+      {
+        "bot": "OAI-SearchBot",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can list your site as a source when it searches the web",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Vercel",
+          "note": "Request as OAI-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ChatGPT-User",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can open your page when a user asks it to look at your site",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "Claude-SearchBot",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can cite your site in answers that use web search",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Vercel",
+          "note": "Request as Claude-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Claude-User",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can open your page on a user’s behalf",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "PerplexityBot",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can index and cite your site",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Vercel",
+          "note": "Request as PerplexityBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Perplexity-User",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can fetch your page for a specific user question",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "Google-Extended",
+        "operator": "Google",
+        "purpose": "retrieval",
+        "affects": "Whether the Gemini app can ground its answers in your site",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "GPTBot",
+        "operator": "OpenAI",
+        "purpose": "training",
+        "affects": "Whether future OpenAI models learn your brand exists",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "Vercel",
+          "note": "Request as GPTBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ClaudeBot",
+        "operator": "Anthropic",
+        "purpose": "training",
+        "affects": "Whether future Anthropic models learn your brand exists",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "anthropic-ai",
+        "operator": "Anthropic (legacy token)",
+        "purpose": "training",
+        "affects": "Legacy opt-out token still honoured by some tooling",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "Applebot-Extended",
+        "operator": "Apple",
+        "purpose": "training",
+        "affects": "Whether Apple Intelligence / Siri summaries can learn from your site",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "CCBot",
+        "operator": "Common Crawl",
+        "purpose": "training",
+        "affects": "The open web dataset most open-source models train on",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "meta-externalagent",
+        "operator": "Meta",
+        "purpose": "training",
+        "affects": "Whether Meta AI (WhatsApp / Instagram assistants) learns from your site",
+        "robots": "no-robots-file"
+      }
+    ],
+    "google": {
+      "googlebotAllowed": true,
+      "httpStatus": 200,
+      "hasTitle": true,
+      "title": "Prayas' Portfolio",
+      "hasMetaDescription": true,
+      "metaDescription": "Showcasing the work and journey of Prayas Pal.",
+      "noindex": false
+    },
+    "renderGap": {
+      "available": true,
+      "rawWords": 122,
+      "renderedWords": 316,
+      "parity": 0.3860759493670886,
+      "missingFromRaw": [],
+      "rawSample": "Hi, I'm Prayas PalA backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems.View ResumeAbout MeCurrent project: WeAreSMSMulti-tenant SMS marketing platform with ClickSend, HLR, segments, and analytics.Campaigns, segments, seed listsHLR lookup + delivery webhooksClickSend integrationRole-based a…",
+      "renderedSample": "Hi, I'm Prayas PalWeb3 smart contract and full stack developeA backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems.View ResumeAbout MeCurrent project: WeAreSMSMulti-tenant SMS marketing platform with Vonage, HLR, segments, rabbitmq and analytics.Campaigns, segments, seed listsHLR lookup + d…"
+    },
+    "llmsTxt": {
+      "present": false,
+      "url": "https://prayas35.vercel.app/llms.txt",
+      "status": 404
+    }
+  },
+  "credibility": {
+    "pagesAnalysed": [
+      {
+        "url": "https://prayas35.vercel.app/",
+        "words": 122,
+        "title": "Prayas' Portfolio"
+      }
+    ],
+    "signals": [
+      {
+        "id": "quotations",
+        "label": "Quotes from named people",
+        "score": 22,
+        "math": "0 attributed + 1 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.15 awarded). Target is 3 attributed → score 22/100.",
+        "examples": [
+          {
+            "pageUrl": "https://prayas35.vercel.app/",
+            "snippet": "m always open to new opportunities, collaborations, or just exchanging ideas about backend development and Web3. Whether you",
+            "note": "Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+          }
+        ]
+      },
+      {
+        "id": "statistics",
+        "label": "Concrete numbers instead of vague claims",
+        "score": 0,
+        "math": "0 distinct figures inside real sentences across 122 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead. (1 figures in price lists and menus were not counted — a price list is not a citable statistic.)",
+        "examples": []
+      },
+      {
+        "id": "citations",
+        "label": "Links to outside sources that back up claims",
+        "score": 41,
+        "math": "4 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 2 social (×0) = 1 weighted points. Target is 6 → score 41/100.",
+        "examples": [
+          {
+            "pageUrl": "https://prayas35.vercel.app/",
+            "snippet": "View Resume → prayaspal.tiiny.site",
+            "note": "Outbound link to a general source."
+          },
+          {
+            "pageUrl": "https://prayas35.vercel.app/",
+            "snippet": "GitHub activityMy recent commit history heatmap (last 12 months)GitHub commitsLoading heatmap…LessMore → github.com",
+            "note": "Outbound link to a general source."
+          }
+        ]
+      },
+      {
+        "id": "readability",
+        "label": "How easy the writing is to follow",
+        "score": 0,
+        "math": "Only 53 words of body text were found — too little to score, and too little for an AI engine to quote.",
+        "examples": [
+          {
+            "pageUrl": "https://prayas35.vercel.app/",
+            "snippet": "A backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems. I'm always open to new opportunities…",
+            "note": "There is not enough written content here to be worth citing."
+          }
+        ]
+      }
+    ],
+    "stuffing": {
+      "detected": false,
+      "penalty": 0,
+      "phrases": []
+    },
+    "commodityVerdict": {
+      "available": true,
+      "specificityScore": 20,
+      "reasoning": "The copy is mostly generic and could apply to any backend developer or Web3 service provider. The language used is general and lacks specific details about the business, such as its history, unique approach, or notable projects.",
+      "genericClaims": [
+        "A backend-focused full-stack developer with experience in AI integration and Web3 architecture",
+        "I'm always open to new opportunities, collaborations, or just exchanging ideas about backend development and Web3"
+      ],
+      "firstHandClaims": [
+        "I build the infrastructure for intelligent, decentralized systems"
+      ]
+    },
+    "rewrites": [
+      {
+        "pageUrl": "https://prayas35.vercel.app/",
+        "original": "I'm always open to new opportunities, collaborations, or just exchanging ideas about backend development and Web3. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out.",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person"
+        ],
+        "rewrite": "I've collaborated with [number of clients] businesses and individuals on backend development and Web3 projects, and [name and job title of the customer] notes that 'expertise in AI integration and decentralized systems is crucial for innovative projects'. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out to learn more about how Prayas Pal can support your needs, as outlined in our services on https://prayas35.vercel.app/",
+        "technique": "The quotation and cite sources techniques were applied to add a specific customer quote and reference the company's website as a source, making the text more concrete and verifiable",
+        "needsOwnerInput": true
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "js-only-content",
+      "check": "crawlability",
+      "severity": "high",
+      "title": "Most of your page only exists after JavaScript runs",
+      "whatWeFound": "A plain request for https://prayas35.vercel.app/ — what a lightweight crawler receives — returned 122 readable words. The same page loaded in a full browser had 316 words (39% parity).",
+      "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "What each visitor sees",
+          "beforeLabel": "Plain request — what an AI crawler gets (122 words)",
+          "before": "Hi, I'm Prayas PalA backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems.View ResumeAbout MeCurrent project: WeAreSMSMulti-tenant SMS marketing platform with ClickSend, HLR, segments, and analytics.Campaigns, segments, seed listsHLR lookup + delivery webhooksClickSend integrationRole-based a…",
+          "afterLabel": "Full browser — what a person gets (316 words)",
+          "after": "Hi, I'm Prayas PalWeb3 smart contract and full stack developeA backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems.View ResumeAbout MeCurrent project: WeAreSMSMulti-tenant SMS marketing platform with Vonage, HLR, segments, rabbitmq and analytics.Campaigns, segments, seed listsHLR lookup + d…"
+        }
+      ],
+      "fix": {
+        "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+        "steps": [
+          "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+          "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+          "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+          "To verify: run `curl -s https://prayas35.vercel.app/ | wc -w` and check the number is close to what a browser shows."
+        ],
+        "copyPaste": [
+          {
+            "label": "Check it yourself from a terminal",
+            "language": "bash",
+            "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://prayas35.vercel.app/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+          }
+        ],
+        "whoDoesIt": "Your web developer",
+        "timeEstimate": "Half a day to a few days, depending on the framework"
+      },
+      "impact": 4,
+      "effort": 4,
+      "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+    },
+    {
+      "id": "crawlers-all-allowed",
+      "check": "crawlability",
+      "severity": "good",
+      "title": "Every AI engine is allowed to read your site",
+      "whatWeFound": "You have no robots.txt, so nothing is blocked, and permits all the retrieval crawlers we test, Googlebot included, and live requests as 4 real crawler identities were all served the page normally.",
+      "whyItMatters": "This is the part most often broken by accident, and it is the part you cannot fix with better writing. Yours is clear — so anything else in this report is about being chosen, not about being reachable.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Retrieval crawler access",
+          "columns": [
+            "Crawler",
+            "robots.txt",
+            "Live request"
+          ],
+          "rows": [
+            [
+              "OAI-SearchBot (OpenAI)",
+              "no robots.txt",
+              "HTTP 200"
+            ],
+            [
+              "ChatGPT-User (OpenAI)",
+              "no robots.txt",
+              "not probed"
+            ],
+            [
+              "Claude-SearchBot (Anthropic)",
+              "no robots.txt",
+              "HTTP 200"
+            ],
+            [
+              "Claude-User (Anthropic)",
+              "no robots.txt",
+              "not probed"
+            ],
+            [
+              "PerplexityBot (Perplexity)",
+              "no robots.txt",
+              "HTTP 200"
+            ],
+            [
+              "Perplexity-User (Perplexity)",
+              "no robots.txt",
+              "not probed"
+            ],
+            [
+              "Google-Extended (Google)",
+              "no robots.txt",
+              "not probed"
+            ]
+          ]
+        }
+      ],
+      "impact": 1,
+      "effort": 1,
+      "basis": "Each engine operator publishes separate crawlers for retrieval (fetching a page to cite it in an answer now) and for model training. Blocking the retrieval crawler removes you from that product’s answers immediately; blocking the training crawler only affects future models. Most \"block AI bots\" snippets pasted in 2023 hit both."
+    },
+    {
+      "id": "absent-discovery",
+      "check": "visibility",
+      "severity": "critical",
+      "title": "When customers ask AI for a recommendation in your category, you are never in the answer",
+      "whatWeFound": "Of 2 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I'm looking for full stack developer. What are the best options and why?” — the engine searched the web and built its answer from 8 sources: stepto.net, squashapps.com, remotecrew.io, digisoftsolution.com, nextmantra.ai, onjob.io. prayas35.vercel.app was not among them.",
+      "whyItMatters": "These are the questions that produce customers who have never heard of you. A customer asking this gets a shortlist, and you are not on it — github.com is, on 3 of the 6 questions we asked. Note that this is separate from your Google ranking: you can be the top Google result for the same words and still be absent here, because the engine picks a handful of sources and summarises them rather than showing a list.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "The questions asked, and whether you appeared",
+          "columns": [
+            "Question a customer would ask",
+            "Result",
+            "Sources the engine used instead"
+          ],
+          "rows": [
+            [
+              "I'm looking for full stack developer. What are the best options and why?",
+              "Absent",
+              "stepto.net, squashapps.com, remotecrew.io, digisoftsolution.com"
+            ],
+            [
+              "What should I look for when choosing a full stack developer?",
+              "Absent",
+              "hire-ua.com, nkovalcin.com, pitchnhire.com, goodfit.so"
+            ]
+          ]
+        },
+        {
+          "kind": "quote",
+          "label": "Verbatim answer to “I'm looking for full stack developer. What are the best options and why?”",
+          "value": "Full-stack developers are best suited for early-stage startups and small teams (typically under 5–20 engineers) where eliminating handoffs between frontend and backend is a priority for velocity [1][2][3][4]. For hiring, prioritize T-shaped candidates: those with deep expertise in one layer and working proficiency in others [5][3][4]. Avoid \"generalists\" who claim equal depth everywhere, as this often indicates shallow experience [5][3][4]. Your selection process should: 1. Define your exact stack (e.g., MERN, Django/React) rather than posting a vague title [1][3][6]. 2. Use a real-world technical assessment—like building an API and consuming it—rather than whiteboard puzzles [5][6]. 3. Vet candidates based on their ability to own a feature end-to-end, including basic DevOps (Docker, CI/CD) and security [1][5][7][4]. For urgent needs, vetted platforms like Toptal or StepTo can reduce hiring time to 1–3 weeks [1][6][7]. For long-term core product work, direct hiring via LinkedIn or GitHub remains the standard for building institutional knowledge [6][7]. Hire specialists only when your team grows, your application hits significant scale, or a specific layer (e.g., UI performance or database tuning) becomes a competitive bottleneck [2][7][4].",
+          "source": "Exa answer engine (live neural web search), live web search, 2026-08-06"
+        }
+      ],
+      "fix": {
+        "summary": "Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category.",
+        "steps": [
+          "Work through the source-pool table below: claim, complete and get reviews on every directory and review platform the engine cited.",
+          "Then fix the content problems in Check 3 — those are what make your own pages worth citing once they are found.",
+          "Re-run this audit in 4-6 weeks. Directory and review changes show up fastest; content changes take longer."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "2-3 hours for the listings, then ongoing"
+      },
+      "impact": 5,
+      "effort": 3,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "source-pool",
+      "check": "visibility",
+      "severity": "high",
+      "title": "These are the pages AI engines actually read to answer questions about your category",
+      "whatWeFound": "Across 6 questions, the engine kept returning to the same non-competitor sources: linkedin.com (social profile, cited on 3 questions).",
+      "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Where to appear, in the order the engine trusts them",
+          "columns": [
+            "Source",
+            "What it is",
+            "Times cited",
+            "How to get on it"
+          ],
+          "rows": [
+            [
+              "linkedin.com",
+              "social profile",
+              "3",
+              "Keep the profile complete and current — engines use it to confirm you are a real, trading business."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+        "steps": [
+          "linkedin.com — Keep the profile complete and current — engines use it to confirm you are a real, trading business."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20-30 minutes per listing"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+    },
+    {
+      "id": "described-by-others",
+      "check": "visibility",
+      "severity": "high",
+      "title": "AI engines describe your business using someone else’s pages",
+      "whatWeFound": "On 3 question(s), the engine named Prayas Pal in its answer but did not use your website as a source. For “What is Prayas Pal? What do they do?” it cited linkedin.com, linkedin.com, linkedin.com, github.com, github.com — prayas35.vercel.app is not in that list.",
+      "whyItMatters": "The engine knows you exist but is getting its facts from third parties: directories, old reviews, aggregator pages. Whatever those pages say about your prices, opening hours, services or reputation is what the customer is told — including anything out of date. You have brand recognition here and no control over the description.",
+      "evidence": [
+        {
+          "kind": "quote",
+          "label": "What the engine says about you (“What is Prayas Pal? What do they do?”)",
+          "value": "There are multiple professionals named Prayas Pal identified in the provided records: A Software Developer at Provenir with previous experience as an SDE at Amazon [1][2]. They specialize in backend development, cloud architecture, and system design using Java, Node.js, and AWS [1]. A Computer Science undergraduate student and full-stack developer at RudraX Ltd with an interest in Web3 and backend frameworks [3][4][5]. A Senior Engineer at L&T Technology Services Limited specializing in data science, including machine learning, NLP, and anomaly detection [6].",
+          "source": "Exa answer engine (live neural web search), live web search"
+        },
+        {
+          "kind": "table",
+          "label": "Sources it used instead of your website",
+          "columns": [
+            "Question",
+            "Sources cited"
+          ],
+          "rows": [
+            [
+              "What is Prayas Pal? What do they do?",
+              "linkedin.com, linkedin.com, linkedin.com, github.com, github.com, linkedin.com, github.com, hackerearth.com"
+            ],
+            [
+              "Is Prayas Pal any good? What do customers say about them?",
+              "linkedin.com, linkedin.com, linkedin.com, github.com, linkedin.com, hackerearth.com, github.com, github.com"
+            ],
+            [
+              "How does Prayas Pal compare to other full stack developers? What are …",
+              "linkedin.com, github.com, linkedin.com, prayas.dev, linkedin.com, github.com, hackerearth.com, github.com"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Put the facts an engine needs in plain text on your own pages, so yours is the easiest page to quote — then correct the third-party pages it is using instead.",
+        "steps": [
+          "Make sure your homepage and services pages state, in ordinary sentences, what you do, where you do it, who for, and what it costs.",
+          "Open each third-party page listed above and correct anything out of date.",
+          "Where a page cannot be corrected, publishing the correct fact clearly on your own site is the next best thing."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "1-2 hours"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "no-quotes",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "Nothing on your site is quoted from a named person",
+      "whatWeFound": "0 attributed + 1 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.15 awarded). Target is 3 attributed → score 22/100. For example, on https://prayas35.vercel.app/: Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it.",
+      "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "What we found on each page",
+          "columns": [
+            "Page",
+            "Observation"
+          ],
+          "rows": [
+            [
+              "https://prayas35.vercel.app/",
+              "m always open to new opportunities, collaborations, or just exchanging ideas about backen… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+        "steps": [
+          "Pick two recent customers and one member of staff.",
+          "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+          "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+          "If you already have testimonials, add the missing names and roles rather than writing new ones."
+        ],
+        "copyPaste": [
+          {
+            "label": "Template — replace everything in brackets with real detail",
+            "language": "html",
+            "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes plus waiting for replies"
+      },
+      "impact": 4,
+      "effort": 1,
+      "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    },
+    {
+      "id": "no-numbers",
+      "check": "credibility",
+      "severity": "high",
+      "title": "Your site makes claims with no numbers in them",
+      "whatWeFound": "0 distinct figures inside real sentences across 122 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead. (1 figures in price lists and menus were not counted — a price list is not a citable statistic.)",
+      "whyItMatters": "Phrases like \"many satisfied customers\" or \"years of experience\" cannot be quoted usefully, because they say nothing checkable. \"Over 400 installations since 2011\" can — and in the research, swapping vague quantity words for concrete figures was one of the two largest gains in how often a source got cited. You do not need new achievements for this; you need to state the ones you already have as numbers.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Sentences that need a number",
+          "columns": [
+            "Page",
+            "What your site says now",
+            "Problem"
+          ],
+          "rows": []
+        }
+      ],
+      "fix": {
+        "summary": "Replace each vague quantity with a real figure you can stand behind.",
+        "steps": [
+          "Go through the sentences above and write the actual number next to each: how many customers, how many years, how many jobs, what percentage, what price.",
+          "If you do not know a number, pick the one you can find out in ten minutes and use that.",
+          "Never guess or round up flatteringly — an AI engine repeating a made-up number in front of a customer is worse than saying nothing."
+        ],
+        "copyPaste": [],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "45 minutes"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share."
+    },
+    {
+      "id": "no-outbound-citations",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "Your site never points at any evidence outside itself",
+      "whatWeFound": "4 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 2 social (×0) = 1 weighted points. Target is 6 → score 41/100.",
+      "whyItMatters": "A page that links to a regulator, a standards body, a study or a news article is easier for an engine to trust, because the claim can be checked. The research found this mattered most for sites that are not already the top result — which is most small businesses. It also costs nothing: you are citing sources you already rely on.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Outbound links found",
+          "columns": [
+            "Page",
+            "Link",
+            "Note"
+          ],
+          "rows": [
+            [
+              "https://prayas35.vercel.app/",
+              "View Resume → prayaspal.tiiny.site",
+              "Outbound link to a general source."
+            ],
+            [
+              "https://prayas35.vercel.app/",
+              "GitHub activityMy recent commit history heatmap (last 12 months)GitHub commitsLoading hea…",
+              "Outbound link to a general source."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Link two or three factual claims to the outside source they come from.",
+        "steps": [
+          "Find claims on your site that rest on an external fact: a regulation, a standard, an accreditation, an industry figure.",
+          "Link the claim to the actual source page — the regulator, the awarding body, the study.",
+          "Prefer official (.gov, .org, standards bodies) and reputable press sources over blogs."
+        ],
+        "copyPaste": [
+          {
+            "label": "Pattern to follow",
+            "language": "html",
+            "content": "<p>\n  [Your claim], in line with\n  <a href=\"[URL of the regulation, standard or study]\">[name of the body or publication]</a>.\n</p>",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes"
+      },
+      "impact": 3,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) measured Cite Sources at roughly +22-30%, with the largest gains going to lower-ranked sites — which is most small businesses."
+    },
+    {
+      "id": "hard-to-read",
+      "check": "credibility",
+      "severity": "low",
+      "title": "The writing is harder to read than it needs to be",
+      "whatWeFound": "Only 53 words of body text were found — too little to score, and too little for an AI engine to quote.",
+      "whyItMatters": "Long sentences and long words make a page more work for an engine to summarise accurately, and the research found harder-to-read sources were picked less often. This is the lowest-value item in this report — do it after everything else.",
+      "evidence": [
+        {
+          "kind": "quote",
+          "label": "Hardest paragraph (https://prayas35.vercel.app/)",
+          "value": "A backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems. I'm always open to new opportunities…",
+          "source": "There is not enough written content here to be worth citing."
+        }
+      ],
+      "fix": {
+        "summary": "Split the longest sentences in two and cut the jargon.",
+        "steps": [
+          "Aim for one idea per sentence and under 20 words where you can.",
+          "Replace industry words with the words a customer would use."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "1 hour"
+      },
+      "impact": 2,
+      "effort": 2,
+      "basis": "Aggarwal et al. (KDD 2024) measured Fluency Optimisation at roughly +15-30%. Flesch Reading Ease is used here as a rough proxy for it."
+    },
+    {
+      "id": "commodity-content",
+      "check": "credibility",
+      "severity": "high",
+      "title": "Your website could be any competitor’s website",
+      "whatWeFound": "The copy is mostly generic and could apply to any backend developer or Web3 service provider. The language used is general and lacks specific details about the business, such as its history, unique approach, or notable projects. We scored the copy 20/100 for how much of it only you could have written. Lines any competitor could also claim, quoted from your own pages: “A backend-focused full-stack developer with experience in AI integration and Web3 archite…”; “I'm always open to new opportunities, collaborations, or just exchanging ideas about back…”.",
+      "whyItMatters": "Google states directly that unique, first-hand content is the strongest thing a site owner can do to appear in AI features — more than any technical change. The reason is that an engine choosing between five interchangeable pages has no reason to pick yours. Something only you know — your own process, your own results, your own numbers, the specific problem you keep seeing — is the only durable advantage here.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Interchangeable lines, quoted from your site",
+          "columns": [
+            "Line on your site",
+            "Problem"
+          ],
+          "rows": [
+            [
+              "A backend-focused full-stack developer with experience in AI integration and Web3 architecture",
+              "Any competitor could write this word for word"
+            ],
+            [
+              "I'm always open to new opportunities, collaborations, or just exchanging ideas about backend development and Web3",
+              "Any competitor could write this word for word"
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "label": "Lines that are genuinely yours — do more of this",
+          "columns": [
+            "Line on your site",
+            "Why it works"
+          ],
+          "rows": [
+            [
+              "I build the infrastructure for intelligent, decentralized systems",
+              "Specific to you; an engine can attribute it"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Publish one page of something only you could write. Not a rewrite — new first-hand material.",
+        "steps": [
+          "Pick the question customers ask you most often that you have never written down.",
+          "Answer it the way you would on the phone, with the specifics: what you actually do, what it actually costs, what usually goes wrong, what you tell people to do instead.",
+          "Include your own numbers: how many of these you handle a year, how long it takes, typical price range.",
+          "One page like this is worth more than a rewrite of every existing page."
+        ],
+        "copyPaste": [
+          {
+            "label": "Outline to fill in",
+            "language": "markdown",
+            "content": "# [The exact question customers ask you most]\n\n**Short answer:** [one or two sentences]\n\n## What actually happens\n[Your real process, step by step, with how long each part takes]\n\n## What it costs\n[Real range, and what moves it up or down]\n\n## What usually goes wrong\n[The mistake you see most — this is the part no competitor will copy]\n\n## How we know\nWe have handled [your real number] of these since [year].\n\n> \"[A real customer sentence about this specific problem]\"\n> — [Full name], [role or location]",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "2 hours to write, and worth more than the rest of this list combined"
+      },
+      "impact": 5,
+      "effort": 3,
+      "basis": "Google Search Central names unique, non-commodity, first-hand content as the highest-leverage thing a site owner can do for AI features — above any technical trick."
+    },
+    {
+      "id": "paragraph-rewrites",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "1 of your paragraphs, rewritten and ready to paste",
+      "whatWeFound": "We took the 1 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+      "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "https://prayas35.vercel.app/ — no concrete figure, nothing quoted from a named person",
+          "beforeLabel": "Currently on your site",
+          "before": "I'm always open to new opportunities, collaborations, or just exchanging ideas about backend development and Web3. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out.",
+          "afterLabel": "The quotation and cite sources techniques were applied to add a specific customer quote and reference the company's website as a source, making the text more concrete and verifiable",
+          "after": "I've collaborated with [number of clients] businesses and individuals on backend development and Web3 projects, and [name and job title of the customer] notes that 'expertise in AI integration and decentralized systems is crucial for innovative projects'. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out to learn more about how Prayas Pal can support your needs, as outlined in our services on https://prayas35.vercel.app/"
+        }
+      ],
+      "fix": {
+        "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+        "steps": [
+          "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+          "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+          "Paste over the original paragraph."
+        ],
+        "copyPaste": [
+          {
+            "label": "Replacement paragraph for https://prayas35.vercel.app/",
+            "language": "text",
+            "content": "I've collaborated with [number of clients] businesses and individuals on backend development and Web3 projects, and [name and job title of the customer] notes that 'expertise in AI integration and decentralized systems is crucial for innovative projects'. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out to learn more about how Prayas Pal can support your needs, as outlined in our services on https://prayas35.vercel.app/",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20 minutes once you have the numbers"
+      },
+      "impact": 3,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    }
+  ],
+  "priorities": [
+    {
+      "finding": {
+        "id": "absent-discovery",
+        "check": "visibility",
+        "severity": "critical",
+        "title": "When customers ask AI for a recommendation in your category, you are never in the answer",
+        "whatWeFound": "Of 2 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I'm looking for full stack developer. What are the best options and why?” — the engine searched the web and built its answer from 8 sources: stepto.net, squashapps.com, remotecrew.io, digisoftsolution.com, nextmantra.ai, onjob.io. prayas35.vercel.app was not among them.",
+        "whyItMatters": "These are the questions that produce customers who have never heard of you. A customer asking this gets a shortlist, and you are not on it — github.com is, on 3 of the 6 questions we asked. Note that this is separate from your Google ranking: you can be the top Google result for the same words and still be absent here, because the engine picks a handful of sources and summarises them rather than showing a list.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "The questions asked, and whether you appeared",
+            "columns": [
+              "Question a customer would ask",
+              "Result",
+              "Sources the engine used instead"
+            ],
+            "rows": [
+              [
+                "I'm looking for full stack developer. What are the best options and why?",
+                "Absent",
+                "stepto.net, squashapps.com, remotecrew.io, digisoftsolution.com"
+              ],
+              [
+                "What should I look for when choosing a full stack developer?",
+                "Absent",
+                "hire-ua.com, nkovalcin.com, pitchnhire.com, goodfit.so"
+              ]
+            ]
+          },
+          {
+            "kind": "quote",
+            "label": "Verbatim answer to “I'm looking for full stack developer. What are the best options and why?”",
+            "value": "Full-stack developers are best suited for early-stage startups and small teams (typically under 5–20 engineers) where eliminating handoffs between frontend and backend is a priority for velocity [1][2][3][4]. For hiring, prioritize T-shaped candidates: those with deep expertise in one layer and working proficiency in others [5][3][4]. Avoid \"generalists\" who claim equal depth everywhere, as this often indicates shallow experience [5][3][4]. Your selection process should: 1. Define your exact stack (e.g., MERN, Django/React) rather than posting a vague title [1][3][6]. 2. Use a real-world technical assessment—like building an API and consuming it—rather than whiteboard puzzles [5][6]. 3. Vet candidates based on their ability to own a feature end-to-end, including basic DevOps (Docker, CI/CD) and security [1][5][7][4]. For urgent needs, vetted platforms like Toptal or StepTo can reduce hiring time to 1–3 weeks [1][6][7]. For long-term core product work, direct hiring via LinkedIn or GitHub remains the standard for building institutional knowledge [6][7]. Hire specialists only when your team grows, your application hits significant scale, or a specific layer (e.g., UI performance or database tuning) becomes a competitive bottleneck [2][7][4].",
+            "source": "Exa answer engine (live neural web search), live web search, 2026-08-06"
+          }
+        ],
+        "fix": {
+          "summary": "Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category.",
+          "steps": [
+            "Work through the source-pool table below: claim, complete and get reviews on every directory and review platform the engine cited.",
+            "Then fix the content problems in Check 3 — those are what make your own pages worth citing once they are found.",
+            "Re-run this audit in 4-6 weeks. Directory and review changes show up fastest; content changes take longer."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "2-3 hours for the listings, then ongoing"
+        },
+        "impact": 5,
+        "effort": 3,
+        "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+      },
+      "ratio": 1.67,
+      "rank": 1
+    },
+    {
+      "finding": {
+        "id": "source-pool",
+        "check": "visibility",
+        "severity": "high",
+        "title": "These are the pages AI engines actually read to answer questions about your category",
+        "whatWeFound": "Across 6 questions, the engine kept returning to the same non-competitor sources: linkedin.com (social profile, cited on 3 questions).",
+        "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Where to appear, in the order the engine trusts them",
+            "columns": [
+              "Source",
+              "What it is",
+              "Times cited",
+              "How to get on it"
+            ],
+            "rows": [
+              [
+                "linkedin.com",
+                "social profile",
+                "3",
+                "Keep the profile complete and current — engines use it to confirm you are a real, trading business."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+          "steps": [
+            "linkedin.com — Keep the profile complete and current — engines use it to confirm you are a real, trading business."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20-30 minutes per listing"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+      },
+      "ratio": 2,
+      "rank": 2
+    },
+    {
+      "finding": {
+        "id": "described-by-others",
+        "check": "visibility",
+        "severity": "high",
+        "title": "AI engines describe your business using someone else’s pages",
+        "whatWeFound": "On 3 question(s), the engine named Prayas Pal in its answer but did not use your website as a source. For “What is Prayas Pal? What do they do?” it cited linkedin.com, linkedin.com, linkedin.com, github.com, github.com — prayas35.vercel.app is not in that list.",
+        "whyItMatters": "The engine knows you exist but is getting its facts from third parties: directories, old reviews, aggregator pages. Whatever those pages say about your prices, opening hours, services or reputation is what the customer is told — including anything out of date. You have brand recognition here and no control over the description.",
+        "evidence": [
+          {
+            "kind": "quote",
+            "label": "What the engine says about you (“What is Prayas Pal? What do they do?”)",
+            "value": "There are multiple professionals named Prayas Pal identified in the provided records: A Software Developer at Provenir with previous experience as an SDE at Amazon [1][2]. They specialize in backend development, cloud architecture, and system design using Java, Node.js, and AWS [1]. A Computer Science undergraduate student and full-stack developer at RudraX Ltd with an interest in Web3 and backend frameworks [3][4][5]. A Senior Engineer at L&T Technology Services Limited specializing in data science, including machine learning, NLP, and anomaly detection [6].",
+            "source": "Exa answer engine (live neural web search), live web search"
+          },
+          {
+            "kind": "table",
+            "label": "Sources it used instead of your website",
+            "columns": [
+              "Question",
+              "Sources cited"
+            ],
+            "rows": [
+              [
+                "What is Prayas Pal? What do they do?",
+                "linkedin.com, linkedin.com, linkedin.com, github.com, github.com, linkedin.com, github.com, hackerearth.com"
+              ],
+              [
+                "Is Prayas Pal any good? What do customers say about them?",
+                "linkedin.com, linkedin.com, linkedin.com, github.com, linkedin.com, hackerearth.com, github.com, github.com"
+              ],
+              [
+                "How does Prayas Pal compare to other full stack developers? What are …",
+                "linkedin.com, github.com, linkedin.com, prayas.dev, linkedin.com, github.com, hackerearth.com, github.com"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Put the facts an engine needs in plain text on your own pages, so yours is the easiest page to quote — then correct the third-party pages it is using instead.",
+          "steps": [
+            "Make sure your homepage and services pages state, in ordinary sentences, what you do, where you do it, who for, and what it costs.",
+            "Open each third-party page listed above and correct anything out of date.",
+            "Where a page cannot be corrected, publishing the correct fact clearly on your own site is the next best thing."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "1-2 hours"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+      },
+      "ratio": 2,
+      "rank": 3
+    },
+    {
+      "finding": {
+        "id": "no-numbers",
+        "check": "credibility",
+        "severity": "high",
+        "title": "Your site makes claims with no numbers in them",
+        "whatWeFound": "0 distinct figures inside real sentences across 122 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead. (1 figures in price lists and menus were not counted — a price list is not a citable statistic.)",
+        "whyItMatters": "Phrases like \"many satisfied customers\" or \"years of experience\" cannot be quoted usefully, because they say nothing checkable. \"Over 400 installations since 2011\" can — and in the research, swapping vague quantity words for concrete figures was one of the two largest gains in how often a source got cited. You do not need new achievements for this; you need to state the ones you already have as numbers.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Sentences that need a number",
+            "columns": [
+              "Page",
+              "What your site says now",
+              "Problem"
+            ],
+            "rows": []
+          }
+        ],
+        "fix": {
+          "summary": "Replace each vague quantity with a real figure you can stand behind.",
+          "steps": [
+            "Go through the sentences above and write the actual number next to each: how many customers, how many years, how many jobs, what percentage, what price.",
+            "If you do not know a number, pick the one you can find out in ten minutes and use that.",
+            "Never guess or round up flatteringly — an AI engine repeating a made-up number in front of a customer is worse than saying nothing."
+          ],
+          "copyPaste": [],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "45 minutes"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share."
+      },
+      "ratio": 2,
+      "rank": 4
+    },
+    {
+      "finding": {
+        "id": "commodity-content",
+        "check": "credibility",
+        "severity": "high",
+        "title": "Your website could be any competitor’s website",
+        "whatWeFound": "The copy is mostly generic and could apply to any backend developer or Web3 service provider. The language used is general and lacks specific details about the business, such as its history, unique approach, or notable projects. We scored the copy 20/100 for how much of it only you could have written. Lines any competitor could also claim, quoted from your own pages: “A backend-focused full-stack developer with experience in AI integration and Web3 archite…”; “I'm always open to new opportunities, collaborations, or just exchanging ideas about back…”.",
+        "whyItMatters": "Google states directly that unique, first-hand content is the strongest thing a site owner can do to appear in AI features — more than any technical change. The reason is that an engine choosing between five interchangeable pages has no reason to pick yours. Something only you know — your own process, your own results, your own numbers, the specific problem you keep seeing — is the only durable advantage here.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Interchangeable lines, quoted from your site",
+            "columns": [
+              "Line on your site",
+              "Problem"
+            ],
+            "rows": [
+              [
+                "A backend-focused full-stack developer with experience in AI integration and Web3 architecture",
+                "Any competitor could write this word for word"
+              ],
+              [
+                "I'm always open to new opportunities, collaborations, or just exchanging ideas about backend development and Web3",
+                "Any competitor could write this word for word"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "label": "Lines that are genuinely yours — do more of this",
+            "columns": [
+              "Line on your site",
+              "Why it works"
+            ],
+            "rows": [
+              [
+                "I build the infrastructure for intelligent, decentralized systems",
+                "Specific to you; an engine can attribute it"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Publish one page of something only you could write. Not a rewrite — new first-hand material.",
+          "steps": [
+            "Pick the question customers ask you most often that you have never written down.",
+            "Answer it the way you would on the phone, with the specifics: what you actually do, what it actually costs, what usually goes wrong, what you tell people to do instead.",
+            "Include your own numbers: how many of these you handle a year, how long it takes, typical price range.",
+            "One page like this is worth more than a rewrite of every existing page."
+          ],
+          "copyPaste": [
+            {
+              "label": "Outline to fill in",
+              "language": "markdown",
+              "content": "# [The exact question customers ask you most]\n\n**Short answer:** [one or two sentences]\n\n## What actually happens\n[Your real process, step by step, with how long each part takes]\n\n## What it costs\n[Real range, and what moves it up or down]\n\n## What usually goes wrong\n[The mistake you see most — this is the part no competitor will copy]\n\n## How we know\nWe have handled [your real number] of these since [year].\n\n> \"[A real customer sentence about this specific problem]\"\n> — [Full name], [role or location]",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "2 hours to write, and worth more than the rest of this list combined"
+        },
+        "impact": 5,
+        "effort": 3,
+        "basis": "Google Search Central names unique, non-commodity, first-hand content as the highest-leverage thing a site owner can do for AI features — above any technical trick."
+      },
+      "ratio": 1.67,
+      "rank": 5
+    },
+    {
+      "finding": {
+        "id": "js-only-content",
+        "check": "crawlability",
+        "severity": "high",
+        "title": "Most of your page only exists after JavaScript runs",
+        "whatWeFound": "A plain request for https://prayas35.vercel.app/ — what a lightweight crawler receives — returned 122 readable words. The same page loaded in a full browser had 316 words (39% parity).",
+        "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "What each visitor sees",
+            "beforeLabel": "Plain request — what an AI crawler gets (122 words)",
+            "before": "Hi, I'm Prayas PalA backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems.View ResumeAbout MeCurrent project: WeAreSMSMulti-tenant SMS marketing platform with ClickSend, HLR, segments, and analytics.Campaigns, segments, seed listsHLR lookup + delivery webhooksClickSend integrationRole-based a…",
+            "afterLabel": "Full browser — what a person gets (316 words)",
+            "after": "Hi, I'm Prayas PalWeb3 smart contract and full stack developeA backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems.View ResumeAbout MeCurrent project: WeAreSMSMulti-tenant SMS marketing platform with Vonage, HLR, segments, rabbitmq and analytics.Campaigns, segments, seed listsHLR lookup + d…"
+          }
+        ],
+        "fix": {
+          "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+          "steps": [
+            "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+            "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+            "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+            "To verify: run `curl -s https://prayas35.vercel.app/ | wc -w` and check the number is close to what a browser shows."
+          ],
+          "copyPaste": [
+            {
+              "label": "Check it yourself from a terminal",
+              "language": "bash",
+              "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://prayas35.vercel.app/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+            }
+          ],
+          "whoDoesIt": "Your web developer",
+          "timeEstimate": "Half a day to a few days, depending on the framework"
+        },
+        "impact": 4,
+        "effort": 4,
+        "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+      },
+      "ratio": 1,
+      "rank": 6
+    },
+    {
+      "finding": {
+        "id": "no-quotes",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "Nothing on your site is quoted from a named person",
+        "whatWeFound": "0 attributed + 1 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0.15 awarded). Target is 3 attributed → score 22/100. For example, on https://prayas35.vercel.app/: Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it.",
+        "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "What we found on each page",
+            "columns": [
+              "Page",
+              "Observation"
+            ],
+            "rows": [
+              [
+                "https://prayas35.vercel.app/",
+                "m always open to new opportunities, collaborations, or just exchanging ideas about backen… — Quoted text with no named source nearby. An engine cannot tell who said it, so it is far less likely to repeat it."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+          "steps": [
+            "Pick two recent customers and one member of staff.",
+            "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+            "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+            "If you already have testimonials, add the missing names and roles rather than writing new ones."
+          ],
+          "copyPaste": [
+            {
+              "label": "Template — replace everything in brackets with real detail",
+              "language": "html",
+              "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes plus waiting for replies"
+        },
+        "impact": 4,
+        "effort": 1,
+        "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 4,
+      "rank": 7
+    },
+    {
+      "finding": {
+        "id": "no-outbound-citations",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "Your site never points at any evidence outside itself",
+        "whatWeFound": "4 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 2 social (×0) = 1 weighted points. Target is 6 → score 41/100.",
+        "whyItMatters": "A page that links to a regulator, a standards body, a study or a news article is easier for an engine to trust, because the claim can be checked. The research found this mattered most for sites that are not already the top result — which is most small businesses. It also costs nothing: you are citing sources you already rely on.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Outbound links found",
+            "columns": [
+              "Page",
+              "Link",
+              "Note"
+            ],
+            "rows": [
+              [
+                "https://prayas35.vercel.app/",
+                "View Resume → prayaspal.tiiny.site",
+                "Outbound link to a general source."
+              ],
+              [
+                "https://prayas35.vercel.app/",
+                "GitHub activityMy recent commit history heatmap (last 12 months)GitHub commitsLoading hea…",
+                "Outbound link to a general source."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Link two or three factual claims to the outside source they come from.",
+          "steps": [
+            "Find claims on your site that rest on an external fact: a regulation, a standard, an accreditation, an industry figure.",
+            "Link the claim to the actual source page — the regulator, the awarding body, the study.",
+            "Prefer official (.gov, .org, standards bodies) and reputable press sources over blogs."
+          ],
+          "copyPaste": [
+            {
+              "label": "Pattern to follow",
+              "language": "html",
+              "content": "<p>\n  [Your claim], in line with\n  <a href=\"[URL of the regulation, standard or study]\">[name of the body or publication]</a>.\n</p>",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes"
+        },
+        "impact": 3,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) measured Cite Sources at roughly +22-30%, with the largest gains going to lower-ranked sites — which is most small businesses."
+      },
+      "ratio": 3,
+      "rank": 8
+    },
+    {
+      "finding": {
+        "id": "paragraph-rewrites",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "1 of your paragraphs, rewritten and ready to paste",
+        "whatWeFound": "We took the 1 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+        "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "https://prayas35.vercel.app/ — no concrete figure, nothing quoted from a named person",
+            "beforeLabel": "Currently on your site",
+            "before": "I'm always open to new opportunities, collaborations, or just exchanging ideas about backend development and Web3. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out.",
+            "afterLabel": "The quotation and cite sources techniques were applied to add a specific customer quote and reference the company's website as a source, making the text more concrete and verifiable",
+            "after": "I've collaborated with [number of clients] businesses and individuals on backend development and Web3 projects, and [name and job title of the customer] notes that 'expertise in AI integration and decentralized systems is crucial for innovative projects'. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out to learn more about how Prayas Pal can support your needs, as outlined in our services on https://prayas35.vercel.app/"
+          }
+        ],
+        "fix": {
+          "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+          "steps": [
+            "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+            "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+            "Paste over the original paragraph."
+          ],
+          "copyPaste": [
+            {
+              "label": "Replacement paragraph for https://prayas35.vercel.app/",
+              "language": "text",
+              "content": "I've collaborated with [number of clients] businesses and individuals on backend development and Web3 projects, and [name and job title of the customer] notes that 'expertise in AI integration and decentralized systems is crucial for innovative projects'. Whether you're working on something innovative or want to discuss emerging technologies, feel free to reach out to learn more about how Prayas Pal can support your needs, as outlined in our services on https://prayas35.vercel.app/",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20 minutes once you have the numbers"
+        },
+        "impact": 3,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 3,
+      "rank": 9
+    },
+    {
+      "finding": {
+        "id": "hard-to-read",
+        "check": "credibility",
+        "severity": "low",
+        "title": "The writing is harder to read than it needs to be",
+        "whatWeFound": "Only 53 words of body text were found — too little to score, and too little for an AI engine to quote.",
+        "whyItMatters": "Long sentences and long words make a page more work for an engine to summarise accurately, and the research found harder-to-read sources were picked less often. This is the lowest-value item in this report — do it after everything else.",
+        "evidence": [
+          {
+            "kind": "quote",
+            "label": "Hardest paragraph (https://prayas35.vercel.app/)",
+            "value": "A backend-focused full-stack developer with experience in AI integration and Web3 architecture. I build the infrastructure for intelligent, decentralized systems. I'm always open to new opportunities…",
+            "source": "There is not enough written content here to be worth citing."
+          }
+        ],
+        "fix": {
+          "summary": "Split the longest sentences in two and cut the jargon.",
+          "steps": [
+            "Aim for one idea per sentence and under 20 words where you can.",
+            "Replace industry words with the words a customer would use."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "1 hour"
+        },
+        "impact": 2,
+        "effort": 2,
+        "basis": "Aggarwal et al. (KDD 2024) measured Fluency Optimisation at roughly +15-30%. Flesch Reading Ease is used here as a rough proxy for it."
+      },
+      "ratio": 1,
+      "rank": 10
+    }
+  ],
+  "limitations": [
+    "Check 1 was run against Exa answer engine (live neural web search). No engine here is ChatGPT or Claude themselves — neither exposes the sources behind a consumer answer through an API. Those are checked by hand where a spot-check file exists for this business, and every hand-recorded result is labelled as such.",
+    "An engine that answers without searching the web is recorded separately and excluded from the score. We observed no retrieval decision in those cases, so treating them as \"not visible\" would be inventing a result — but the answer still reaches customers, which is why it gets its own finding.",
+    "AI answers are not deterministic. The same question can return different sources an hour later, and answers vary by user, location and engine version. Treat a single run as a sample: absence across several questions is meaningful, absence on one is not.",
+    "Google publishes an AI-features performance report inside Search Console, but it requires the site owner’s own login. This tool cannot read it, and does not guess at it — check it yourself under Performance → Search type, and compare it with Check 1.",
+    "Content quality was judged on 1 page(s) — the homepage plus the most substantial pages linked from it. This is a sample of the site, not a full crawl.",
+    "The live crawler probe changes only the name the request gives for itself. Firewalls that verify crawlers by IP address will refuse our test request even when they would accept the real crawler, so a \"refused\" result is strong evidence rather than proof. Every such finding says how to confirm it in about a minute.",
+    "The content weights in Check 3 come from a controlled study run against GPT-3.5-era generative engines and Perplexity in 2023-24 (Aggarwal et al., KDD 2024). It is the best empirical evidence available on what raises citation rates, but it is a strong prior rather than a guarantee about how every current engine behaves.",
+    "llms.txt is deliberately not scored. Google states plainly that Google Search ignores it, and no major engine has confirmed using it. Its status is reported as a footnote so you can see it was checked, not skipped."
+  ],
+  "runWarnings": [
+    "Gemini with live Google Search grounding could not be used: Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine."
+  ],
+  "providers": [
+    {
+      "name": "Perplexity (Sonar, live web search)",
+      "usedFor": "Check 1 — not used on this run. No API key configured for Perplexity (Sonar, live web search).",
+      "model": "perplexity/sonar",
+      "live": false
+    },
+    {
+      "name": "OpenAI GPT-4o mini with live web search",
+      "usedFor": "Check 1 — not used on this run. No API key configured for OpenAI GPT-4o mini with live web search.",
+      "model": "openai/gpt-4o-mini:online",
+      "live": false
+    },
+    {
+      "name": "Exa answer engine (live neural web search)",
+      "usedFor": "Check 1 — put 6 customer question(s) to this engine and recorded which pages it retrieved. A retrieval-augmented answer engine: it searches the live web, writes an answer, and returns the pages it cited. Evidence of what an AI answer built from current web sources looks like for this question — though Exa is a search API rather than a consumer assistant like ChatGPT or Perplexity.",
+      "model": "exa/answer",
+      "live": true
+    },
+    {
+      "name": "Gemini with live Google Search grounding",
+      "usedFor": "Check 1 — not used on this run. Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+      "model": "gemini-flash-latest",
+      "live": false
+    },
+    {
+      "name": "Groq compound with live web search",
+      "usedFor": "Check 1 — not used on this run. Not needed — Exa answer engine (live neural web search) and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+      "model": "groq/compound",
+      "live": false
+    },
+    {
+      "name": "Groq (text model)",
+      "usedFor": "Business identity, the \"could a competitor say this?\" judgement, and the rewritten paragraphs",
+      "model": "llama-3.3-70b-versatile",
+      "live": true
+    },
+    {
+      "name": "Playwright (headless Chromium)",
+      "usedFor": "Check 2 — comparing what a browser sees against what a plain crawler receives",
+      "model": "chromium",
+      "live": true
+    }
+  ]
+}

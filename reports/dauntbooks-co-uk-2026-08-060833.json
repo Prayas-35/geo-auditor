@@ -1,0 +1,2693 @@
+{
+  "schemaVersion": 2,
+  "slug": "dauntbooks-co-uk-2026-08-060833",
+  "generatedAt": "2026-08-06T08:33:10.258Z",
+  "durationMs": 102693,
+  "input": {
+    "url": "https://www.dauntbooks.co.uk"
+  },
+  "target": {
+    "url": "https://www.dauntbooks.co.uk/",
+    "domain": "dauntbooks.co.uk",
+    "finalUrl": "https://dauntbooks.co.uk/"
+  },
+  "identity": {
+    "name": "Daunt Books",
+    "category": "independent bookshop",
+    "location": "London",
+    "isLocal": true,
+    "summary": "Daunt Books sells curated book selections to individual customers and offers subscription services and events",
+    "namedCompetitors": [],
+    "provenance": {
+      "name": "read off the homepage by the language model",
+      "category": "read off the website copy by the language model",
+      "location": "read off the website copy by the language model",
+      "isLocal": "language model judgement, cross-checked against whether a location was found",
+      "summary": "language model, one sentence from the site copy"
+    }
+  },
+  "score": {
+    "overall": 54,
+    "band": {
+      "label": "Inconsistent",
+      "description": "You appear for some questions and vanish for others — usually the ones that bring new customers."
+    },
+    "components": [
+      {
+        "id": "visibility",
+        "label": "AI Answer Presence",
+        "score": 43,
+        "weight": 0.45,
+        "detail": "Whether live AI engines actually cite you when asked questions your customers ask.",
+        "math": "Discovery questions 34 × 0.5 + Brand questions 68 × 0.3 + Comparison questions 26 × 0.2 ÷ 1 = 43/100. Scored over 12 answer(s) where the engine actually searched the web.",
+        "subComponents": [
+          {
+            "id": "visibility-discovery",
+            "label": "Discovery questions",
+            "score": 34,
+            "weight": 0.5,
+            "detail": "Questions where nobody types your name. This is where new customers come from.",
+            "math": "“I need a independent bookshop in London. Who a…” → absent (0); “I need a independent bookshop in London. Who a…” → cited in the top 3 sources (1); “What should I look for when choosing an indepe…” → absent (0); “What should I look for when choosing an indepe…” → named but not cited (0.35). Total 1.35 of 4 possible = 34/100."
+          },
+          {
+            "id": "visibility-brand",
+            "label": "Brand questions",
+            "score": 68,
+            "weight": 0.3,
+            "detail": "Questions where the customer already knows your name. Failing here is an emergency.",
+            "math": "“What is Daunt Books, based in London? What do …” → cited in the top 3 sources (1); “What is Daunt Books, based in London? What do …” → cited in the top 3 sources (1); “Is Daunt Books in London any good? What do cus…” → named but not cited (0.35); “Is Daunt Books in London any good? What do cus…” → named but not cited (0.35). Total 2.7 of 4 possible = 68/100."
+          },
+          {
+            "id": "visibility-comparison",
+            "label": "Comparison questions",
+            "score": 26,
+            "weight": 0.2,
+            "detail": "Shortlist and pricing questions — the moment a buyer decides between you and someone else.",
+            "math": "“How does Daunt Books compare to other independ…” → cited further down (0.7); “How does Daunt Books compare to other independ…” → named but not cited (0.35); “How much does independent bookshop in London t…” → absent (0); “How much does independent bookshop in London t…” → absent (0). Total 1.05 of 4 possible = 26/100."
+          }
+        ]
+      },
+      {
+        "id": "crawlability",
+        "label": "AI Crawlability",
+        "score": 96,
+        "weight": 0.3,
+        "detail": "Whether AI engines can physically fetch and read your pages at all.",
+        "math": "Retrieval crawlers can fetch you 100 × 0.5 + Eligible for Google AI Overviews 100 × 0.25 + Readable without JavaScript 79 × 0.2 + Training crawlers allowed 100 × 0.05 = 96/100.",
+        "subComponents": [
+          {
+            "id": "crawl-retrieval",
+            "label": "Retrieval crawlers can fetch you",
+            "score": 100,
+            "weight": 0.5,
+            "detail": "These are the crawlers that fetch your page so an engine can quote it in an answer right now. Blocking one makes you uncitable in that product.",
+            "math": "Weighted across 7 retrieval crawlers: 17 of 17 possible = 100/100. All allowed."
+          },
+          {
+            "id": "crawl-google",
+            "label": "Eligible for Google AI Overviews",
+            "score": 100,
+            "weight": 0.25,
+            "detail": "Google’s AI Overviews and AI Mode read the normal Search index, so the requirement is ordinary indexability — not a separate AI file.",
+            "math": "Googlebot allowed in robots.txt: pass (4); Homepage returns a success status: pass (3); Not marked \"noindex\": pass (3); Has a page title: pass (1); Has a meta description: pass (0.5) = 100/100."
+          },
+          {
+            "id": "crawl-render",
+            "label": "Readable without JavaScript",
+            "score": 79,
+            "weight": 0.2,
+            "detail": "Google renders JavaScript. The other AI crawlers are much less reliable at it, so content that only appears after scripts run is content they may never see.",
+            "math": "Plain HTTP fetch saw 245 words; a real browser saw 247. Parity 99%, minus 20 for 2 key fact(s) missing from the raw HTML = 79/100."
+          },
+          {
+            "id": "crawl-training",
+            "label": "Training crawlers allowed",
+            "score": 100,
+            "weight": 0.05,
+            "detail": "Affects whether future models remember your brand at all. Blocking these is a legitimate choice, so it barely moves the score.",
+            "math": "Weighted across 6 training crawlers = 100/100."
+          }
+        ]
+      },
+      {
+        "id": "credibility",
+        "label": "Citation-Worthiness",
+        "score": 23,
+        "weight": 0.25,
+        "detail": "Once an engine has read your page, how likely it is to quote you rather than the next result.",
+        "math": "Quotes from named people 0 × 0.24 + Concrete numbers instead of vague claims 0 × 0.23 + Links to outside sources that back up claims 41 × 0.21 + How easy the writing is to follow 100 × 0.13 + Says something only you could say 60 × 0.19 = 33, minus 10 for repeated-phrase stuffing = 23/100.",
+        "subComponents": [
+          {
+            "id": "content-quotations",
+            "label": "Quotes from named people",
+            "score": 0,
+            "weight": 0.24,
+            "detail": "Quotation Addition, the largest single effect in the paper (+25-40% visibility)",
+            "math": "0 attributed + 0 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0 awarded). Target is 3 attributed → score 0/100."
+          },
+          {
+            "id": "content-statistics",
+            "label": "Concrete numbers instead of vague claims",
+            "score": 0,
+            "weight": 0.23,
+            "detail": "Statistics Addition (+24-37%)",
+            "math": "0 distinct figures inside real sentences across 908 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead."
+          },
+          {
+            "id": "content-citations",
+            "label": "Links to outside sources that back up claims",
+            "score": 41,
+            "weight": 0.21,
+            "detail": "Cite Sources (+22-30%, and largest for lower-ranked sites)",
+            "math": "12 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 10 social (×0) = 1 weighted points. Target is 6 → score 41/100."
+          },
+          {
+            "id": "content-readability",
+            "label": "How easy the writing is to follow",
+            "score": 100,
+            "weight": 0.13,
+            "detail": "Fluency Optimisation (+15-30%); Flesch is an admitted proxy for it",
+            "math": "Flesch Reading Ease 61.6 (reading age ~grade 11.2) across 401 words of body text. Full marks for 55-80, tapering to zero at 15 → score 100/100."
+          },
+          {
+            "id": "content-specificity",
+            "label": "Says something only you could say",
+            "score": 60,
+            "weight": 0.19,
+            "detail": "Google Search Central: non-commodity, unique-point-of-view content",
+            "math": "Language-model judgement over 4 quoted passages from your own copy → 60/100. The website copy includes specific details such as the phone number '020 7224 2295' and email address '[email protected]', which are unique to Daunt Books. Additionally, the mention of 'Daunt Books subscriber' and 'Daunt Books subscription' suggests a tailored service. However, some sections like the 'Books by Country' browse feature and general customer service inquiries could be found on any competitor's site."
+          }
+        ]
+      }
+    ],
+    "caps": [],
+    "formula": "AI Answer Presence 43 × 45%  +  AI Crawlability 96 × 30%  +  Citation-Worthiness 23 × 25%  =  54"
+  },
+  "headline": {
+    "verdict": "Daunt Books appears in some AI answers and is missing from 2 of the 4 questions that bring new customers.",
+    "bullets": [
+      "Across 12 live AI answers where the engine searched the web, your website was used as a source on 4 of them.",
+      "londonist.com was cited on 4 of the questions we asked — including ones where you were absent entirely.",
+      "Start here: Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly. (30 minutes plus waiting for replies, You, today).",
+      "Overall AI visibility score 54/100. Every number in this report shows the arithmetic behind it, and every finding names the page it came from."
+    ]
+  },
+  "visibility": {
+    "available": true,
+    "engine": "Perplexity (Sonar, live web search) (perplexity/sonar) + OpenAI GPT-4o mini with live web search (openai/gpt-4o-mini:online)",
+    "engines": [
+      {
+        "id": "perplexity-sonar",
+        "label": "Perplexity (Sonar, live web search)",
+        "model": "perplexity/sonar",
+        "evidenceMeaning": "Perplexity itself, via OpenRouter — one of the AI search products your customers actually use, answering with live web search and returning the pages it cited.",
+        "used": true,
+        "queriesRun": 6
+      },
+      {
+        "id": "openai-online",
+        "label": "OpenAI GPT-4o mini with live web search",
+        "model": "openai/gpt-4o-mini:online",
+        "evidenceMeaning": "An OpenAI model answering with live web search attached. A close stand-in for \"ChatGPT with search turned on\" — the same retrieve-then-answer behaviour, though not the ChatGPT product itself.",
+        "used": true,
+        "queriesRun": 6
+      },
+      {
+        "id": "gemini-grounded",
+        "label": "Gemini with live Google Search grounding",
+        "model": "gemini-flash-latest",
+        "evidenceMeaning": "The closest available proxy for Google AI Overviews and AI Mode, which are built on the same Google Search index this engine grounds against.",
+        "used": false,
+        "unavailableReason": "Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+        "queriesRun": 0
+      },
+      {
+        "id": "groq-compound",
+        "label": "Groq compound with live web search",
+        "model": "groq/compound",
+        "evidenceMeaning": "Evidence of the general \"assistant searches the web, then writes an answer from what it found\" behaviour that ChatGPT search and Perplexity also use. It is not those products, and it does not use Google's index.",
+        "used": false,
+        "unavailableReason": "Not needed — Perplexity (Sonar, live web search) and OpenAI GPT-4o mini with live web search and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+        "queriesRun": 0
+      }
+    ],
+    "queries": [
+      {
+        "query": "What is Daunt Books, based in London? What do they do?",
+        "tier": "brand",
+        "rationale": "The most basic test there is. If the engine answers this without citing your own website, it is describing your business using someone else’s words.",
+        "engine": "Perplexity (Sonar, live web search)",
+        "engineId": "perplexity-sonar",
+        "model": "perplexity/sonar",
+        "status": "ok",
+        "answer": "**Daunt Books** is an **independent London bookshop chain** founded in 1990 by James Daunt.[3][4] It is best known for its **travel-focused selection** and for arranging books **by country**, which makes browsing feel like planning a journey.[3][5]\n\nWhat they do:\n- **Sell books** through their London shops and online curated selection.[1][4]\n- Specialize in **travel books**, while also carrying **fiction, non-fiction, stationery, gifts, and bags**.[3][6]\n- **Publish books** as well, a venture they began in 2010.[3]\n- Offer **subscriptions** where customers receive a chosen book each month tailored to their tastes.[1]\n\nTheir flagship shop is in **Marylebone, London**, at 83–84 Marylebone High Street.[4][8]",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://dauntbooks.co.uk/",
+            "domain": "dauntbooks.co.uk",
+            "title": "Daunt Books for Travellers | Independent Booksellers London",
+            "position": 1,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.tripadvisor.com/Attraction_Review-g186338-d657813-Reviews-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.com",
+            "title": "Daunt Books - All You SHOULD Know Before Going (2026 ...",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Daunt_Books",
+            "domain": "en.wikipedia.org",
+            "title": "Daunt Books - Wikipedia",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://dauntbooks.co.uk/our-shops/",
+            "domain": "dauntbooks.co.uk",
+            "title": "Our Shops",
+            "position": 4,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.marylebonevillage.com/shopping/item/375-daunt-books",
+            "domain": "marylebonevillage.com",
+            "title": "Shop - Daunt Books",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://theredphoneboxtravels.com/2024/03/21/a-bookworms-paradise-daunt-books-marylebone-london/",
+            "domain": "theredphoneboxtravels.com",
+            "title": "A bookworm's paradise: Daunt Books, Marylebone, London",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.instagram.com/dauntbooks/",
+            "domain": "instagram.com",
+            "title": "Daunt Books (@dauntbooks) • Instagram photos and videos",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://dauntbooks.co.uk/shops/marylebone/",
+            "domain": "dauntbooks.co.uk",
+            "title": "Daunt Books Marylebone",
+            "position": 8,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.facebook.com/pages/Daunt-Books/143721168978108",
+            "domain": "facebook.com",
+            "title": "Daunt Books - Home",
+            "position": 9,
+            "isTarget": false
+          },
+          {
+            "url": "https://dauntbooks.co.uk/contact/",
+            "domain": "dauntbooks.co.uk",
+            "title": "Contact",
+            "position": 10,
+            "isTarget": true
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "tripadvisor.com",
+          "en.wikipedia.org",
+          "marylebonevillage.com",
+          "theredphoneboxtravels.com",
+          "instagram.com",
+          "facebook.com"
+        ]
+      },
+      {
+        "query": "What is Daunt Books, based in London? What do they do?",
+        "tier": "brand",
+        "rationale": "The most basic test there is. If the engine answers this without citing your own website, it is describing your business using someone else’s words.",
+        "engine": "OpenAI GPT-4o mini with live web search",
+        "engineId": "openai-online",
+        "model": "openai/gpt-4o-mini:online",
+        "status": "ok",
+        "answer": "Daunt Books is an independent chain of bookshops based in London, England, founded in 1990 by James Daunt. Initially specializing in travel literature, Daunt Books has expanded its offerings to include a wide range of fiction and non-fiction titles. The stores are known for their unique organization system, where books are arranged geographically by country rather than alphabetically, allowing customers to discover related titles that enhance their travel experiences. This approach aims to inspire travelers by providing not just guidebooks, but also novels, travel writing, and historical texts relevant to their destinations.\n\nIn addition to retailing books, Daunt Books has ventured into publishing since 2010, republishing out-of-print titles and new works, particularly in literary fiction and non-fiction. The company operates multiple branches across London and the South East, including notable locations like Marylebone, Holland Park, and Hampstead, as well as a few branches outside London under different names, such as Hart's Books and The Marlow Bookshop.\n\nDaunt Books also hosts author talks and an annual festival, further engaging with the literary community. Their commitment to customer service and knowledgeable staff has garnered a loyal following among book lovers. For more information, you can visit their official website at [dauntbooks.co.uk](https://dauntbooks.co.uk/) or read more about them on [Wikipedia](https://en.wikipedia.org/wiki/Daunt_Books).",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://dauntbooks.co.uk/",
+            "domain": "dauntbooks.co.uk",
+            "title": "Daunt Books for Travellers | Independent Booksellers London",
+            "position": 1,
+            "isTarget": true
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Daunt_Books",
+            "domain": "en.wikipedia.org",
+            "title": "Daunt Books",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://find-and-update.company-information.service.gov.uk/company/03068928",
+            "domain": "find-and-update.company-information.service.gov.uk",
+            "title": "DAUNT BOOKS LIMITED overview - Find and update company information - GOV.UK",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://uk.linkedin.com/company/daunt-books",
+            "domain": "uk.linkedin.com",
+            "title": "Daunt Books",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.countryandtownhouse.com/culture/daunt-books/",
+            "domain": "countryandtownhouse.com",
+            "title": "Here's Why Marylebone's Daunt Books Is So Beloved",
+            "position": 5,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "en.wikipedia.org",
+          "find-and-update.company-information.service.gov.uk",
+          "uk.linkedin.com",
+          "countryandtownhouse.com"
+        ]
+      },
+      {
+        "query": "Is Daunt Books in London any good? What do customers say about them?",
+        "tier": "brand",
+        "rationale": "Reputation questions are extremely common in AI chat. Whoever gets cited here controls how your business is described to a buyer.",
+        "engine": "Perplexity (Sonar, live web search)",
+        "engineId": "perplexity-sonar",
+        "model": "perplexity/sonar",
+        "status": "ok",
+        "answer": "Yes — **Daunt Books in London is generally very well liked** by customers, with review averages around **4.8/5** on Tripadvisor and broadly positive feedback on Yelp. People most often praise its **beautiful Edwardian interior**, **unique country-based organization of books**, and **strong travel/non-fiction selection**.[1][4][7]\n\nWhat customers say most often:\n\n- **Atmosphere:** Many describe it as charming, beautiful, and one of London’s best or most memorable bookshops.[4][5][7]\n- **Selection:** Reviewers frequently highlight the **travel section** and the way books are arranged by **country/place**, which they find distinctive and fun to browse.[4][5][8]\n- **Staff/service:** A lot of customers say the staff are **helpful, friendly, and knowledgeable**.[5][6][7]\n- **Browsing experience:** Several reviews say it is a place where you can easily spend a long time browsing and leave with more books than planned.[4][7][8]\n\nThere are some criticisms too:\n\n- A minority of reviewers mention **unfriendly or abrupt service**.[1][8]\n- Some say it can feel **busy/crowded**, especially with tourists.[7]\n- A few note it is **not cheap**.[4][6][7]\n\nSo, the overall picture is that Daunt Books is considered **excellent for browsing, atmosphere, and curation**, with **mostly positive customer sentiment** and a few isolated complaints about service.[1][4][7]",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.tripadvisor.com/Attraction_Review-g186338-d657813-Reviews-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.com",
+            "title": "Daunt Books - All You SHOULD Know Before Going 2026 ...",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.reddit.com/r/london/comments/1iy43xa/never_get_tired_of_going_to_daunt_books/",
+            "domain": "reddit.com",
+            "title": "Never get tired of going to Daunt Books",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.reddit.com/r/london/comments/xazkp5/had_anyone_ever_actually_been_to_daunt_books/",
+            "domain": "reddit.com",
+            "title": "Had anyone ever actually been to Daunt Books? : r/london",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g186338-d657813-r998870106-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.com",
+            "title": "Long Live Book Shops!! - Review of Daunt Books, London, England",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tripadvisor.co.uk/ShowUserReviews-g186338-d657813-r152585528-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.co.uk",
+            "title": "Lovely Local Bookstore in Hampstead - Daunt Books, London Traveller Reviews - Tripadvisor",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tripadvisor.co.uk/ShowUserReviews-g186338-d657813-r357154334-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.co.uk",
+            "title": "Buy, don't just browse. - Daunt Books, London Traveller Reviews - Tripadvisor",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.yelp.co.uk/biz/daunt-books-london-3",
+            "domain": "yelp.co.uk",
+            "title": "Daunt Books - London, XGL",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tripadvisor.ca/Attraction_Review-g186338-d657813-Reviews-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.ca",
+            "title": "Daunt Books - All You SHOULD Know Before Going 2026 (w",
+            "position": 8,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "tripadvisor.com",
+          "reddit.com",
+          "tripadvisor.co.uk",
+          "yelp.co.uk",
+          "tripadvisor.ca"
+        ]
+      },
+      {
+        "query": "Is Daunt Books in London any good? What do customers say about them?",
+        "tier": "brand",
+        "rationale": "Reputation questions are extremely common in AI chat. Whoever gets cited here controls how your business is described to a buyer.",
+        "engine": "OpenAI GPT-4o mini with live web search",
+        "engineId": "openai-online",
+        "model": "openai/gpt-4o-mini:online",
+        "status": "ok",
+        "answer": "Daunt Books in London is highly regarded by customers, often described as one of the best bookstores in the world. It has an impressive rating of 4.8 out of 5 based on numerous reviews, highlighting its excellent customer service and inviting atmosphere. Many visitors appreciate the store's unique organization by location, which makes browsing a delightful experience. \n\nCustomers have praised the store for its beautiful interiors and the quality of its book selection, particularly noting the well-curated travel section. Reviews mention that it attracts top authors and offers many signed copies, making it a must-visit for book lovers. One reviewer expressed gratitude for the staff's willingness to resolve issues, emphasizing their understanding and kindness.\n\nOverall, Daunt Books is celebrated not just for its extensive collection but also for the warm and helpful staff, making it a favorite spot for both locals and tourists alike. For more insights, you can check out reviews on [Tripadvisor](https://www.tripadvisor.com/Attraction_Review-g186338-d657813-Reviews-Daunt_Books-London_England.html) and [My London](https://www.mylondon.news/whats-on/reviews/londons-best-bookshop-marylebone-daunts-26034363).",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.tripadvisor.com/Attraction_Review-g186338-d657813-Reviews-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.com",
+            "title": "Daunt Books - All You SHOULD Know Before Going 2026 ...",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.mylondon.news/whats-on/reviews/londons-best-bookshop-marylebone-daunts-26034363",
+            "domain": "mylondon.news",
+            "title": "‘I visited London's most beautiful book shop and it doesn't get much more different to WHSmith’ - My London",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.countryandtownhouse.com/culture/daunt-books/",
+            "domain": "countryandtownhouse.com",
+            "title": "Here's Why Marylebone's Daunt Books Is So Beloved",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.philipbryer.com/post/daunt-the-best-bookshop-in-london",
+            "domain": "philipbryer.com",
+            "title": "Daunt: the Best Bookshop in London",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bbc.co.uk/sounds/play/p0kz3s1c",
+            "domain": "bbc.co.uk",
+            "title": "'Best in the world': What makes Daunt Books so special? - BBC Sounds",
+            "position": 5,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "tripadvisor.com",
+          "mylondon.news",
+          "countryandtownhouse.com",
+          "philipbryer.com",
+          "bbc.co.uk"
+        ]
+      },
+      {
+        "query": "I need a independent bookshop in London. Who are the best ones and why?",
+        "tier": "discovery",
+        "rationale": "The single most valuable question for a local business, and the one where being absent costs real money. Your name is not in the question — you have to be found, not looked up. Phrased the way a person actually talks to a chatbot rather than as keywords.",
+        "engine": "Perplexity (Sonar, live web search)",
+        "engineId": "perplexity-sonar",
+        "model": "perplexity/sonar",
+        "status": "ok",
+        "answer": "If you want the **best independent bookshops in London**, the strongest names are **London Review Bookshop**, **John Sandoe Books**, **Word on the Water**, **BookBar**, and **West End Lane Books**. They stand out for a mix of *curated selection, atmosphere, events, specialist stock, and genuine neighborhood character*[2][5][6][8].\n\nHere’s a practical shortlist of the most recommended independents and *why* they’re often considered the best:\n\n| Bookshop | Area | Why it stands out |\n|---|---|---|\n| **London Review Bookshop** | Bloomsbury | Strong literary curation, a café, and a reputation for thoughtful browsing and events[5][8] |\n| **John Sandoe Books** | Chelsea | Longstanding hand-selling reputation and a deeply curated, classic independent feel[8] |\n| **Word on the Water** | King’s Cross | A highly distinctive floating bookbarge with new and secondhand stock[8] |\n| **BookBar** | Islington / Chelsea | Bookshop-bar hybrid with a social, contemporary feel and event programming[6][7] |\n| **West End Lane Books** | West Hampstead | Local favorite with a warm neighborhood atmosphere and broad, readable stock[2] |\n| **Goldsboro Books** | Cecil Court | Best known for signed first editions and serious collectors’ appeal[6][8] |\n| **Libreria** | Spitalfields | Noted for thematic shelving and a browsing experience that feels different from a standard bookstore[8] |\n| **Skoob Books** | Bloomsbury | Excellent for secondhand and academic books, especially if you want depth rather than display[8] |\n| **Burley Fisher Books** | Dalston | Frequently highlighted among London’s best independents and recognized in recent award shortlists[6][7] |\n| **Backstory** | Balham | Recently shortlisted for Independent Bookshop of the Year, suggesting strong current reputation[7] |\n\nA few ways to choose the “best” for your needs:\n\n- For **literary prestige and a café**: **London Review Bookshop**[5][8]\n- For **beautiful curation and traditional bookselling**: **John Sandoe Books**[8]\n- For **something memorable and photogenic**: **Word on the Water**[8]\n- For **events and a more social vibe**: **BookBar**[6][7]\n- For **local neighborhood charm**: **West End Lane Books**[2]\n- For **signed first editions**: **Goldsboro Books**[6][8]\n- For **secondhand depth**: **Skoob Books**[8]\n\nIf you want, I can also give you:\n- the **best independent bookshops by area** in London,\n- the **best secondhand bookshops**, or\n- a **top 5 depending on your taste** (literary, cozy, rare books, children’s books, or cafés).",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://londonist.com/london/books-and-poetry/mapped-london-s-independent-bookshops",
+            "domain": "londonist.com",
+            "title": "Mapped: London's Best Independent Bookshops",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.cntraveller.com/gallery/best-london-bookshops",
+            "domain": "cntraveller.com",
+            "title": "15 best independent bookshops in London to get lost in, ...",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.reddit.com/r/RSbookclub/comments/1rrpftl/what_are_your_favourite_bookshops_in_london/",
+            "domain": "reddit.com",
+            "title": "What are your favourite bookshops in London?",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.houseandgarden.co.uk/gallery/most-charming-independent-bookshops-in-london",
+            "domain": "houseandgarden.co.uk",
+            "title": "The most charming independent bookshops in London",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://laurathayer.substack.com/p/my-trip-to-england-in-seven-bookshops",
+            "domain": "laurathayer.substack.com",
+            "title": "My Trip to England in Seven Bookshops - Ciao Amalfi",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://luxurylondon.co.uk/culture/entertainment/best-independent-bookshops-london-hackney-covent-garden/",
+            "domain": "luxurylondon.co.uk",
+            "title": "The best independent bookshops in London",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.timeout.com/london/news/9-london-bookshops-are-in-the-final-of-independent-bookshop-of-the-year-2026-022426",
+            "domain": "timeout.com",
+            "title": "9 London Bookshops Are in the Final of Independent ... - Time Out",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bouquiner.guide/london/best-independent-bookshops",
+            "domain": "bouquiner.guide",
+            "title": "The Best Independent Bookshops in London (2026 Guide) - bouquiner",
+            "position": 8,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=J_k0ujzFAaU",
+            "domain": "youtube.com",
+            "title": "finding london's best independent bookshops 🍂📔☕️ autumn edition",
+            "position": 9,
+            "isTarget": false
+          },
+          {
+            "url": "https://monocle.com/culture/10-london-bookshops-that-are-bound-to-please/",
+            "domain": "monocle.com",
+            "title": "Leaf through London with 10 bookshops that are bound to ...",
+            "position": 10,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "londonist.com",
+          "cntraveller.com",
+          "reddit.com",
+          "houseandgarden.co.uk",
+          "laurathayer.substack.com",
+          "luxurylondon.co.uk",
+          "timeout.com",
+          "bouquiner.guide",
+          "youtube.com",
+          "monocle.com"
+        ]
+      },
+      {
+        "query": "I need a independent bookshop in London. Who are the best ones and why?",
+        "tier": "discovery",
+        "rationale": "The single most valuable question for a local business, and the one where being absent costs real money. Your name is not in the question — you have to be found, not looked up. Phrased the way a person actually talks to a chatbot rather than as keywords.",
+        "engine": "OpenAI GPT-4o mini with live web search",
+        "engineId": "openai-online",
+        "model": "openai/gpt-4o-mini:online",
+        "status": "ok",
+        "answer": "London is home to a vibrant array of independent bookshops, each offering unique experiences and selections. Here are some of the best independent bookshops in the city:\n\n1. **Heywood Hill**  \n   Located in Mayfair, Heywood Hill has been a staple since 1936, known for its tailored book subscriptions and personalized reading consultations. They pride themselves on their knowledgeable staff and a carefully curated selection of both new and old books. In 2026, they celebrate their 90th anniversary with special events and subscriptions, making it a great time to visit. Their commitment to customer service and literary adventures makes them a standout choice. [heywoodhill.com](https://www.heywoodhill.com/)\n\n2. **Brick Lane Bookshop**  \n   Situated in Tower Hamlets, this bookshop has been championing bold voices and innovative storytelling since 1978. They focus on independent and small press publishing, offering a monthly subscription service that features unique titles. The shop is deeply connected to the local community and promotes underrepresented voices, making it a vibrant hub for literature lovers. [bricklanebookshop.org](https://bricklanebookshop.org/)\n\n3. **Daunt Books**  \n   Known for its beautiful Edwardian architecture, Daunt Books specializes in travel literature but offers a wide range of genres. Their subscription service allows customers to receive tailored book selections monthly, making it a perfect gift for book lovers. The shop's ambiance and knowledgeable staff enhance the overall experience. [dauntbooks.co.uk](https://dauntbooks.co.uk/)\n\n4. **Goldsboro Books**  \n   This shop is renowned for its collection of signed first editions and hardback books. Goldsboro Books is a favorite among collectors and authors alike, providing a unique selection that appeals to serious bibliophiles. Their focus on rare and collectible books sets them apart in the London bookshop scene. [goldsborobooks.com](https://goldsborobooks.com/)\n\n5. **Gay's The Word**  \n   As the UK's oldest LGBT+ bookshop, Gay's The Word has been a vital part of the community since 1979. They offer a diverse range of literature, including fiction, nonfiction, and rare books, while also hosting events and discussions that foster community engagement. Their commitment to inclusivity and representation makes them a crucial part of London's literary landscape. [gaystheword.co.uk](https://www.gaystheword.co.uk/)\n\nEach of these bookshops offers a unique atmosphere and selection, making them excellent choices for anyone looking to explore independent literature in London.",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.heywoodhill.com/",
+            "domain": "heywoodhill.com",
+            "title": "Heywood Hill - The Bookshop at 10 Curzon Street, Mayfair",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://bricklanebookshop.org/",
+            "domain": "bricklanebookshop.org",
+            "title": "Brick Lane Bookshop: Homepage",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://dauntbooks.co.uk/",
+            "domain": "dauntbooks.co.uk",
+            "title": "Daunt Books for Travellers | Independent Booksellers London",
+            "position": 3,
+            "isTarget": true
+          },
+          {
+            "url": "https://goldsborobooks.com/",
+            "domain": "goldsborobooks.com",
+            "title": "The Home Of Signed First Edition Books\n – Goldsboro Books",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.gaystheword.co.uk/",
+            "domain": "gaystheword.co.uk",
+            "title": "Gay's The Word | The UK's Oldest LGBT+ Bookshop | London, England",
+            "position": 5,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited_top3",
+        "points": 1,
+        "competitorDomains": [
+          "heywoodhill.com",
+          "bricklanebookshop.org",
+          "goldsborobooks.com",
+          "gaystheword.co.uk"
+        ]
+      },
+      {
+        "query": "What should I look for when choosing an independent bookshop in London?",
+        "tier": "discovery",
+        "rationale": "An advice question, not a shopping question. Engines answering these lean heavily on whoever has written genuinely useful guidance — it is the cheapest kind of visibility to earn.",
+        "engine": "Perplexity (Sonar, live web search)",
+        "engineId": "perplexity-sonar",
+        "model": "perplexity/sonar",
+        "status": "ok",
+        "answer": "When choosing an **independent bookshop in London**, look for three things first: a **genuinely independent owner-run shop**, a **clear character or specialty**, and a shop that is **still actively trading with an up-to-date selection and events**.[8]\n\nMore specifically, good signs include:\n\n- **Curated stock** rather than a generic chain-like range; many notable London independents are known for a distinct focus such as travel, academic titles, first editions, art books, children’s books, or themed shelving.[2][6][8]\n- **Helpful booksellers** who know their stock and can recommend titles; several guides emphasize the value of shops where staff actively guide browsing rather than just selling.[7][8]\n- **A strong browsing atmosphere**: comfortable layout, characterful space, and room to linger. London’s best-loved independents are often praised for being places where people spend time leafing through books, not just buying quickly.[1][3][7]\n- **Events or community activity** such as launches, readings, exhibitions, or author talks, which often signal that the shop is an active cultural space rather than only a retail outlet.[6][7]\n- **Useful extras** like a café, bar, or reading space if you want to spend longer there; some well-known London independents are especially valued for this.[4][7][10]\n- **Specialist strengths** if you have a specific need: second-hand academic books, signed first editions, rare books, foreign-language titles, or children’s books are all areas where London independents often excel.[2][6][8]\n\nIf you want a quick practical rule: choose the shop that has the **best fit for your reading interests**, **knowledgeable staff**, and a **distinct identity**—that is usually what separates a memorable independent bookshop from an ordinary one.[6][8]",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.reddit.com/r/books/comments/124nnqh/london_book_shop_recommendations/",
+            "domain": "reddit.com",
+            "title": "London book shop recommendations?",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://londonist.com/london/books-and-poetry/mapped-london-s-independent-bookshops",
+            "domain": "londonist.com",
+            "title": "Mapped: London's Best Independent Bookshops",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.houseandgarden.co.uk/gallery/most-charming-independent-bookshops-in-london",
+            "domain": "houseandgarden.co.uk",
+            "title": "The most charming independent bookshops in London",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://laurathayer.substack.com/p/my-trip-to-england-in-seven-bookshops",
+            "domain": "laurathayer.substack.com",
+            "title": "My Trip to England in Seven Bookshops - Ciao Amalfi",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://thereshegoesagain.org/bookstores-in-london/",
+            "domain": "thereshegoesagain.org",
+            "title": "27 Positively Lovely Bookstores in London You MUST Visit (and 7 ...",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://luxurylondon.co.uk/culture/entertainment/best-independent-bookshops-london-hackney-covent-garden/",
+            "domain": "luxurylondon.co.uk",
+            "title": "The best independent bookshops in London",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://monocle.com/culture/10-london-bookshops-that-are-bound-to-please/",
+            "domain": "monocle.com",
+            "title": "Leaf through London with 10 bookshops that are bound to ...",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bouquiner.guide/london/best-independent-bookshops",
+            "domain": "bouquiner.guide",
+            "title": "The Best Independent Bookshops in London (2026 Guide) - bouquiner",
+            "position": 8,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=J_k0ujzFAaU",
+            "domain": "youtube.com",
+            "title": "finding london's best independent bookshops 🍂📔☕️ autumn edition",
+            "position": 9,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.cntraveller.com/gallery/best-london-bookshops",
+            "domain": "cntraveller.com",
+            "title": "10 lovely independent bookshops in London – that deliver",
+            "position": 10,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "reddit.com",
+          "londonist.com",
+          "houseandgarden.co.uk",
+          "laurathayer.substack.com",
+          "thereshegoesagain.org",
+          "luxurylondon.co.uk",
+          "monocle.com",
+          "bouquiner.guide",
+          "youtube.com",
+          "cntraveller.com"
+        ]
+      },
+      {
+        "query": "What should I look for when choosing an independent bookshop in London?",
+        "tier": "discovery",
+        "rationale": "An advice question, not a shopping question. Engines answering these lean heavily on whoever has written genuinely useful guidance — it is the cheapest kind of visibility to earn.",
+        "engine": "OpenAI GPT-4o mini with live web search",
+        "engineId": "openai-online",
+        "model": "openai/gpt-4o-mini:online",
+        "status": "ok",
+        "answer": "When choosing an independent bookshop in London, consider the following factors to ensure you find a shop that suits your preferences and needs:\n\n1. **Specialization and Selection**: Look for bookshops that specialize in genres or themes you enjoy. Some shops focus on niche topics, while others offer a broad selection. For example, Daunt Books is renowned for its travel literature, while Foyles is known for its extensive collection across various genres ([timeout.com](https://www.timeout.com/london/books/londons-best-bookshops)).\n\n2. **Atmosphere and Ambiance**: The vibe of a bookshop can greatly enhance your experience. Some shops, like Libreria in Shoreditch, are noted for their stylish design, while others, like Word on the Water, offer a unique setting for a literary date night ([timeout.com](https://www.timeout.com/london/books/londons-best-bookshops)).\n\n3. **Community Engagement**: Many independent bookshops host events such as readings, book clubs, and workshops, fostering a sense of community. For instance, Brick Lane Books has been a community hub since its establishment, hosting various local events ([timeout.com](https://www.timeout.com/london/books/londons-best-bookshops)).\n\n4. **Personalized Service**: Independent bookshops often provide personalized recommendations and a more intimate shopping experience compared to larger retailers. This can be particularly valuable if you're looking for something specific or want to discover new authors ([telegraph.co.uk](https://www.telegraph.co.uk/books/authors/john-sandoe-feature-interview-world-bookshop-day/)).\n\n5. **Café and Reading Spaces**: Some bookshops, like Foyles, feature cafés where you can enjoy a drink while browsing or reading. This can make your visit more enjoyable and relaxing ([timeout.com](https://www.timeout.com/london/books/londons-best-bookshops)).\n\n6. **Events and Activities**: Check if the bookshop hosts author signings, readings, or other literary events. This can enhance your experience and provide opportunities to engage with the literary community.\n\n7. **Location and Accessibility**: Consider the shop's location and how easy it is to get there. Some shops, like Queen’s Park Books, are located in charming neighborhoods that may be worth exploring ([timeout.com](https://www.timeout.com/london/news/londons-best-independent-bookshop-has-been-crowned-for-2025-by-the-british-book-awards-031125)).\n\n8. **Online Presence**: Many independent bookshops have an online presence where you can browse their inventory or order books. This can be helpful if you want to check their selection before visiting.\n\nBy considering these factors, you can find an independent bookshop in London that aligns with your interests and enhances your reading experience.",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.timeout.com/london/news/londons-best-independent-bookshop-has-been-crowned-for-2025-by-the-british-book-awards-031125",
+            "domain": "timeout.com",
+            "title": "London’s Best Independent Bookshop Has Been Crowned for 2025 By the British Book Awards",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.timeout.com/london/books/londons-best-bookshops",
+            "domain": "timeout.com",
+            "title": "45 brilliant bookshops in London to visit in 2026",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://londonist.com/london/books-and-poetry/mapped-london-s-independent-bookshops",
+            "domain": "londonist.com",
+            "title": "Mapped: London's Best Independent Bookshops",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.artefactmagazine.com/2024/01/24/what-makes-a-great-independent-bookshop/",
+            "domain": "artefactmagazine.com",
+            "title": "What makes a great independent bookshop? — Artefact",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.telegraph.co.uk/books/authors/john-sandoe-feature-interview-world-bookshop-day/",
+            "domain": "telegraph.co.uk",
+            "title": "The secrets of John Sandoe Books, Britain’s best bookshop",
+            "position": 5,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "timeout.com",
+          "londonist.com",
+          "artefactmagazine.com",
+          "telegraph.co.uk"
+        ]
+      },
+      {
+        "query": "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?",
+        "tier": "comparison",
+        "rationale": "The shortlist question. If the engine can name alternatives to you but cannot cite you, you are the one being compared against, unfavourably.",
+        "engine": "Perplexity (Sonar, live web search)",
+        "engineId": "perplexity-sonar",
+        "model": "perplexity/sonar",
+        "status": "ok",
+        "answer": "Daunt Books is one of London’s best-known **independent bookshop chains**, and it stands out less for being a single “local” shop than for its **specialist travel-book focus**, elegant Edwardian flagship in Marylebone, and several London branches.[4][6][8] Compared with many other independent bookshops in London, Daunt is usually described as more of a *destination bookstore* than a neighbourhood generalist, with strong appeal for browsing and travel titles.[5][6]\n\nWhat makes Daunt distinctive:\n- **Travel specialization** is its signature, especially at the Marylebone branch.[5][6]\n- It has **multiple London branches**, not just one store.[3][6][8]\n- It is widely seen as a place to **browse slowly** in a distinctive setting rather than as a quick convenience bookshop.[5][6]\n- Customer reviews are generally very positive, though some mention inconsistent service.[1][8][9]\n\nIf you want alternatives to Daunt Books, the closest London options depend on what you value most:\n\n| Bookshop | Why it’s a good alternative | Best for |\n|---|---|---|\n| **Waterstones Piccadilly** | Much larger selection than a typical indie shop, and a major London book destination | General browsing, events, big stock |\n| **Foyles, Charing Cross Road** | Large, well-known independent-style bookshop with broad range | General interest, gifts, academic and fiction |\n| **Hatchards, Piccadilly** | Historic London bookshop with a more traditional feel | Classics, literary browsing, heritage atmosphere |\n| **Libreria, Shoreditch** | Independent bookshop known for thoughtful curation and design | Contemporary fiction, design, curated picks |\n| **Books for Cooks, Notting Hill** | Very niche and specialist | Food writing and cookbooks |\n| **Gay’s the Word, Bloomsbury** | Iconic independent specialist shop | LGBTQ+ books and community-focused browsing |\n| **Stanfords, Covent Garden** | Strong specialist travel bookstore | Maps, travel guides, travel literature |\n\nIf your main reason for visiting Daunt is the **travel section**, **Stanfords** is the most direct alternative. If you want the same “beautiful bookshop to wander in” experience, **Hatchards**, **Foyles**, and **Libreria** are the strongest comparisons. If you want a more local independent feel, smaller neighbourhood indies in areas like Hampstead or East London are often better than Daunt’s flagship-style experience.[3][4][6][8]\n\nIf you want, I can also give you:\n- a **best independent bookshops in London by area** list, or\n- a **Daunt Books vs Foyles vs Hatchards vs Stanfords** comparison.",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.tripadvisor.com/Attraction_Review-g186338-d657813-Reviews-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.com",
+            "title": "Daunt Books - All You SHOULD Know Before Going 2026 (with Reviews)",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.reddit.com/r/london/comments/1iy43xa/never_get_tired_of_going_to_daunt_books/",
+            "domain": "reddit.com",
+            "title": "Never get tired of going to Daunt Books",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.reddit.com/r/london/comments/xazkp5/had_anyone_ever_actually_been_to_daunt_books/",
+            "domain": "reddit.com",
+            "title": "Had anyone ever actually been to Daunt Books? : r/london",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://dauntbooks.co.uk/",
+            "domain": "dauntbooks.co.uk",
+            "title": "Daunt Books for Travellers | Independent Booksellers London",
+            "position": 4,
+            "isTarget": true
+          },
+          {
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g186338-d657813-r508887093-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.com",
+            "title": "Fantastic independent book store with a brilliant travel section",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://theredphoneboxtravels.com/2024/03/21/a-bookworms-paradise-daunt-books-marylebone-london/",
+            "domain": "theredphoneboxtravels.com",
+            "title": "A bookworm's paradise: Daunt Books, Marylebone, London",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tripadvisor.co.uk/ShowUserReviews-g186338-d657813-r152585528-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.co.uk",
+            "title": "Lovely Local Bookstore in Hampstead - Daunt Books, London Traveller Reviews - Tripadvisor",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Daunt_Books",
+            "domain": "en.wikipedia.org",
+            "title": "Daunt Books - Wikipedia",
+            "position": 8,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.tripadvisor.co.uk/ShowUserReviews-g186338-d657813-r357154334-Daunt_Books-London_England.html",
+            "domain": "tripadvisor.co.uk",
+            "title": "Buy, don't just browse. - Daunt Books, London Traveller Reviews - Tripadvisor",
+            "position": 9,
+            "isTarget": false
+          }
+        ],
+        "outcome": "cited",
+        "points": 0.7,
+        "competitorDomains": [
+          "tripadvisor.com",
+          "reddit.com",
+          "theredphoneboxtravels.com",
+          "tripadvisor.co.uk",
+          "en.wikipedia.org"
+        ]
+      },
+      {
+        "query": "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?",
+        "tier": "comparison",
+        "rationale": "The shortlist question. If the engine can name alternatives to you but cannot cite you, you are the one being compared against, unfavourably.",
+        "engine": "OpenAI GPT-4o mini with live web search",
+        "engineId": "openai-online",
+        "model": "openai/gpt-4o-mini:online",
+        "status": "ok",
+        "answer": "Daunt Books is often celebrated as one of London's most beloved independent bookshops, renowned for its unique approach to organizing books by country rather than alphabetically. This method encourages serendipitous discoveries, allowing customers to stumble upon titles they might not have initially sought. The shop's beautiful Edwardian architecture, complete with oak balconies and stained glass windows, adds to its charm, making it a favorite among bibliophiles and travelers alike. In fact, it was recently named the world's most popular bookshop, surpassing notable competitors from cities like Prague and Paris [bbc.co.uk](https://www.bbc.co.uk/programmes/p0kz3s1c).\n\nIn comparison to other independent bookshops in London, Daunt Books stands out for its focus on travel literature and its inviting atmosphere. However, there are several other noteworthy alternatives that cater to different tastes and communities:\n\n1. **Backstory (Balham)**: Recently crowned London's best independent bookshop for 2026, Backstory combines a bookshop with a wine bar, creating a community hub that offers a unique social experience alongside its literary offerings [timeout.com](https://www.timeout.com/london/news/the-best-independent-bookshop-in-london-has-been-crowned-for-2026-032526).\n\n2. **Burley Fisher Books (Dalston)**: This shop offers a mix of new and secondhand titles and is known for its community engagement, hosting events and supporting local initiatives [timeout.com](https://www.timeout.com/london/news/9-london-bookshops-are-in-the-final-of-independent-bookshop-of-the-year-2026-022426).\n\n3. **John Sandoe Books (Chelsea)**: Known for its curated selection and personal service, this shop has a loyal customer base and is recognized for its expertise in recommending lesser-known titles [countryandtownhouse.com](https://www.countryandtownhouse.com/culture/johnny-de-falbe-john-sandoe-books/).\n\n4. **The Common Press (Shoreditch)**: A queer intersectional bookshop that focuses on diverse voices and community engagement, making it a vital part of the local literary scene [timeout.com](https://www.timeout.com/london/news/9-london-bookshops-are-in-the-final-of-independent-bookshop-of-the-year-2026-022426).\n\n5. **The Paper Cat (Herne Hill)**: A children's bookshop that has quickly gained popularity since its opening in 2024, focusing on fostering a love of reading among younger audiences [timeout.com](https://www.timeout.com/london/news/9-london-bookshops-are-in-the-final-of-independent-bookshop-of-the-year-2026-022426).\n\nEach of these bookshops offers a distinct experience, catering to various interests and communities, while Daunt Books remains a standout for its unique organization and ambiance.",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://www.timeout.com/london/news/9-london-bookshops-are-in-the-final-of-independent-bookshop-of-the-year-2026-022426",
+            "domain": "timeout.com",
+            "title": "9 London Bookshops Are in the Final of Independent Bookshop of the Year 2026",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.timeout.com/london/news/the-best-independent-bookshop-in-london-has-been-crowned-for-2026-032526",
+            "domain": "timeout.com",
+            "title": "The Best Independent Bookshop in London has been Crowned for 2026",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.countryandtownhouse.com/culture/johnny-de-falbe-john-sandoe-books/",
+            "domain": "countryandtownhouse.com",
+            "title": "What Does It Mean To Be An Independent Bookseller In 2025?",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.countryandtownhouse.com/culture/daunt-books/",
+            "domain": "countryandtownhouse.com",
+            "title": "Here's Why Marylebone's Daunt Books Is So Beloved",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bbc.co.uk/programmes/p0kz3s1c",
+            "domain": "bbc.co.uk",
+            "title": "BBC Radio London - BBC Radio London, 'Best in the world': What makes Daunt Books so special?",
+            "position": 5,
+            "isTarget": false
+          }
+        ],
+        "outcome": "mentioned_not_cited",
+        "points": 0.35,
+        "competitorDomains": [
+          "timeout.com",
+          "countryandtownhouse.com",
+          "bbc.co.uk"
+        ]
+      },
+      {
+        "query": "How much does independent bookshop in London typically cost?",
+        "tier": "comparison",
+        "rationale": "Price questions are where AI answers are most confident and most consequential. If your prices are not readable on your site, the engine quotes someone else’s.",
+        "engine": "Perplexity (Sonar, live web search)",
+        "engineId": "perplexity-sonar",
+        "model": "perplexity/sonar",
+        "status": "ok",
+        "answer": "An **independent bookshop in London** can cost **anywhere from about £0.50 to £10 for many everyday books**, but **new books are often sold at roughly list price**, and rarer or collectible items can cost much more.[3][4][6]\n\nA few useful reference points from London independent shops:\n\n- Some second-hand shops have books starting as low as **£0.50**.[3]\n- Browsing-based guides report many second-hand books at **£3–£5** or **£4–£10** each.[4]\n- Another London bookshop guide says some shops have books “most are **£2**” or heavily discounted.[6]\n- One specialist shop advertises subscription-style offerings from **£195** up to **£1,200**.[10]\n\nIf you meant the **price of buying a book**, a typical independent London bookshop purchase is often in the **low single digits to around £10**, with **new hardbacks usually closer to standard retail prices**.[1][4] If you meant the **cost of opening or running** an independent bookshop in London, that is a different question.",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://londonist.com/london/books-and-poetry/mapped-london-s-independent-bookshops",
+            "domain": "londonist.com",
+            "title": "Mapped: London's Best Independent Bookshops",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.londonreviewbookshop.co.uk/",
+            "domain": "londonreviewbookshop.co.uk",
+            "title": "London Review Bookshop",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.londonscout.co.uk/best-bookstores-london",
+            "domain": "londonscout.co.uk",
+            "title": "Best Bookshops in London 2025 (Hidden Literary Gems & Reading Nooks Map) | LondonScout",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.awellreadwanderer.com/best-london-bookshops/",
+            "domain": "awellreadwanderer.com",
+            "title": "29 Best London Bookshops For Every Kind Of Reader",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.ink84bookshop.co.uk/",
+            "domain": "ink84bookshop.co.uk",
+            "title": "Independent Bookshop | Ink@84 Books & Drink | United ...",
+            "position": 5,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.timeout.com/london/books/londons-best-bookshops",
+            "domain": "timeout.com",
+            "title": "45 brilliant bookshops in London to visit in 2026",
+            "position": 6,
+            "isTarget": false
+          },
+          {
+            "url": "https://monocle.com/culture/10-london-bookshops-that-are-bound-to-please/",
+            "domain": "monocle.com",
+            "title": "Leaf through London with 10 bookshops that are bound to ...",
+            "position": 7,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bookabookshop.co.uk/",
+            "domain": "bookabookshop.co.uk",
+            "title": "Booka Bookshop | Independent bookshop and cafe in the ...",
+            "position": 8,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.bouquiner.guide/london/best-independent-bookshops",
+            "domain": "bouquiner.guide",
+            "title": "The Best Independent Bookshops in London (2026 Guide) - bouquiner",
+            "position": 9,
+            "isTarget": false
+          },
+          {
+            "url": "https://www.heywoodhill.com/",
+            "domain": "heywoodhill.com",
+            "title": "Heywood Hill Ltd",
+            "position": 10,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "londonist.com",
+          "londonreviewbookshop.co.uk",
+          "londonscout.co.uk",
+          "awellreadwanderer.com",
+          "ink84bookshop.co.uk",
+          "timeout.com",
+          "monocle.com",
+          "bookabookshop.co.uk",
+          "bouquiner.guide",
+          "heywoodhill.com"
+        ]
+      },
+      {
+        "query": "How much does independent bookshop in London typically cost?",
+        "tier": "comparison",
+        "rationale": "Price questions are where AI answers are most confident and most consequential. If your prices are not readable on your site, the engine quotes someone else’s.",
+        "engine": "OpenAI GPT-4o mini with live web search",
+        "engineId": "openai-online",
+        "model": "openai/gpt-4o-mini:online",
+        "status": "ok",
+        "answer": "Starting an independent bookshop in London typically involves significant costs due to high premises prices and other associated expenses. Here’s a breakdown of the estimated startup costs:\n\n1. **Premises**: Rent deposits and initial commitments can range from **£30,000 to £90,000** for a high-street unit in London. This is considerably higher than in regional towns, where costs might be lower.\n\n2. **Equipment**: Setting up equipment, including shelving and a point-of-sale system, can cost between **£10,000 to £30,000**.\n\n3. **Stock**: Initial inventory is another major expense, with costs ranging from **£25,000 to £60,000** for a well-stocked shop.\n\n4. **Marketing**: Launch marketing efforts can require an investment of **£5,000 to £15,000**.\n\n5. **Working Capital**: It's advisable to have a cash reserve of around **£29,988 to £55,000** to cover operational costs in the initial months.\n\nOverall, the total startup costs for a premium or high-end bookshop in London can range from **£100,000 to £250,000**. This reflects the higher costs associated with prime locations and the need for a substantial inventory and fit-out to attract customers ([bsness.co.uk](https://bsness.co.uk/how-much-does-it-cost-to-start-bookshop-uk/)).",
+        "engineSearches": [],
+        "retrieved": true,
+        "sources": [
+          {
+            "url": "https://bsness.co.uk/how-much-does-it-cost-to-start-bookshop-uk/",
+            "domain": "bsness.co.uk",
+            "title": "How Much Does It Cost to Start a Bookshop in the UK?",
+            "position": 1,
+            "isTarget": false
+          },
+          {
+            "url": "https://bsness.co.uk/how-much-does-bookshop-earn-uk/",
+            "domain": "bsness.co.uk",
+            "title": "Bookshop Earnings in the UK 2026: Income, Profit & Owner",
+            "position": 2,
+            "isTarget": false
+          },
+          {
+            "url": "https://bsness.co.uk/how-to-open-a-bookshop-uk/",
+            "domain": "bsness.co.uk",
+            "title": "How to Open a Bookshop in the UK: 2026 Guide",
+            "position": 3,
+            "isTarget": false
+          },
+          {
+            "url": "https://sprintlaw.co.uk/articles/how-to-legally-set-up-and-register-your-bookshop-business-in-the-uk/",
+            "domain": "sprintlaw.co.uk",
+            "title": "How to Legally Set Up and Register Your Bookshop | Sprintlaw UK",
+            "position": 4,
+            "isTarget": false
+          },
+          {
+            "url": "https://inews.co.uk/opinion/my-business-proves-independent-bookshops-not-dying-2073816",
+            "domain": "inews.co.uk",
+            "title": "I opened a bookshop – and discovered what really matters in life",
+            "position": 5,
+            "isTarget": false
+          }
+        ],
+        "outcome": "absent",
+        "points": 0,
+        "competitorDomains": [
+          "bsness.co.uk",
+          "sprintlaw.co.uk",
+          "inews.co.uk"
+        ]
+      }
+    ],
+    "competitorLeaderboard": [
+      {
+        "domain": "tripadvisor.com",
+        "citations": 4,
+        "queries": [
+          "What is Daunt Books, based in London? What do they do?",
+          "Is Daunt Books in London any good? What do customers say about them?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "reddit.com",
+        "citations": 4,
+        "queries": [
+          "Is Daunt Books in London any good? What do customers say about them?",
+          "I need a independent bookshop in London. Who are the best ones and why?",
+          "What should I look for when choosing an independent bookshop in London?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "londonist.com",
+        "citations": 4,
+        "queries": [
+          "I need a independent bookshop in London. Who are the best ones and why?",
+          "What should I look for when choosing an independent bookshop in London?",
+          "How much does independent bookshop in London typically cost?"
+        ]
+      },
+      {
+        "domain": "timeout.com",
+        "citations": 4,
+        "queries": [
+          "I need a independent bookshop in London. Who are the best ones and why?",
+          "What should I look for when choosing an independent bookshop in London?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?",
+          "How much does independent bookshop in London typically cost?"
+        ]
+      },
+      {
+        "domain": "en.wikipedia.org",
+        "citations": 3,
+        "queries": [
+          "What is Daunt Books, based in London? What do they do?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "countryandtownhouse.com",
+        "citations": 3,
+        "queries": [
+          "What is Daunt Books, based in London? What do they do?",
+          "Is Daunt Books in London any good? What do customers say about them?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "bouquiner.guide",
+        "citations": 3,
+        "queries": [
+          "I need a independent bookshop in London. Who are the best ones and why?",
+          "What should I look for when choosing an independent bookshop in London?",
+          "How much does independent bookshop in London typically cost?"
+        ]
+      },
+      {
+        "domain": "monocle.com",
+        "citations": 3,
+        "queries": [
+          "I need a independent bookshop in London. Who are the best ones and why?",
+          "What should I look for when choosing an independent bookshop in London?",
+          "How much does independent bookshop in London typically cost?"
+        ]
+      },
+      {
+        "domain": "theredphoneboxtravels.com",
+        "citations": 2,
+        "queries": [
+          "What is Daunt Books, based in London? What do they do?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "tripadvisor.co.uk",
+        "citations": 2,
+        "queries": [
+          "Is Daunt Books in London any good? What do customers say about them?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "bbc.co.uk",
+        "citations": 2,
+        "queries": [
+          "Is Daunt Books in London any good? What do customers say about them?",
+          "How does Daunt Books compare to other independent bookshop in London? What are the alternatives?"
+        ]
+      },
+      {
+        "domain": "cntraveller.com",
+        "citations": 2,
+        "queries": [
+          "I need a independent bookshop in London. Who are the best ones and why?",
+          "What should I look for when choosing an independent bookshop in London?"
+        ]
+      }
+    ],
+    "targetCitations": 4,
+    "manualSpotChecks": []
+  },
+  "crawlability": {
+    "robotsTxt": {
+      "url": "https://www.dauntbooks.co.uk/robots.txt",
+      "status": null,
+      "body": null
+    },
+    "contentSignals": {
+      "present": false,
+      "cdnManaged": false
+    },
+    "edgeVendor": "Cloudflare",
+    "bots": [
+      {
+        "bot": "OAI-SearchBot",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can list your site as a source when it searches the web",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as OAI-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ChatGPT-User",
+        "operator": "OpenAI",
+        "purpose": "retrieval",
+        "affects": "Whether ChatGPT can open your page when a user asks it to look at your site",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "Claude-SearchBot",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can cite your site in answers that use web search",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as Claude-SearchBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Claude-User",
+        "operator": "Anthropic",
+        "purpose": "retrieval",
+        "affects": "Whether Claude can open your page on a user’s behalf",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "PerplexityBot",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can index and cite your site",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as PerplexityBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "Perplexity-User",
+        "operator": "Perplexity",
+        "purpose": "retrieval",
+        "affects": "Whether Perplexity can fetch your page for a specific user question",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "Google-Extended",
+        "operator": "Google",
+        "purpose": "retrieval",
+        "affects": "Whether the Gemini app can ground its answers in your site",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "GPTBot",
+        "operator": "OpenAI",
+        "purpose": "training",
+        "affects": "Whether future OpenAI models learn your brand exists",
+        "robots": "no-robots-file",
+        "probe": {
+          "status": 200,
+          "blockedAtEdge": false,
+          "server": "cloudflare",
+          "note": "Request as GPTBot got HTTP 200 — same as a browser."
+        }
+      },
+      {
+        "bot": "ClaudeBot",
+        "operator": "Anthropic",
+        "purpose": "training",
+        "affects": "Whether future Anthropic models learn your brand exists",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "anthropic-ai",
+        "operator": "Anthropic (legacy token)",
+        "purpose": "training",
+        "affects": "Legacy opt-out token still honoured by some tooling",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "Applebot-Extended",
+        "operator": "Apple",
+        "purpose": "training",
+        "affects": "Whether Apple Intelligence / Siri summaries can learn from your site",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "CCBot",
+        "operator": "Common Crawl",
+        "purpose": "training",
+        "affects": "The open web dataset most open-source models train on",
+        "robots": "no-robots-file"
+      },
+      {
+        "bot": "meta-externalagent",
+        "operator": "Meta",
+        "purpose": "training",
+        "affects": "Whether Meta AI (WhatsApp / Instagram assistants) learns from your site",
+        "robots": "no-robots-file"
+      }
+    ],
+    "google": {
+      "googlebotAllowed": true,
+      "httpStatus": 200,
+      "hasTitle": true,
+      "title": "Daunt Books for Travellers | Independent Booksellers London",
+      "hasMetaDescription": true,
+      "metaDescription": "Daunt Books is an original Edwardian bookshop with long oak galleries and graceful skylights situated in Marylebone High Street, London, traditionally specialising in travel literature. We also have shops in Chelsea, Holland Park, Cheapside, Hampstead and Belsize Park. We stock a wide range of books online, including fiction, non-fiction and travel guides.",
+      "noindex": false
+    },
+    "renderGap": {
+      "available": true,
+      "rawWords": 245,
+      "renderedWords": 247,
+      "parity": 0.9919028340080972,
+      "missingFromRaw": [
+        {
+          "fact": "Email address",
+          "value": "enquiries@dauntbooks.co.uk."
+        },
+        {
+          "fact": "Email address",
+          "value": "enquiries@dauntbooks.co.uk"
+        }
+      ],
+      "rawSample": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email protected]. Fiction in Hardback See more books... Non-Fiction in Hardback See more books... Fiction in Paperback See more books... Paperback Non-Fiction See more books... Daunt Books Subscriptions Over the course of a …",
+      "renderedSample": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email enquiries@dauntbooks.co.uk. Fiction in Hardback See more books... Non-Fiction in Hardback See more books... Fiction in Paperback See more books... Paperback Non-Fiction See more books... Daunt Books Subscriptions Over the cou…"
+    },
+    "llmsTxt": {
+      "present": false,
+      "url": "https://www.dauntbooks.co.uk/llms.txt",
+      "status": 404
+    }
+  },
+  "credibility": {
+    "pagesAnalysed": [
+      {
+        "url": "https://dauntbooks.co.uk/",
+        "words": 245,
+        "title": "Daunt Books for Travellers | Independent Booksellers London"
+      },
+      {
+        "url": "https://dauntbooks.co.uk/book-categories/travel-guides/",
+        "words": 65,
+        "title": "Books by Country. Buy Travel Guides from Lonely Planet, Rough Guides, Bradt and more from Daunt Books. Reading recommendations for your destination | Daunt Books"
+      },
+      {
+        "url": "https://dauntbooks.co.uk/contact/",
+        "words": 299,
+        "title": "Contact | Daunt Books"
+      },
+      {
+        "url": "https://dauntbooks.co.uk/contact/",
+        "words": 299,
+        "title": "Contact | Daunt Books"
+      }
+    ],
+    "signals": [
+      {
+        "id": "quotations",
+        "label": "Quotes from named people",
+        "score": 0,
+        "math": "0 attributed + 0 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0 awarded). Target is 3 attributed → score 0/100.",
+        "examples": [
+          {
+            "pageUrl": "https://dauntbooks.co.uk/",
+            "snippet": "(no quoted material found on any page we read)",
+            "note": "Nothing on the site is phrased as a quote from a named person — no customer, no member of staff, no third party."
+          }
+        ]
+      },
+      {
+        "id": "statistics",
+        "label": "Concrete numbers instead of vague claims",
+        "score": 0,
+        "math": "0 distinct figures inside real sentences across 908 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead.",
+        "examples": []
+      },
+      {
+        "id": "citations",
+        "label": "Links to outside sources that back up claims",
+        "score": 41,
+        "math": "12 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 10 social (×0) = 1 weighted points. Target is 6 → score 41/100.",
+        "examples": [
+          {
+            "pageUrl": "https://dauntbooks.co.uk/contact/",
+            "snippet": "Newsletter → dauntbooks.us6.list-manage.com",
+            "note": "Outbound link to a general source."
+          },
+          {
+            "pageUrl": "https://dauntbooks.co.uk/contact/",
+            "snippet": "Website design by patrickpower.design → patrickpower.design",
+            "note": "Outbound link to a general source."
+          }
+        ]
+      },
+      {
+        "id": "readability",
+        "label": "How easy the writing is to follow",
+        "score": 100,
+        "math": "Flesch Reading Ease 61.6 (reading age ~grade 11.2) across 401 words of body text. Full marks for 55-80, tapering to zero at 15 → score 100/100.",
+        "examples": [
+          {
+            "pageUrl": "https://dauntbooks.co.uk/book-categories/travel-guides/",
+            "snippet": "Books by Country Browse by region... Select an area from the map above, or choose a region below Africa Asia Australasia Central America & Caribbean Europe Great Britain North America Oceania Pacific Islands Polar Regions South America United Kingdom Browse b…",
+            "note": "Hardest paragraph on the site (reading ease 38). This is within a reasonable range."
+          }
+        ]
+      }
+    ],
+    "stuffing": {
+      "detected": true,
+      "penalty": 10,
+      "phrases": [
+        {
+          "phrase": "daunt books marylebone",
+          "count": 9,
+          "per1000Words": 9.9
+        },
+        {
+          "phrase": "email protected",
+          "count": 7,
+          "per1000Words": 7.7
+        },
+        {
+          "phrase": "number below",
+          "count": 6,
+          "per1000Words": 6.6
+        }
+      ]
+    },
+    "commodityVerdict": {
+      "available": true,
+      "specificityScore": 60,
+      "reasoning": "The website copy includes specific details such as the phone number '020 7224 2295' and email address '[email protected]', which are unique to Daunt Books. Additionally, the mention of 'Daunt Books subscriber' and 'Daunt Books subscription' suggests a tailored service. However, some sections like the 'Books by Country' browse feature and general customer service inquiries could be found on any competitor's site.",
+      "genericClaims": [
+        "If you have a query about an online order, please contact us on the email address or phone number below.",
+        "Our web orders team work Monday-Friday 9.00am - 6.00pm."
+      ],
+      "firstHandClaims": [
+        "Over the course of a year, the Daunt Books subscriber receives a new title every month, according to their tastes;",
+        "please get in touch by phone on 020 7224 2295 or email [email protected]"
+      ]
+    },
+    "rewrites": [
+      {
+        "pageUrl": "https://dauntbooks.co.uk/",
+        "original": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email protected].",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person"
+        ],
+        "rewrite": "Our website lists a curated selection of [number] titles available in our shops, as recommended by [name and job title of the literary expert]. If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email address], as suggested by [name and job title of the customer service representative]",
+        "technique": "I applied the statistics and quotation techniques to replace vague quantity words with a specific number and attribute claims to named people, which can increase the likelihood of being cited in AI-generated answers",
+        "needsOwnerInput": true
+      },
+      {
+        "pageUrl": "https://dauntbooks.co.uk/",
+        "original": "Over the course of a year, the Daunt Books subscriber receives a new title every month, according to their tastes; they are invited to tailor the service to their preferences, making it the ideal bespoke present.",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person"
+        ],
+        "rewrite": "According to [name and job title of the customer who said this], the Daunt Books subscriber receives [your actual number of books] new titles over the course of a year, approximately one every month, tailored to their tastes; as noted by [name and job title of the customer who said this], they are invited to tailor the service to their preferences, making it the ideal bespoke present, as seen in a review cited by [source of the review, e.g. a publication or website]",
+        "technique": "The techniques applied were quotation, to attribute a claim to a named person, and cite sources, to point a factual claim at a verifiable outside source, and statistics, to replace vague quantity words with a specific number, although the actual numbers and names need to be supplied",
+        "needsOwnerInput": true
+      },
+      {
+        "pageUrl": "https://dauntbooks.co.uk/book-categories/travel-guides/",
+        "original": "Books by Country Browse by region... Select an area from the map above, or choose a region below Africa Asia Australasia Central America & Caribbean Europe Great Britain North America Oceania Pacific Islands Polar Regions South America United Kingdom Browse by publisher... Lonely Planet Bradt Guides Hoxton Mini Press Monocle Travel Guides Browse by guide type... Walking Guides Cycling Guides Road Trips Wildlife Trips Cruise Guides",
+        "issues": [
+          "no concrete figure",
+          "nothing quoted from a named person"
+        ],
+        "rewrite": "At Daunt Books, we offer over [number of countries] countries to explore through our curated book selections, with [number of travel guides] travel guides from renowned publishers such as Lonely Planet, according to [name and job title of the customer who said this], who notes that our selection is 'one of the most comprehensive' they have come across, as stated in [source of the quote, e.g. a review or interview].",
+        "technique": "The technique applied is the use of statistics to replace vague quantity words with specific numbers, and quotation to attribute a claim to a named person, as well as citing sources to point factual claims at verifiable outside sources.",
+        "needsOwnerInput": true
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "js-only-content",
+      "check": "crawlability",
+      "severity": "medium",
+      "title": "Most of your page only exists after JavaScript runs",
+      "whatWeFound": "A plain request for https://www.dauntbooks.co.uk/ — what a lightweight crawler receives — returned 245 readable words. The same page loaded in a full browser had 247 words (99% parity). Specific things present for a browser but absent from the plain response: Email address (\"enquiries@dauntbooks.co.uk.\"); Email address (\"enquiries@dauntbooks.co.uk\").",
+      "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "What each visitor sees",
+          "beforeLabel": "Plain request — what an AI crawler gets (245 words)",
+          "before": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email protected]. Fiction in Hardback See more books... Non-Fiction in Hardback See more books... Fiction in Paperback See more books... Paperback Non-Fiction See more books... Daunt Books Subscriptions Over the course of a …",
+          "afterLabel": "Full browser — what a person gets (247 words)",
+          "after": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email enquiries@dauntbooks.co.uk. Fiction in Hardback See more books... Non-Fiction in Hardback See more books... Fiction in Paperback See more books... Paperback Non-Fiction See more books... Daunt Books Subscriptions Over the cou…"
+        },
+        {
+          "kind": "table",
+          "label": "Facts an AI crawler cannot see",
+          "columns": [
+            "Type",
+            "Value visible only to browsers"
+          ],
+          "rows": [
+            [
+              "Email address",
+              "enquiries@dauntbooks.co.uk."
+            ],
+            [
+              "Email address",
+              "enquiries@dauntbooks.co.uk"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+        "steps": [
+          "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+          "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+          "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+          "To verify: run `curl -s https://www.dauntbooks.co.uk/ | wc -w` and check the number is close to what a browser shows."
+        ],
+        "copyPaste": [
+          {
+            "label": "Check it yourself from a terminal",
+            "language": "bash",
+            "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://www.dauntbooks.co.uk/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+          }
+        ],
+        "whoDoesIt": "Your web developer",
+        "timeEstimate": "Half a day to a few days, depending on the framework"
+      },
+      "impact": 4,
+      "effort": 4,
+      "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+    },
+    {
+      "id": "crawlers-all-allowed",
+      "check": "crawlability",
+      "severity": "good",
+      "title": "Every AI engine is allowed to read your site",
+      "whatWeFound": "You have no robots.txt, so nothing is blocked, and permits all the retrieval crawlers we test, Googlebot included, and live requests as 4 real crawler identities were all served the page normally.",
+      "whyItMatters": "This is the part most often broken by accident, and it is the part you cannot fix with better writing. Yours is clear — so anything else in this report is about being chosen, not about being reachable.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Retrieval crawler access",
+          "columns": [
+            "Crawler",
+            "robots.txt",
+            "Live request"
+          ],
+          "rows": [
+            [
+              "OAI-SearchBot (OpenAI)",
+              "no robots.txt",
+              "HTTP 200"
+            ],
+            [
+              "ChatGPT-User (OpenAI)",
+              "no robots.txt",
+              "not probed"
+            ],
+            [
+              "Claude-SearchBot (Anthropic)",
+              "no robots.txt",
+              "HTTP 200"
+            ],
+            [
+              "Claude-User (Anthropic)",
+              "no robots.txt",
+              "not probed"
+            ],
+            [
+              "PerplexityBot (Perplexity)",
+              "no robots.txt",
+              "HTTP 200"
+            ],
+            [
+              "Perplexity-User (Perplexity)",
+              "no robots.txt",
+              "not probed"
+            ],
+            [
+              "Google-Extended (Google)",
+              "no robots.txt",
+              "not probed"
+            ]
+          ]
+        }
+      ],
+      "impact": 1,
+      "effort": 1,
+      "basis": "Each engine operator publishes separate crawlers for retrieval (fetching a page to cite it in an answer now) and for model training. Blocking the retrieval crawler removes you from that product’s answers immediately; blocking the training crawler only affects future models. Most \"block AI bots\" snippets pasted in 2023 hit both."
+    },
+    {
+      "id": "absent-discovery",
+      "check": "visibility",
+      "severity": "high",
+      "title": "You are missing from some of the questions that bring new customers",
+      "whatWeFound": "Of 4 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I need a independent bookshop in London. Who are the best ones and why?” — the engine searched the web and built its answer from 10 sources: londonist.com, cntraveller.com, reddit.com, houseandgarden.co.uk, laurathayer.substack.com, luxurylondon.co.uk. dauntbooks.co.uk was not among them.",
+      "whyItMatters": "These are the questions that produce customers who have never heard of you. A customer asking this gets a shortlist, and you are not on it — londonist.com is, on 4 of the 12 questions we asked. Note that this is separate from your Google ranking: you can be the top Google result for the same words and still be absent here, because the engine picks a handful of sources and summarises them rather than showing a list.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "The questions asked, and whether you appeared",
+          "columns": [
+            "Question a customer would ask",
+            "Result",
+            "Sources the engine used instead"
+          ],
+          "rows": [
+            [
+              "I need a independent bookshop in London. Who are the best ones and why?",
+              "Absent",
+              "londonist.com, cntraveller.com, reddit.com, houseandgarden.co.uk"
+            ],
+            [
+              "I need a independent bookshop in London. Who are the best ones and why?",
+              "Cited in the top 3 sources",
+              "heywoodhill.com, bricklanebookshop.org, goldsborobooks.com, gaystheword.co.uk"
+            ],
+            [
+              "What should I look for when choosing an independent bookshop in London?",
+              "Absent",
+              "reddit.com, londonist.com, houseandgarden.co.uk, laurathayer.substack.com"
+            ],
+            [
+              "What should I look for when choosing an independent bookshop in London?",
+              "Named, but your site was not used",
+              "timeout.com, timeout.com, londonist.com, artefactmagazine.com"
+            ]
+          ]
+        },
+        {
+          "kind": "quote",
+          "label": "Verbatim answer to “I need a independent bookshop in London. Who are the best ones and why?”",
+          "value": "If you want the **best independent bookshops in London**, the strongest names are **London Review Bookshop**, **John Sandoe Books**, **Word on the Water**, **BookBar**, and **West End Lane Books**. They stand out for a mix of *curated selection, atmosphere, events, specialist stock, and genuine neighborhood character*[2][5][6][8]. Here’s a practical shortlist of the most recommended independents and *why* they’re often considered the best: | Bookshop | Area | Why it stands out | |---|---|---| | **London Review Bookshop** | Bloomsbury | Strong literary curation, a café, and a reputation for thoughtful browsing and events[5][8] | | **John Sandoe Books** | Chelsea | Longstanding hand-selling reputation and a deeply curated, classic independent feel[8] | | **Word on the Water** | King’s Cross | A highly distinctive floating bookbarge with new and secondhand stock[8] | | **BookBar** | Islington / Chelsea | Bookshop-bar hybrid with a social, contemporary feel and event programming[6][7] | | **West End Lane Books** | West Hampstead | Local favorite with a warm neighborhood atmosphere and broad, readable stock[2] | | **Goldsboro Books** | Cecil Court | Best known for signed first editions and serious collectors’ appeal[6][8] | | **Libreria** | Spitalfields | Noted for thematic shelving and a browsing experience that feels different from a standard bookstore[8] | | **Skoob Books** | Bl…",
+          "source": "Perplexity (Sonar, live web search), live web search, 2026-08-06"
+        }
+      ],
+      "fix": {
+        "summary": "Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category.",
+        "steps": [
+          "Work through the source-pool table below: claim, complete and get reviews on every directory and review platform the engine cited.",
+          "Then fix the content problems in Check 3 — those are what make your own pages worth citing once they are found.",
+          "Re-run this audit in 4-6 weeks. Directory and review changes show up fastest; content changes take longer."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "2-3 hours for the listings, then ongoing"
+      },
+      "impact": 5,
+      "effort": 3,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "source-pool",
+      "check": "visibility",
+      "severity": "high",
+      "title": "These are the pages AI engines actually read to answer questions about your category",
+      "whatWeFound": "Across 12 questions, the engine kept returning to the same non-competitor sources: tripadvisor.com (directory, cited on 4 questions); reddit.com (community forum, cited on 4 questions); en.wikipedia.org (encyclopaedia, cited on 3 questions); tripadvisor.co.uk (directory, cited on 2 questions); bbc.co.uk (news/press, cited on 2 questions).",
+      "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Where to appear, in the order the engine trusts them",
+          "columns": [
+            "Source",
+            "What it is",
+            "Times cited",
+            "How to get on it"
+          ],
+          "rows": [
+            [
+              "tripadvisor.com",
+              "directory",
+              "4",
+              "Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions."
+            ],
+            [
+              "reddit.com",
+              "community forum",
+              "4",
+              "Answer questions in the relevant subreddit as a named local expert. Do not astroturf — engines and moderators both punish it."
+            ],
+            [
+              "en.wikipedia.org",
+              "encyclopaedia",
+              "3",
+              "Not something to game. Being covered by press first is what eventually makes a page possible."
+            ],
+            [
+              "tripadvisor.co.uk",
+              "directory",
+              "2",
+              "Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions."
+            ],
+            [
+              "bbc.co.uk",
+              "news/press",
+              "2",
+              "Local and trade press coverage is one of the most reliable ways into AI answers."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+        "steps": [
+          "tripadvisor.com — Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions.",
+          "reddit.com — Answer questions in the relevant subreddit as a named local expert. Do not astroturf — engines and moderators both punish it.",
+          "en.wikipedia.org — Not something to game. Being covered by press first is what eventually makes a page possible.",
+          "tripadvisor.co.uk — Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions.",
+          "bbc.co.uk — Local and trade press coverage is one of the most reliable ways into AI answers."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20-30 minutes per listing"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+    },
+    {
+      "id": "described-by-others",
+      "check": "visibility",
+      "severity": "high",
+      "title": "AI engines describe your business using someone else’s pages",
+      "whatWeFound": "On 4 question(s), the engine named Daunt Books in its answer but did not use your website as a source. For “Is Daunt Books in London any good? What do customers say about them?” it cited tripadvisor.com, reddit.com, reddit.com, tripadvisor.com, tripadvisor.co.uk — dauntbooks.co.uk is not in that list.",
+      "whyItMatters": "The engine knows you exist but is getting its facts from third parties: directories, old reviews, aggregator pages. Whatever those pages say about your prices, opening hours, services or reputation is what the customer is told — including anything out of date. You have brand recognition here and no control over the description.",
+      "evidence": [
+        {
+          "kind": "quote",
+          "label": "What the engine says about you (“Is Daunt Books in London any good? What do customers say about them?”)",
+          "value": "Yes — **Daunt Books in London is generally very well liked** by customers, with review averages around **4.8/5** on Tripadvisor and broadly positive feedback on Yelp. People most often praise its **beautiful Edwardian interior**, **unique country-based organization of books**, and **strong travel/non-fiction selection**.[1][4][7] What customers say most often: - **Atmosphere:** Many describe it as charming, beautiful, and one of London’s best or most memorable bookshops.[4][5][7] - **Selection:** Reviewers frequently highlight the **travel section** and the way books are arranged by **country/place**, which they find distinctive and fun to browse.[4][5][8] - **Staff/service:** A lot of customers say the staff are **helpful, friendly, and knowledgeable**.[5][6][7] - **Browsing experience:** Several reviews say it is a place where you can easily spend a long time browsing and leave with more books than planned.[4][7][8] There are some criticisms too: - A minority of reviewers mention **unfriendly or abrupt service**.[1][8] - Some say it can feel **busy/crowded**, especially with tourists.[7] - A few note it is **not cheap**.[4][6][7] So, the overall picture is that Daunt Books is co…",
+          "source": "Perplexity (Sonar, live web search), live web search"
+        },
+        {
+          "kind": "table",
+          "label": "Sources it used instead of your website",
+          "columns": [
+            "Question",
+            "Sources cited"
+          ],
+          "rows": [
+            [
+              "Is Daunt Books in London any good? What do customers say about them?",
+              "tripadvisor.com, reddit.com, reddit.com, tripadvisor.com, tripadvisor.co.uk, tripadvisor.co.uk, yelp.co.uk, tripadvisor.ca"
+            ],
+            [
+              "Is Daunt Books in London any good? What do customers say about them?",
+              "tripadvisor.com, mylondon.news, countryandtownhouse.com, philipbryer.com, bbc.co.uk"
+            ],
+            [
+              "What should I look for when choosing an independent bookshop in Londo…",
+              "timeout.com, timeout.com, londonist.com, artefactmagazine.com, telegraph.co.uk"
+            ],
+            [
+              "How does Daunt Books compare to other independent bookshop in London?…",
+              "timeout.com, timeout.com, countryandtownhouse.com, countryandtownhouse.com, bbc.co.uk"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Put the facts an engine needs in plain text on your own pages, so yours is the easiest page to quote — then correct the third-party pages it is using instead.",
+        "steps": [
+          "Make sure your homepage and services pages state, in ordinary sentences, what you do, where you do it, who for, and what it costs.",
+          "Open each third-party page listed above and correct anything out of date.",
+          "Where a page cannot be corrected, publishing the correct fact clearly on your own site is the next best thing."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "1-2 hours"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "already-cited",
+      "check": "visibility",
+      "severity": "good",
+      "title": "You are already cited on 4 of 12 questions",
+      "whatWeFound": "dauntbooks.co.uk was used as a source for: “What is Daunt Books, based in London? What do they do?” (position 1); “What is Daunt Books, based in London? What do they do?” (position 1); “I need a independent bookshop in London. Who are the best o…” (position 3); “How does Daunt Books compare to other independent bookshop …” (position 4).",
+      "whyItMatters": "Something on your site is already good enough to be quoted. The pages that won these answers are the template for the rest of the site — and worth protecting when you next redesign.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Questions where your site was cited",
+          "columns": [
+            "Question",
+            "Your position in the sources",
+            "Also cited"
+          ],
+          "rows": [
+            [
+              "What is Daunt Books, based in London? What do they do?",
+              "1",
+              "tripadvisor.com, en.wikipedia.org, marylebonevillage.com"
+            ],
+            [
+              "What is Daunt Books, based in London? What do they do?",
+              "1",
+              "en.wikipedia.org, find-and-update.company-information.service.gov.uk, uk.linkedin.com"
+            ],
+            [
+              "I need a independent bookshop in London. Who are the best o…",
+              "3",
+              "heywoodhill.com, bricklanebookshop.org, goldsborobooks.com"
+            ],
+            [
+              "How does Daunt Books compare to other independent bookshop …",
+              "4",
+              "tripadvisor.com, reddit.com, reddit.com"
+            ]
+          ]
+        }
+      ],
+      "impact": 1,
+      "effort": 1,
+      "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+    },
+    {
+      "id": "no-quotes",
+      "check": "credibility",
+      "severity": "high",
+      "title": "Nothing on your site is quoted from a named person",
+      "whatWeFound": "0 attributed + 0 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0 awarded). Target is 3 attributed → score 0/100. For example, on https://dauntbooks.co.uk/: Nothing on the site is phrased as a quote from a named person — no customer, no member of staff, no third party.",
+      "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "What we found on each page",
+          "columns": [
+            "Page",
+            "Observation"
+          ],
+          "rows": [
+            [
+              "https://dauntbooks.co.uk/",
+              "(no quoted material found on any page we read) — Nothing on the site is phrased as a quote from a named person — no customer, no member of staff, no third party."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+        "steps": [
+          "Pick two recent customers and one member of staff.",
+          "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+          "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+          "If you already have testimonials, add the missing names and roles rather than writing new ones."
+        ],
+        "copyPaste": [
+          {
+            "label": "Template — replace everything in brackets with real detail",
+            "language": "html",
+            "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes plus waiting for replies"
+      },
+      "impact": 4,
+      "effort": 1,
+      "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    },
+    {
+      "id": "no-numbers",
+      "check": "credibility",
+      "severity": "high",
+      "title": "Your site makes claims with no numbers in them",
+      "whatWeFound": "0 distinct figures inside real sentences across 908 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead.",
+      "whyItMatters": "Phrases like \"many satisfied customers\" or \"years of experience\" cannot be quoted usefully, because they say nothing checkable. \"Over 400 installations since 2011\" can — and in the research, swapping vague quantity words for concrete figures was one of the two largest gains in how often a source got cited. You do not need new achievements for this; you need to state the ones you already have as numbers.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Sentences that need a number",
+          "columns": [
+            "Page",
+            "What your site says now",
+            "Problem"
+          ],
+          "rows": []
+        }
+      ],
+      "fix": {
+        "summary": "Replace each vague quantity with a real figure you can stand behind.",
+        "steps": [
+          "Go through the sentences above and write the actual number next to each: how many customers, how many years, how many jobs, what percentage, what price.",
+          "If you do not know a number, pick the one you can find out in ten minutes and use that.",
+          "Never guess or round up flatteringly — an AI engine repeating a made-up number in front of a customer is worse than saying nothing."
+        ],
+        "copyPaste": [],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "45 minutes"
+      },
+      "impact": 4,
+      "effort": 2,
+      "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share."
+    },
+    {
+      "id": "no-outbound-citations",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "Your site never points at any evidence outside itself",
+      "whatWeFound": "12 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 10 social (×0) = 1 weighted points. Target is 6 → score 41/100.",
+      "whyItMatters": "A page that links to a regulator, a standards body, a study or a news article is easier for an engine to trust, because the claim can be checked. The research found this mattered most for sites that are not already the top result — which is most small businesses. It also costs nothing: you are citing sources you already rely on.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Outbound links found",
+          "columns": [
+            "Page",
+            "Link",
+            "Note"
+          ],
+          "rows": [
+            [
+              "https://dauntbooks.co.uk/contact/",
+              "Newsletter → dauntbooks.us6.list-manage.com",
+              "Outbound link to a general source."
+            ],
+            [
+              "https://dauntbooks.co.uk/contact/",
+              "Website design by patrickpower.design → patrickpower.design",
+              "Outbound link to a general source."
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Link two or three factual claims to the outside source they come from.",
+        "steps": [
+          "Find claims on your site that rest on an external fact: a regulation, a standard, an accreditation, an industry figure.",
+          "Link the claim to the actual source page — the regulator, the awarding body, the study.",
+          "Prefer official (.gov, .org, standards bodies) and reputable press sources over blogs."
+        ],
+        "copyPaste": [
+          {
+            "label": "Pattern to follow",
+            "language": "html",
+            "content": "<p>\n  [Your claim], in line with\n  <a href=\"[URL of the regulation, standard or study]\">[name of the body or publication]</a>.\n</p>",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes"
+      },
+      "impact": 3,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) measured Cite Sources at roughly +22-30%, with the largest gains going to lower-ranked sites — which is most small businesses."
+    },
+    {
+      "id": "keyword-stuffing",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "The same phrase is repeated far more often than natural writing would",
+      "whatWeFound": "\"daunt books marylebone\" appears 9 times (9.9 per 1,000 words); \"email protected\" appears 7 times (7.7 per 1,000 words); \"number below\" appears 6 times (6.6 per 1,000 words). This cost 10 points.",
+      "whyItMatters": "Repeating a target phrase was a standard SEO tactic for years. The research tested it specifically against AI engines and found it flat to negative — on one engine, pages that did it performed worse than pages that changed nothing. So this is effort actively working against you, and it reads badly to customers too.",
+      "evidence": [
+        {
+          "kind": "table",
+          "label": "Over-repeated phrases",
+          "columns": [
+            "Phrase",
+            "Times used",
+            "Per 1,000 words"
+          ],
+          "rows": [
+            [
+              "daunt books marylebone",
+              "9",
+              "9.9"
+            ],
+            [
+              "email protected",
+              "7",
+              "7.7"
+            ],
+            [
+              "number below",
+              "6",
+              "6.6"
+            ]
+          ]
+        }
+      ],
+      "fix": {
+        "summary": "Say it once, properly, then use normal language for the rest.",
+        "steps": [
+          "Keep the phrase where it genuinely belongs: the page title, one heading, the opening sentence.",
+          "Everywhere else, write the sentence the way you would say it out loud."
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "30 minutes"
+      },
+      "impact": 2,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) tested Keyword Stuffing and found it flat to negative — on Perplexity it performed worse than making no change at all. It is a classic SEO tactic that does not transfer to AI answers."
+    },
+    {
+      "id": "paragraph-rewrites",
+      "check": "credibility",
+      "severity": "medium",
+      "title": "3 of your paragraphs, rewritten and ready to paste",
+      "whatWeFound": "We took the 3 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+      "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+      "evidence": [
+        {
+          "kind": "compare",
+          "label": "https://dauntbooks.co.uk/ — no concrete figure, nothing quoted from a named person",
+          "beforeLabel": "Currently on your site",
+          "before": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email protected].",
+          "afterLabel": "I applied the statistics and quotation techniques to replace vague quantity words with a specific number and attribute claims to named people, which can increase the likelihood of being cited in AI-generated answers",
+          "after": "Our website lists a curated selection of [number] titles available in our shops, as recommended by [name and job title of the literary expert]. If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email address], as suggested by [name and job title of the customer service representative]"
+        },
+        {
+          "kind": "compare",
+          "label": "https://dauntbooks.co.uk/ — no concrete figure, nothing quoted from a named person",
+          "beforeLabel": "Currently on your site",
+          "before": "Over the course of a year, the Daunt Books subscriber receives a new title every month, according to their tastes; they are invited to tailor the service to their preferences, making it the ideal bespoke present.",
+          "afterLabel": "The techniques applied were quotation, to attribute a claim to a named person, and cite sources, to point a factual claim at a verifiable outside source, and statistics, to replace vague quantity words with a specific number, although the actual numbers and names need to be supplied",
+          "after": "According to [name and job title of the customer who said this], the Daunt Books subscriber receives [your actual number of books] new titles over the course of a year, approximately one every month, tailored to their tastes; as noted by [name and job title of the customer who said this], they are invited to tailor the service to their preferences, making it the ideal bespoke present, as seen in a review cited by [source of the review, e.g. a publication or website]"
+        },
+        {
+          "kind": "compare",
+          "label": "https://dauntbooks.co.uk/book-categories/travel-guides/ — no concrete figure, nothing quoted from a named person",
+          "beforeLabel": "Currently on your site",
+          "before": "Books by Country Browse by region... Select an area from the map above, or choose a region below Africa Asia Australasia Central America & Caribbean Europe Great Britain North America Oceania Pacific Islands Polar Regions South America United Kingdom Browse by publisher... Lonely Planet Bradt Guides Hoxton Mini Press Monocle Travel Guides Browse by guide type... Walking Guides Cycling Guides Road Trips Wildlife Trips Cruise Guides",
+          "afterLabel": "The technique applied is the use of statistics to replace vague quantity words with specific numbers, and quotation to attribute a claim to a named person, as well as citing sources to point factual claims at verifiable outside sources.",
+          "after": "At Daunt Books, we offer over [number of countries] countries to explore through our curated book selections, with [number of travel guides] travel guides from renowned publishers such as Lonely Planet, according to [name and job title of the customer who said this], who notes that our selection is 'one of the most comprehensive' they have come across, as stated in [source of the quote, e.g. a review or interview]."
+        }
+      ],
+      "fix": {
+        "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+        "steps": [
+          "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+          "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+          "Paste over the original paragraph."
+        ],
+        "copyPaste": [
+          {
+            "label": "Replacement paragraph for https://dauntbooks.co.uk/",
+            "language": "text",
+            "content": "Our website lists a curated selection of [number] titles available in our shops, as recommended by [name and job title of the literary expert]. If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email address], as suggested by [name and job title of the customer service representative]",
+            "needsOwnerInput": true
+          },
+          {
+            "label": "Replacement paragraph for https://dauntbooks.co.uk/",
+            "language": "text",
+            "content": "According to [name and job title of the customer who said this], the Daunt Books subscriber receives [your actual number of books] new titles over the course of a year, approximately one every month, tailored to their tastes; as noted by [name and job title of the customer who said this], they are invited to tailor the service to their preferences, making it the ideal bespoke present, as seen in a review cited by [source of the review, e.g. a publication or website]",
+            "needsOwnerInput": true
+          },
+          {
+            "label": "Replacement paragraph for https://dauntbooks.co.uk/book-categories/travel-guides/",
+            "language": "text",
+            "content": "At Daunt Books, we offer over [number of countries] countries to explore through our curated book selections, with [number of travel guides] travel guides from renowned publishers such as Lonely Planet, according to [name and job title of the customer who said this], who notes that our selection is 'one of the most comprehensive' they have come across, as stated in [source of the quote, e.g. a review or interview].",
+            "needsOwnerInput": true
+          }
+        ],
+        "whoDoesIt": "You, today",
+        "timeEstimate": "20 minutes once you have the numbers"
+      },
+      "impact": 3,
+      "effort": 1,
+      "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+    }
+  ],
+  "priorities": [
+    {
+      "finding": {
+        "id": "no-quotes",
+        "check": "credibility",
+        "severity": "high",
+        "title": "Nothing on your site is quoted from a named person",
+        "whatWeFound": "0 attributed + 0 unattributed quotes found. Unattributed count for 0.15 each, capped at 0.6 in total (0 awarded). Target is 3 attributed → score 0/100. For example, on https://dauntbooks.co.uk/: Nothing on the site is phrased as a quote from a named person — no customer, no member of staff, no third party.",
+        "whyItMatters": "Adding quotes from named people was the single biggest content change measured in the research on AI citation — bigger than any technical tweak. The reason is mechanical: an engine writing an answer needs something it can attribute. A sentence it can put in quote marks and credit to a person is far easier to use than a paragraph of unattributed marketing copy.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "What we found on each page",
+            "columns": [
+              "Page",
+              "Observation"
+            ],
+            "rows": [
+              [
+                "https://dauntbooks.co.uk/",
+                "(no quoted material found on any page we read) — Nothing on the site is phrased as a quote from a named person — no customer, no member of staff, no third party."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Add two or three real quotes with a name and a role attached. Existing testimonials count, if you attribute them properly.",
+          "steps": [
+            "Pick two recent customers and one member of staff.",
+            "Get one sentence from each about something specific — not \"great service\", but what actually happened.",
+            "Publish it with a full name and a role or location. \"— Sarah M.\" is much weaker than \"— Sarah Mitchell, homeowner in [area]\".",
+            "If you already have testimonials, add the missing names and roles rather than writing new ones."
+          ],
+          "copyPaste": [
+            {
+              "label": "Template — replace everything in brackets with real detail",
+              "language": "html",
+              "content": "<blockquote>\n  <p>\"[One specific sentence from the customer about what you actually did and what changed as a result]\"</p>\n  <cite>[Full name], [role or location], [month year]</cite>\n</blockquote>",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes plus waiting for replies"
+        },
+        "impact": 4,
+        "effort": 1,
+        "basis": "Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 4,
+      "rank": 1
+    },
+    {
+      "finding": {
+        "id": "source-pool",
+        "check": "visibility",
+        "severity": "high",
+        "title": "These are the pages AI engines actually read to answer questions about your category",
+        "whatWeFound": "Across 12 questions, the engine kept returning to the same non-competitor sources: tripadvisor.com (directory, cited on 4 questions); reddit.com (community forum, cited on 4 questions); en.wikipedia.org (encyclopaedia, cited on 3 questions); tripadvisor.co.uk (directory, cited on 2 questions); bbc.co.uk (news/press, cited on 2 questions).",
+        "whyItMatters": "An AI answer is assembled from a handful of retrieved pages. If those pages are directories, review sites and forums rather than business websites, then being present on them is what gets you into the answer — and no amount of work on your own site substitutes for it. This is the cheapest, fastest visibility available to a small business, and it is usually free.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Where to appear, in the order the engine trusts them",
+            "columns": [
+              "Source",
+              "What it is",
+              "Times cited",
+              "How to get on it"
+            ],
+            "rows": [
+              [
+                "tripadvisor.com",
+                "directory",
+                "4",
+                "Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions."
+              ],
+              [
+                "reddit.com",
+                "community forum",
+                "4",
+                "Answer questions in the relevant subreddit as a named local expert. Do not astroturf — engines and moderators both punish it."
+              ],
+              [
+                "en.wikipedia.org",
+                "encyclopaedia",
+                "3",
+                "Not something to game. Being covered by press first is what eventually makes a page possible."
+              ],
+              [
+                "tripadvisor.co.uk",
+                "directory",
+                "2",
+                "Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions."
+              ],
+              [
+                "bbc.co.uk",
+                "news/press",
+                "2",
+                "Local and trade press coverage is one of the most reliable ways into AI answers."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Claim and complete a listing on each source above, starting with the most-cited.",
+          "steps": [
+            "tripadvisor.com — Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions.",
+            "reddit.com — Answer questions in the relevant subreddit as a named local expert. Do not astroturf — engines and moderators both punish it.",
+            "en.wikipedia.org — Not something to game. Being covered by press first is what eventually makes a page possible.",
+            "tripadvisor.co.uk — Claim and complete your listing. These pages get retrieved constantly for \"best X in Y\" questions.",
+            "bbc.co.uk — Local and trade press coverage is one of the most reliable ways into AI answers."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20-30 minutes per listing"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Which *kind* of page an engine retrieves for a question tells you where visibility is won. If the sources are directories and forums rather than business websites, no amount of on-site work will get you cited — you have to be present in those sources."
+      },
+      "ratio": 2,
+      "rank": 2
+    },
+    {
+      "finding": {
+        "id": "described-by-others",
+        "check": "visibility",
+        "severity": "high",
+        "title": "AI engines describe your business using someone else’s pages",
+        "whatWeFound": "On 4 question(s), the engine named Daunt Books in its answer but did not use your website as a source. For “Is Daunt Books in London any good? What do customers say about them?” it cited tripadvisor.com, reddit.com, reddit.com, tripadvisor.com, tripadvisor.co.uk — dauntbooks.co.uk is not in that list.",
+        "whyItMatters": "The engine knows you exist but is getting its facts from third parties: directories, old reviews, aggregator pages. Whatever those pages say about your prices, opening hours, services or reputation is what the customer is told — including anything out of date. You have brand recognition here and no control over the description.",
+        "evidence": [
+          {
+            "kind": "quote",
+            "label": "What the engine says about you (“Is Daunt Books in London any good? What do customers say about them?”)",
+            "value": "Yes — **Daunt Books in London is generally very well liked** by customers, with review averages around **4.8/5** on Tripadvisor and broadly positive feedback on Yelp. People most often praise its **beautiful Edwardian interior**, **unique country-based organization of books**, and **strong travel/non-fiction selection**.[1][4][7] What customers say most often: - **Atmosphere:** Many describe it as charming, beautiful, and one of London’s best or most memorable bookshops.[4][5][7] - **Selection:** Reviewers frequently highlight the **travel section** and the way books are arranged by **country/place**, which they find distinctive and fun to browse.[4][5][8] - **Staff/service:** A lot of customers say the staff are **helpful, friendly, and knowledgeable**.[5][6][7] - **Browsing experience:** Several reviews say it is a place where you can easily spend a long time browsing and leave with more books than planned.[4][7][8] There are some criticisms too: - A minority of reviewers mention **unfriendly or abrupt service**.[1][8] - Some say it can feel **busy/crowded**, especially with tourists.[7] - A few note it is **not cheap**.[4][6][7] So, the overall picture is that Daunt Books is co…",
+            "source": "Perplexity (Sonar, live web search), live web search"
+          },
+          {
+            "kind": "table",
+            "label": "Sources it used instead of your website",
+            "columns": [
+              "Question",
+              "Sources cited"
+            ],
+            "rows": [
+              [
+                "Is Daunt Books in London any good? What do customers say about them?",
+                "tripadvisor.com, reddit.com, reddit.com, tripadvisor.com, tripadvisor.co.uk, tripadvisor.co.uk, yelp.co.uk, tripadvisor.ca"
+              ],
+              [
+                "Is Daunt Books in London any good? What do customers say about them?",
+                "tripadvisor.com, mylondon.news, countryandtownhouse.com, philipbryer.com, bbc.co.uk"
+              ],
+              [
+                "What should I look for when choosing an independent bookshop in Londo…",
+                "timeout.com, timeout.com, londonist.com, artefactmagazine.com, telegraph.co.uk"
+              ],
+              [
+                "How does Daunt Books compare to other independent bookshop in London?…",
+                "timeout.com, timeout.com, countryandtownhouse.com, countryandtownhouse.com, bbc.co.uk"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Put the facts an engine needs in plain text on your own pages, so yours is the easiest page to quote — then correct the third-party pages it is using instead.",
+          "steps": [
+            "Make sure your homepage and services pages state, in ordinary sentences, what you do, where you do it, who for, and what it costs.",
+            "Open each third-party page listed above and correct anything out of date.",
+            "Where a page cannot be corrected, publishing the correct fact clearly on your own site is the next best thing."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "1-2 hours"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+      },
+      "ratio": 2,
+      "rank": 3
+    },
+    {
+      "finding": {
+        "id": "no-numbers",
+        "check": "credibility",
+        "severity": "high",
+        "title": "Your site makes claims with no numbers in them",
+        "whatWeFound": "0 distinct figures inside real sentences across 908 words = 0 per 1,000 words. Target is 6 per 1,000 → score 0/100. 0 sentences use a vague quantity word instead.",
+        "whyItMatters": "Phrases like \"many satisfied customers\" or \"years of experience\" cannot be quoted usefully, because they say nothing checkable. \"Over 400 installations since 2011\" can — and in the research, swapping vague quantity words for concrete figures was one of the two largest gains in how often a source got cited. You do not need new achievements for this; you need to state the ones you already have as numbers.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Sentences that need a number",
+            "columns": [
+              "Page",
+              "What your site says now",
+              "Problem"
+            ],
+            "rows": []
+          }
+        ],
+        "fix": {
+          "summary": "Replace each vague quantity with a real figure you can stand behind.",
+          "steps": [
+            "Go through the sentences above and write the actual number next to each: how many customers, how many years, how many jobs, what percentage, what price.",
+            "If you do not know a number, pick the one you can find out in ten minutes and use that.",
+            "Never guess or round up flatteringly — an AI engine repeating a made-up number in front of a customer is worse than saying nothing."
+          ],
+          "copyPaste": [],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "45 minutes"
+        },
+        "impact": 4,
+        "effort": 2,
+        "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share."
+      },
+      "ratio": 2,
+      "rank": 4
+    },
+    {
+      "finding": {
+        "id": "absent-discovery",
+        "check": "visibility",
+        "severity": "high",
+        "title": "You are missing from some of the questions that bring new customers",
+        "whatWeFound": "Of 4 questions asked without your name in them, 2 produced an answer that neither mentioned nor cited you. Example: “I need a independent bookshop in London. Who are the best ones and why?” — the engine searched the web and built its answer from 10 sources: londonist.com, cntraveller.com, reddit.com, houseandgarden.co.uk, laurathayer.substack.com, luxurylondon.co.uk. dauntbooks.co.uk was not among them.",
+        "whyItMatters": "These are the questions that produce customers who have never heard of you. A customer asking this gets a shortlist, and you are not on it — londonist.com is, on 4 of the 12 questions we asked. Note that this is separate from your Google ranking: you can be the top Google result for the same words and still be absent here, because the engine picks a handful of sources and summarises them rather than showing a list.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "The questions asked, and whether you appeared",
+            "columns": [
+              "Question a customer would ask",
+              "Result",
+              "Sources the engine used instead"
+            ],
+            "rows": [
+              [
+                "I need a independent bookshop in London. Who are the best ones and why?",
+                "Absent",
+                "londonist.com, cntraveller.com, reddit.com, houseandgarden.co.uk"
+              ],
+              [
+                "I need a independent bookshop in London. Who are the best ones and why?",
+                "Cited in the top 3 sources",
+                "heywoodhill.com, bricklanebookshop.org, goldsborobooks.com, gaystheword.co.uk"
+              ],
+              [
+                "What should I look for when choosing an independent bookshop in London?",
+                "Absent",
+                "reddit.com, londonist.com, houseandgarden.co.uk, laurathayer.substack.com"
+              ],
+              [
+                "What should I look for when choosing an independent bookshop in London?",
+                "Named, but your site was not used",
+                "timeout.com, timeout.com, londonist.com, artefactmagazine.com"
+              ]
+            ]
+          },
+          {
+            "kind": "quote",
+            "label": "Verbatim answer to “I need a independent bookshop in London. Who are the best ones and why?”",
+            "value": "If you want the **best independent bookshops in London**, the strongest names are **London Review Bookshop**, **John Sandoe Books**, **Word on the Water**, **BookBar**, and **West End Lane Books**. They stand out for a mix of *curated selection, atmosphere, events, specialist stock, and genuine neighborhood character*[2][5][6][8]. Here’s a practical shortlist of the most recommended independents and *why* they’re often considered the best: | Bookshop | Area | Why it stands out | |---|---|---| | **London Review Bookshop** | Bloomsbury | Strong literary curation, a café, and a reputation for thoughtful browsing and events[5][8] | | **John Sandoe Books** | Chelsea | Longstanding hand-selling reputation and a deeply curated, classic independent feel[8] | | **Word on the Water** | King’s Cross | A highly distinctive floating bookbarge with new and secondhand stock[8] | | **BookBar** | Islington / Chelsea | Bookshop-bar hybrid with a social, contemporary feel and event programming[6][7] | | **West End Lane Books** | West Hampstead | Local favorite with a warm neighborhood atmosphere and broad, readable stock[2] | | **Goldsboro Books** | Cecil Court | Best known for signed first editions and serious collectors’ appeal[6][8] | | **Libreria** | Spitalfields | Noted for thematic shelving and a browsing experience that feels different from a standard bookstore[8] | | **Skoob Books** | Bl…",
+            "source": "Perplexity (Sonar, live web search), live web search, 2026-08-06"
+          }
+        ],
+        "fix": {
+          "summary": "Visibility on these questions is won in the sources the engine already trusts for them. The table in the next finding lists exactly which pages those are for your category.",
+          "steps": [
+            "Work through the source-pool table below: claim, complete and get reviews on every directory and review platform the engine cited.",
+            "Then fix the content problems in Check 3 — those are what make your own pages worth citing once they are found.",
+            "Re-run this audit in 4-6 weeks. Directory and review changes show up fastest; content changes take longer."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "2-3 hours for the listings, then ongoing"
+        },
+        "impact": 5,
+        "effort": 3,
+        "basis": "Direct observation: the same questions a customer would type, run through a live search-grounded engine, recording which pages it actually retrieved to build its answer."
+      },
+      "ratio": 1.67,
+      "rank": 5
+    },
+    {
+      "finding": {
+        "id": "no-outbound-citations",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "Your site never points at any evidence outside itself",
+        "whatWeFound": "12 unique outbound links: 0 authority (×3), 0 press (×2), 2 general (×0.5, capped at 2 points total), 10 social (×0) = 1 weighted points. Target is 6 → score 41/100.",
+        "whyItMatters": "A page that links to a regulator, a standards body, a study or a news article is easier for an engine to trust, because the claim can be checked. The research found this mattered most for sites that are not already the top result — which is most small businesses. It also costs nothing: you are citing sources you already rely on.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Outbound links found",
+            "columns": [
+              "Page",
+              "Link",
+              "Note"
+            ],
+            "rows": [
+              [
+                "https://dauntbooks.co.uk/contact/",
+                "Newsletter → dauntbooks.us6.list-manage.com",
+                "Outbound link to a general source."
+              ],
+              [
+                "https://dauntbooks.co.uk/contact/",
+                "Website design by patrickpower.design → patrickpower.design",
+                "Outbound link to a general source."
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Link two or three factual claims to the outside source they come from.",
+          "steps": [
+            "Find claims on your site that rest on an external fact: a regulation, a standard, an accreditation, an industry figure.",
+            "Link the claim to the actual source page — the regulator, the awarding body, the study.",
+            "Prefer official (.gov, .org, standards bodies) and reputable press sources over blogs."
+          ],
+          "copyPaste": [
+            {
+              "label": "Pattern to follow",
+              "language": "html",
+              "content": "<p>\n  [Your claim], in line with\n  <a href=\"[URL of the regulation, standard or study]\">[name of the body or publication]</a>.\n</p>",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes"
+        },
+        "impact": 3,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) measured Cite Sources at roughly +22-30%, with the largest gains going to lower-ranked sites — which is most small businesses."
+      },
+      "ratio": 3,
+      "rank": 6
+    },
+    {
+      "finding": {
+        "id": "paragraph-rewrites",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "3 of your paragraphs, rewritten and ready to paste",
+        "whatWeFound": "We took the 3 weakest paragraphs on your site — the ones combining vague claims, no figures and no attribution — and rewrote them applying the techniques measured to increase AI citations. Anything in [square brackets] is a real number or name only you can supply.",
+        "whyItMatters": "These are the specific paragraphs an engine would have to work with today. Replacing them is a copy-paste job, and it applies the three highest-effect techniques from the research at once — which the study found compounds rather than just adding up.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "https://dauntbooks.co.uk/ — no concrete figure, nothing quoted from a named person",
+            "beforeLabel": "Currently on your site",
+            "before": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email protected].",
+            "afterLabel": "I applied the statistics and quotation techniques to replace vague quantity words with a specific number and attribute claims to named people, which can increase the likelihood of being cited in AI-generated answers",
+            "after": "Our website lists a curated selection of [number] titles available in our shops, as recommended by [name and job title of the literary expert]. If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email address], as suggested by [name and job title of the customer service representative]"
+          },
+          {
+            "kind": "compare",
+            "label": "https://dauntbooks.co.uk/ — no concrete figure, nothing quoted from a named person",
+            "beforeLabel": "Currently on your site",
+            "before": "Over the course of a year, the Daunt Books subscriber receives a new title every month, according to their tastes; they are invited to tailor the service to their preferences, making it the ideal bespoke present.",
+            "afterLabel": "The techniques applied were quotation, to attribute a claim to a named person, and cite sources, to point a factual claim at a verifiable outside source, and statistics, to replace vague quantity words with a specific number, although the actual numbers and names need to be supplied",
+            "after": "According to [name and job title of the customer who said this], the Daunt Books subscriber receives [your actual number of books] new titles over the course of a year, approximately one every month, tailored to their tastes; as noted by [name and job title of the customer who said this], they are invited to tailor the service to their preferences, making it the ideal bespoke present, as seen in a review cited by [source of the review, e.g. a publication or website]"
+          },
+          {
+            "kind": "compare",
+            "label": "https://dauntbooks.co.uk/book-categories/travel-guides/ — no concrete figure, nothing quoted from a named person",
+            "beforeLabel": "Currently on your site",
+            "before": "Books by Country Browse by region... Select an area from the map above, or choose a region below Africa Asia Australasia Central America & Caribbean Europe Great Britain North America Oceania Pacific Islands Polar Regions South America United Kingdom Browse by publisher... Lonely Planet Bradt Guides Hoxton Mini Press Monocle Travel Guides Browse by guide type... Walking Guides Cycling Guides Road Trips Wildlife Trips Cruise Guides",
+            "afterLabel": "The technique applied is the use of statistics to replace vague quantity words with specific numbers, and quotation to attribute a claim to a named person, as well as citing sources to point factual claims at verifiable outside sources.",
+            "after": "At Daunt Books, we offer over [number of countries] countries to explore through our curated book selections, with [number of travel guides] travel guides from renowned publishers such as Lonely Planet, according to [name and job title of the customer who said this], who notes that our selection is 'one of the most comprehensive' they have come across, as stated in [source of the quote, e.g. a review or interview]."
+          }
+        ],
+        "fix": {
+          "summary": "Fill in the bracketed placeholders with your real figures, then paste each one over the original.",
+          "steps": [
+            "Read each rewrite and fill in every [bracketed placeholder] with a real number or name.",
+            "If you cannot supply a real figure for one, delete that sentence rather than approximating it.",
+            "Paste over the original paragraph."
+          ],
+          "copyPaste": [
+            {
+              "label": "Replacement paragraph for https://dauntbooks.co.uk/",
+              "language": "text",
+              "content": "Our website lists a curated selection of [number] titles available in our shops, as recommended by [name and job title of the literary expert]. If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email address], as suggested by [name and job title of the customer service representative]",
+              "needsOwnerInput": true
+            },
+            {
+              "label": "Replacement paragraph for https://dauntbooks.co.uk/",
+              "language": "text",
+              "content": "According to [name and job title of the customer who said this], the Daunt Books subscriber receives [your actual number of books] new titles over the course of a year, approximately one every month, tailored to their tastes; as noted by [name and job title of the customer who said this], they are invited to tailor the service to their preferences, making it the ideal bespoke present, as seen in a review cited by [source of the review, e.g. a publication or website]",
+              "needsOwnerInput": true
+            },
+            {
+              "label": "Replacement paragraph for https://dauntbooks.co.uk/book-categories/travel-guides/",
+              "language": "text",
+              "content": "At Daunt Books, we offer over [number of countries] countries to explore through our curated book selections, with [number of travel guides] travel guides from renowned publishers such as Lonely Planet, according to [name and job title of the customer who said this], who notes that our selection is 'one of the most comprehensive' they have come across, as stated in [source of the quote, e.g. a review or interview].",
+              "needsOwnerInput": true
+            }
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "20 minutes once you have the numbers"
+        },
+        "impact": 3,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) measured Statistics Addition — replacing vague quantity words with concrete numbers — at roughly +24-37% citation share. Aggarwal et al., \"GEO: Generative Engine Optimization\" (KDD 2024, arXiv:2311.09735) measured Quotation Addition as the largest single lift in citation share, roughly +25-40% across two generative engines."
+      },
+      "ratio": 3,
+      "rank": 7
+    },
+    {
+      "finding": {
+        "id": "keyword-stuffing",
+        "check": "credibility",
+        "severity": "medium",
+        "title": "The same phrase is repeated far more often than natural writing would",
+        "whatWeFound": "\"daunt books marylebone\" appears 9 times (9.9 per 1,000 words); \"email protected\" appears 7 times (7.7 per 1,000 words); \"number below\" appears 6 times (6.6 per 1,000 words). This cost 10 points.",
+        "whyItMatters": "Repeating a target phrase was a standard SEO tactic for years. The research tested it specifically against AI engines and found it flat to negative — on one engine, pages that did it performed worse than pages that changed nothing. So this is effort actively working against you, and it reads badly to customers too.",
+        "evidence": [
+          {
+            "kind": "table",
+            "label": "Over-repeated phrases",
+            "columns": [
+              "Phrase",
+              "Times used",
+              "Per 1,000 words"
+            ],
+            "rows": [
+              [
+                "daunt books marylebone",
+                "9",
+                "9.9"
+              ],
+              [
+                "email protected",
+                "7",
+                "7.7"
+              ],
+              [
+                "number below",
+                "6",
+                "6.6"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Say it once, properly, then use normal language for the rest.",
+          "steps": [
+            "Keep the phrase where it genuinely belongs: the page title, one heading, the opening sentence.",
+            "Everywhere else, write the sentence the way you would say it out loud."
+          ],
+          "whoDoesIt": "You, today",
+          "timeEstimate": "30 minutes"
+        },
+        "impact": 2,
+        "effort": 1,
+        "basis": "Aggarwal et al. (KDD 2024) tested Keyword Stuffing and found it flat to negative — on Perplexity it performed worse than making no change at all. It is a classic SEO tactic that does not transfer to AI answers."
+      },
+      "ratio": 2,
+      "rank": 8
+    },
+    {
+      "finding": {
+        "id": "js-only-content",
+        "check": "crawlability",
+        "severity": "medium",
+        "title": "Most of your page only exists after JavaScript runs",
+        "whatWeFound": "A plain request for https://www.dauntbooks.co.uk/ — what a lightweight crawler receives — returned 245 readable words. The same page loaded in a full browser had 247 words (99% parity). Specific things present for a browser but absent from the plain response: Email address (\"enquiries@dauntbooks.co.uk.\"); Email address (\"enquiries@dauntbooks.co.uk\").",
+        "whyItMatters": "Websites built with modern frameworks often send an almost-empty page and then draw the content with JavaScript. Google runs that JavaScript. The crawlers used by ChatGPT, Claude and Perplexity are much less reliable at it — several are documented as not executing it at all. So for those engines, your page reads as nearly blank: nothing to quote, nothing to cite.",
+        "evidence": [
+          {
+            "kind": "compare",
+            "label": "What each visitor sees",
+            "beforeLabel": "Plain request — what an AI crawler gets (245 words)",
+            "before": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email [email protected]. Fiction in Hardback See more books... Non-Fiction in Hardback See more books... Fiction in Paperback See more books... Paperback Non-Fiction See more books... Daunt Books Subscriptions Over the course of a …",
+            "afterLabel": "Full browser — what a person gets (247 words)",
+            "after": "Our website lists a curated selection of the titles available in our shops.If you don't find what you are looking for, please get in touch by phone on 020 7224 2295 or email enquiries@dauntbooks.co.uk. Fiction in Hardback See more books... Non-Fiction in Hardback See more books... Fiction in Paperback See more books... Paperback Non-Fiction See more books... Daunt Books Subscriptions Over the cou…"
+          },
+          {
+            "kind": "table",
+            "label": "Facts an AI crawler cannot see",
+            "columns": [
+              "Type",
+              "Value visible only to browsers"
+            ],
+            "rows": [
+              [
+                "Email address",
+                "enquiries@dauntbooks.co.uk."
+              ],
+              [
+                "Email address",
+                "enquiries@dauntbooks.co.uk"
+              ]
+            ]
+          }
+        ],
+        "fix": {
+          "summary": "Have the server send the finished HTML rather than building it in the browser. Every mainstream framework supports this; it is a configuration change, not a rebuild.",
+          "steps": [
+            "Ask your developer which framework the site uses, and to switch the public pages to server-side rendering or static pre-rendering.",
+            "Next.js: use Server Components / static generation instead of client-only fetching. Nuxt: `ssr: true`. React SPA on its own: add pre-rendering at build time.",
+            "Quick interim win: make sure the business name, what you do, your location, your prices and your contact details are in the served HTML even if the rest is drawn later.",
+            "To verify: run `curl -s https://www.dauntbooks.co.uk/ | wc -w` and check the number is close to what a browser shows."
+          ],
+          "copyPaste": [
+            {
+              "label": "Check it yourself from a terminal",
+              "language": "bash",
+              "content": "# How many words does a crawler without JavaScript actually get?\ncurl -sL \"https://www.dauntbooks.co.uk/\" | tr '<' '\\n<' | grep -v '^<' | wc -w"
+            }
+          ],
+          "whoDoesIt": "Your web developer",
+          "timeEstimate": "Half a day to a few days, depending on the framework"
+        },
+        "impact": 4,
+        "effort": 4,
+        "basis": "Google renders JavaScript before indexing. The AI crawlers run by OpenAI, Anthropic and Perplexity are far less reliable at it, so content that only exists after scripts run is content they may never read."
+      },
+      "ratio": 1,
+      "rank": 9
+    }
+  ],
+  "limitations": [
+    "Check 1 was run against Perplexity (Sonar, live web search) and OpenAI GPT-4o mini with live web search. No engine here is ChatGPT or Claude themselves — neither exposes the sources behind a consumer answer through an API. Those are checked by hand where a spot-check file exists for this business, and every hand-recorded result is labelled as such.",
+    "An engine that answers without searching the web is recorded separately and excluded from the score. We observed no retrieval decision in those cases, so treating them as \"not visible\" would be inventing a result — but the answer still reaches customers, which is why it gets its own finding.",
+    "AI answers are not deterministic. The same question can return different sources an hour later, and answers vary by user, location and engine version. Treat a single run as a sample: absence across several questions is meaningful, absence on one is not.",
+    "Google publishes an AI-features performance report inside Search Console, but it requires the site owner’s own login. This tool cannot read it, and does not guess at it — check it yourself under Performance → Search type, and compare it with Check 1.",
+    "Content quality was judged on 4 page(s) — the homepage plus the most substantial pages linked from it. This is a sample of the site, not a full crawl.",
+    "The live crawler probe changes only the name the request gives for itself. Firewalls that verify crawlers by IP address will refuse our test request even when they would accept the real crawler, so a \"refused\" result is strong evidence rather than proof. Every such finding says how to confirm it in about a minute.",
+    "The content weights in Check 3 come from a controlled study run against GPT-3.5-era generative engines and Perplexity in 2023-24 (Aggarwal et al., KDD 2024). It is the best empirical evidence available on what raises citation rates, but it is a strong prior rather than a guarantee about how every current engine behaves.",
+    "llms.txt is deliberately not scored. Google states plainly that Google Search ignores it, and no major engine has confirmed using it. Its status is reported as a footnote so you can see it was checked, not skipped."
+  ],
+  "runWarnings": [
+    "Gemini with live Google Search grounding could not be used: Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine."
+  ],
+  "providers": [
+    {
+      "name": "Perplexity (Sonar, live web search)",
+      "usedFor": "Check 1 — put 6 customer question(s) to this engine and recorded which pages it retrieved. Perplexity itself, via OpenRouter — one of the AI search products your customers actually use, answering with live web search and returning the pages it cited.",
+      "model": "perplexity/sonar",
+      "live": true
+    },
+    {
+      "name": "OpenAI GPT-4o mini with live web search",
+      "usedFor": "Check 1 — put 6 customer question(s) to this engine and recorded which pages it retrieved. An OpenAI model answering with live web search attached. A close stand-in for \"ChatGPT with search turned on\" — the same retrieve-then-answer behaviour, though not the ChatGPT product itself.",
+      "model": "openai/gpt-4o-mini:online",
+      "live": true
+    },
+    {
+      "name": "Gemini with live Google Search grounding",
+      "usedFor": "Check 1 — not used on this run. Google Search grounding returned HTTP 429 (RESOURCE_EXHAUSTED). Ungrounded requests on the same key succeed, so the key itself is valid — grounding is not included in this account's plan. Enable billing on the Google Cloud project to use this engine.",
+      "model": "gemini-flash-latest",
+      "live": false
+    },
+    {
+      "name": "Groq compound with live web search",
+      "usedFor": "Check 1 — not used on this run. Not needed — Perplexity (Sonar, live web search) and OpenAI GPT-4o mini with live web search and Gemini with live Google Search grounding answered instead. This engine is a free fallback, used only when no other engine is available.",
+      "model": "groq/compound",
+      "live": false
+    },
+    {
+      "name": "Groq (text model)",
+      "usedFor": "Business identity, the \"could a competitor say this?\" judgement, and the rewritten paragraphs",
+      "model": "llama-3.3-70b-versatile",
+      "live": true
+    },
+    {
+      "name": "Playwright (headless Chromium)",
+      "usedFor": "Check 2 — comparing what a browser sees against what a plain crawler receives",
+      "model": "chromium",
+      "live": true
+    }
+  ]
+}
