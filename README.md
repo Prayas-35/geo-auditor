@@ -1,5 +1,7 @@
 # GEO Auditor
 
+Built by Prayas Pal for the Phaze AI take-home.
+
 **Does an AI engine cite this business, can it read the site at all, and why would it quote them over a competitor?**
 
 A business can be the number one result on Google and be completely absent from
@@ -10,6 +12,23 @@ conversation.
 
 This tool takes a URL and produces an audit that shows which, with the evidence
 attached and the fixes ordered by how much they gain per hour of work.
+
+---
+
+## Contents
+
+- [Run it](#run-it)
+- [What it checks, and why those three](#what-it-checks-and-why-those-three)
+- [The report](#the-report)
+- [The grounding problem (read this one)](#the-grounding-problem-read-this-one)
+- [What's real and what isn't](#whats-real-and-what-isnt)
+- [What I cut, and why](#what-i-cut-and-why)
+- [What I got wrong first, and fixed](#what-i-got-wrong-first-and-fixed)
+- [The real reports](#the-real-reports)
+- [What I'd build next, in priority order](#what-id-build-next-in-priority-order)
+- [Assumptions I made](#assumptions-i-made)
+- [Sources](#sources)
+- [Layout](#layout)
 
 ---
 
@@ -50,7 +69,7 @@ A full audit takes **about two minutes** — roughly 60 seconds of deterministic
 checks and 60 seconds of engine queries. Progress streams live.
 
 Reports are saved to `reports/*.json` and get a permanent URL. Three real ones are
-committed in this repo — see [the example reports](#the-three-real-reports).
+committed in this repo — see [the example reports](#the-real-reports).
 
 Command line, if you prefer:
 
@@ -378,6 +397,14 @@ Worth recording, because the calibration was the hard part — not the plumbing.
 Every one of these was found by running the tool against a real site and reading
 the output sceptically.
 
+- **A real coffee roaster got a *critical* finding headlined "your website tells
+  Google not to read it" — while its robots.txt allowed Googlebot in full.** The
+  finding fired because `Google-Extended` was blocked. But Google-Extended is a
+  permission token, not a crawler: it gates the Gemini app and has no effect on
+  Googlebot, Search, or AI Overviews. It now has its own medium-severity finding
+  that spells out exactly which surfaces are and aren't affected. This is the
+  failure mode I was most worried about — a confident, well-evidenced, *wrong*
+  claim that would send an owner chasing a problem they don't have.
 - **A bakery scored 100/100 for "concrete numbers".** It had 169 figures per
   5,000 words — all menu prices. A price list is not a citable statistic. Figures
   now only count inside sentences of 10-60 words, deduped per page, max 3 per
@@ -403,14 +430,6 @@ the output sceptically.
   Decoded with the parser now.
 - **The prioritised list recommended fixing a trivial phrase repetition before a
   critical crawlability blocker.** See the severity-banding note above.
-- **A real coffee roaster got a *critical* finding headlined "your website tells
-  Google not to read it" — while its robots.txt allowed Googlebot in full.** The
-  finding fired because `Google-Extended` was blocked. But Google-Extended is a
-  permission token, not a crawler: it gates the Gemini app and has no effect on
-  Googlebot, Search, or AI Overviews. It now has its own medium-severity finding
-  that spells out exactly which surfaces are and aren't affected. This is the
-  failure mode I was most worried about — a confident, well-evidenced, *wrong*
-  claim that would send an owner chasing a problem they don't have.
 - **"I need a london plumbing service in London."** The inferred category already
   contained the town, and the query builder appended it again. The town is now
   stripped from the category before the questions are built.
@@ -441,7 +460,6 @@ what that evidence is worth, rather than presenting them as interchangeable.
 | **Hook & Son**<br>raw dairy farm<br>[`hookandson-co-uk-2026-08-060910.json`](reports/hookandson-co-uk-2026-08-060910.json) | 86/100<br>Strong | 6 of 6 answers | Exa answer engine | These are the pages AI engines actually read to answer questions about your category |
 | **Monmouth Coffee Company**<br>specialty coffee roaster<br>[`monmouthcoffee-co-uk-2026-08-060831.json`](reports/monmouthcoffee-co-uk-2026-08-060831.json) | 37/100<br>Barely present | 2 of 12 answers | Perplexity, OpenAI GPT-4o mini with live web search | Your hosting or firewall is turning AI crawlers away, even though robots.txt allows them |
 | **Pimlico Plumbers**<br>plumbing services<br>[`pimlicoplumbers-com-2026-08-060858.json`](reports/pimlicoplumbers-com-2026-08-060858.json) | 56/100<br>Inconsistent | 1 of 6 answers | Exa answer engine | When customers ask AI for a recommendation in your category, you are never in the answer |
-
 
 ---
 
